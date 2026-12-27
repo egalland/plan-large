@@ -1,16 +1,16 @@
-/* Plan Large — vingt fresques, dix films dans chacune. */
+/* Plan Large — cinéma et jeux vidéo, dix titres par fresque. */
 (() => {
  'use strict';
  const scenes=globalThis.PL_SCENES, E=globalThis.PL, $=id=>document.getElementById(id);
  const {icon}=window, NS='http://www.w3.org/2000/svg';
  const app=$('app'),stage=$('stage'),view=$('viewport'),world=$('world'),picture=$('picture'),shapes=$('shapes'),details=$('details'),panel=$('answer'),modal=$('modal'),body=$('modalBody');
- const KEY='plan-large.progress.v3',OLD='plan-large.silhouettes.v2',coarse=matchMedia('(hover: none), (pointer: coarse)');
+ const KEY='plan-large.progress.v4',PRIOR='plan-large.progress.v3',OLD='plan-large.silhouettes.v2',coarse=matchMedia('(hover: none), (pointer: coarse)');
  let store=true,raw=null;
  function pref(k,defaultValue=''){
   try{return localStorage.getItem('plan-large.'+k)??defaultValue}catch{store=false;return defaultValue}
  }
  function remember(k,v){try{localStorage.setItem('plan-large.'+k,v)}catch{store=false}}
- try{raw=localStorage.getItem(KEY)||localStorage.getItem(OLD)}catch{store=false}
+ try{raw=localStorage.getItem(KEY)||localStorage.getItem(PRIOR)||localStorage.getItem(OLD)}catch{store=false}
  const free=E.restore(raw,scenes),likelyTouch=coarse.matches&&matchMedia('(max-width: 1050px)').matches;
  const offline=!!globalThis.PL_OFFLINE;
  let progress=free,player=null,ranked=false,answers={},locked=false,loadingPlayer=!offline,played=false;
@@ -20,12 +20,52 @@
  const activePointers=new Map(),layers=new Map(),preloads=new Map();
  let pressed=null,gesture=null,dragged=false,ignoreClick=false,pendingFrame=0;
  const num=n=>String(n).padStart(2,'0');
- const howMany=n=>n+' film'+(n>1?'s':'');
+ const series={
+  cinema:{label:'Cinéma',unit:'film',plural:'films',symbol:'album',items:scenes.filter(s=>s.category==='cinema')},
+  'jeux-video':{label:'Jeux vidéo',unit:'jeu',plural:'jeux',symbol:'pad',items:scenes.filter(s=>s.category==='jeux-video')}
+ };
+ const whole={label:'Général',unit:'titre',plural:'titres',symbol:'trophy',items:scenes};
+ const info=key=>series[key]||whole;
+ let category='cinema';
+ const edition=()=>series[category];
+ const unit=()=>edition().unit;
+ const album=()=>edition().symbol;
+ const collectionTitle=()=>'Mes '+edition().plural;
+ const howMany=(n,key=category)=>n+' '+(n>1?info(key).plural:info(key).unit);
+ const inGroup=(items,id)=>items.find(s=>s.id===id);
+ const categoryScore=(key=category,boards=progress.boards)=>E.summary(boards,scenes,key);
+ function route(){
+  const target=(window.location?.hash||'').slice(1).split('/');
+  if(!Object.hasOwn(series,target[0]))return null;
+  return {key:target[0],id:target[1]};
+ }
+ const initialLink=route()||(!raw&&Object.hasOwn(series,globalThis.PL_START)?{key:globalThis.PL_START}:null);
+ function lastScene(key,id=null){
+  const list=series[key].items;
+  const preferred=ranked?pref('derniere-'+key,progress.last?.[key]):progress.last?.[key];
+  return inGroup(list,id)||inGroup(list,preferred)||inGroup(list,progress.scene)||list[0];
+ }
+ function showCategory(key){
+  if(!Object.hasOwn(series,key)||key===category)return;
+  changeScene(lastScene(key));
+ }
+ function updateAddress(){
+  if(!window.history||!window.location)return;
+  const hash='#'+category+'/'+scene.id;
+  if(window.location.hash!==hash)try{window.history.replaceState(null,'',hash)}catch{}
+ }
+ function tabs(key,action,all=false){
+  const options=all?['all','cinema','jeux-video']:['cinema','jeux-video'];
+  return '<div class="editions switcher" role="group" aria-label="Catégorie">'+options.map(k=>
+   '<button type="button" data-act="'+action+'" data-id="'+k+'" aria-pressed="'+(k===key)+'">'+icon(info(k).symbol)+'<span>'+info(k).label+'</span></button>').join('')+'</div>';
+ }
  const points=n=>n.toLocaleString('fr-FR')+' pts';
  const txt=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  function save(){
   progress.scene=scene.id;
-  if(ranked){remember('derniere',scene.id);return}
+  progress.last[category]=scene.id;
+  updateAddress();
+  if(ranked){remember('derniere',scene.id);remember('derniere-'+category,scene.id);return}
   try{localStorage.setItem(KEY,JSON.stringify(free));store=true}catch{store=false}
  }
  function toast(text){
@@ -35,7 +75,7 @@
   toastTimer=setTimeout(()=>{node.hidden=true},3500);
  }
  const answerFor=f=>answers[f.id]||{};
- const titleOf=f=>answerFor(f).title||'Film trouvé';
+ const titleOf=f=>answerFor(f).title||(category==='cinema'?'Film trouvé':'Jeu trouvé');
  const seat=()=>ranked&&player?player.nickname:'';
  function soundState(){
   const b=$('sound');
@@ -112,19 +152,19 @@
   freeAnswers={...r.answers,...freeAnswers};
   if(!ranked){answers=freeAnswers;paint();shineUI()}
  }
- function activate(useRanked,target=null){
+ function activate(useRanked,target=null,link=null){
   ranked=!!(useRanked&&player);
   progress=ranked?player:free;
   answers=ranked?player.answers:freeAnswers;
   remember('mode',ranked?'classe':'libre');
   const id=target||(ranked?pref('derniere',player.scene):free.scene);
-  changeScene(scenes.find(s=>s.id===id)||scenes[0]);
+  changeScene(link?lastScene(link.key,link.id):(inGroup(scenes,id)||scenes[0]));
  }
  async function connect(){
   if(offline){answers=freeAnswers;score();paint();return}
   try{
     player=(await api()).profile;
-    if(player&&pref('mode')!=='libre'&&!played)activate(true);
+    if(player&&pref('mode')!=='libre'&&!played)activate(true,null,route()||initialLink);
     else score();
   }catch{toast('Classement indisponible pour le moment.')}
   finally{loadingPlayer=false}
@@ -174,11 +214,15 @@
  }
  const say=message=>{$('live').textContent=message};
  const solved=f=>!!f&&board.done.includes(f.id);
- const count=()=>scenes.reduce((n,s)=>n+progress.boards[s.id].done.length,0);
- const max=scenes.reduce((n,s)=>n+s.films.length,0);
+ const count=()=>categoryScore().found;
+ const maximum=()=>categoryScore().max;
+ const maxAll=whole.items.reduce((n,s)=>n+s.films.length,0);
  const done=()=>board.done.length===scene.films.length;
- const nextScene=delta=>scenes[(scenes.indexOf(scene)+delta+scenes.length)%scenes.length];
- const unfinished=()=>scenes.map((_,i)=>nextScene(i+1)).find(s=>progress.boards[s.id].done.length<s.films.length);
+ const nextScene=delta=>{
+  const list=edition().items;
+  return list[(list.indexOf(scene)+delta+list.length)%list.length];
+ };
+ const unfinished=()=>edition().items.map((_,i)=>nextScene(i+1)).find(s=>progress.boards[s.id].done.length<s.films.length);
  const pictureOnly=()=>getComputedStyle(app).display!=='flex';
  const findFilm=id=>scene.films.find(f=>f.id===id);
  const act=(action,label,symbol='',style='',attrs='')=>'<button type="button" class="action '+style+'" data-act="'+action+'" '+attrs+'>'+(symbol?icon(symbol):'')+txt(label)+'</button>';
@@ -191,11 +235,11 @@
   const [a,b,c,d]=f.box,[x,y]=point||f.anchor,m=E.clamp(scene.w/(Math.max(c-a,(d-b)*1.12)*.88),3.7,10.5);
   return '<span class="crop">'+crop(scene,100*x/scene.w,100*y/scene.h,m)+'</span>';
  }
- function covers(){
-  return scenes.map((s,i)=>{
+ function covers(key=category){
+  return info(key).items.map((s,i)=>{
    const b=progress.boards[s.id],n=b.done.length,all=n===s.films.length;
-   return '<button class="cover'+(s===scene?' current':'')+'" data-act="scene" data-id="'+s.id+'" style="--color:'+s.color+'" '+(scene===s?'aria-current="true"':'')+' aria-label="'+txt(s.name+', '+howMany(n)+' sur 10, '+points(E.score(b)))+'">'+
-    '<span class="art-crop"><img loading="lazy" decoding="async" src="'+txt(offline?s.src:'vignettes/'+s.id+'.webp')+'" alt=""><span class="chip">'+(all?icon('check'):'')+n+' / 10</span></span>'+
+   return '<button class="cover'+(s===scene?' current':'')+'" data-act="scene" data-id="'+s.id+'" style="--color:'+s.color+'" '+(scene===s?'aria-current="true"':'')+' aria-label="'+txt(s.name+', '+howMany(n,key)+' sur 10, '+points(E.score(b)))+'">'+
+    '<span class="art-crop"><img loading="lazy" decoding="async" src="'+txt(offline?(s.preview||s.src):'vignettes/'+s.id+'.webp')+'" alt=""><span class="chip">'+(all?icon('check'):'')+n+' / 10</span></span>'+
     '<span class="cover-foot"><span>'+num(i+1)+'</span>'+txt(s.name)+'</span><span class="style">'+txt(s.style)+'<em>'+points(E.score(b))+'</em></span></button>';
   }).join('');
  }
@@ -203,12 +247,14 @@
   if(!coverBuilt&&getComputedStyle($('shelf')).display!=='none'){
    $('covers').innerHTML=covers();coverBuilt=true;
   }
-  $('total').textContent=count()+' / '+max+' films';
+  $('shelfTitle').textContent=edition().label;
+  $('total').textContent=count()+' / '+maximum()+' '+edition().plural;
  }
  function score(){
   const n=board.done.length;
   $('count').textContent=n+' / 10';
-  $('count').parentElement.setAttribute('aria-label','Mes films, '+n+' sur 10, '+points(E.score(board)));
+  $('collection-icon').innerHTML=icon(album());
+  $('count').parentElement.setAttribute('aria-label',collectionTitle()+', '+n+' sur 10, '+points(E.score(board)));
   $('count').parentElement.title=scene.name+' · '+points(E.score(board));
   $('meter').innerHTML=scene.films.map((_,i)=>'<b class="'+(i<n?'on':'')+'"></b>').join('');
   $('meter').classList.toggle('all',done());
@@ -224,7 +270,7 @@
  function shineUI(){
   const btn=$('shine');
   $('shineText').textContent=done()?'Terminé':show?'Masquer':'Éclairer';
-  btn.title=done()?'Les dix films sont trouvés':show?'Masquer les zones restantes':'Éclairer les zones restantes';
+  btn.title=done()?'Les dix '+edition().plural+' sont trouvés':show?'Masquer les zones restantes':'Éclairer les zones restantes';
   btn.setAttribute('aria-label',btn.title);
   btn.setAttribute('aria-pressed',String(show&&!done()));
   btn.disabled=done();
@@ -233,10 +279,10 @@
   const el=$('instruction');
   el.classList.toggle('known',!!found);
   if(found)el.textContent='✓ '+titleOf(active)+' · '+points(E.value(board,active.id));
-  else if(done())el.textContent=count()===max?'200 films trouvés !':'Fresque terminée · '+points(E.score(board));
+  else if(done())el.textContent=count()===maximum()?howMany(maximum())+' trouvés !':'Fresque terminée · '+points(E.score(board));
   else if(chosen)el.textContent='';
   else if(!count())el.textContent=usingTouch?'Touche une silhouette pour jouer.':'Clique sur un détail lumineux.';
-  else el.textContent=ranked?'Partie classée · '+count()+' / '+max:'';
+  else el.textContent=ranked?'Partie classée · '+count()+' / '+maximum():'';
  }
  function paint(){
   for(const f of scene.films){
@@ -293,7 +339,7 @@
   $('level').textContent=Math.round(cam.z*100)+' %';
   $('level').previousElementSibling.disabled=cam.z<=1.001;
   $('level').nextElementSibling.disabled=cam.z>=4.999;
-  world.classList.toggle('pixel',['glace','ville','envol'].includes(scene.id)&&cam.k>1.08);
+  world.classList.toggle('pixel',scene.pixel&&cam.k>1.08);
   cursor();
  }
  function size(reset=false){
@@ -354,16 +400,20 @@
   panel.hidden=true;panel.replaceChildren();app.classList.remove('answering');
   chosen=hover=kbd=cam=null;
   cleanupPointers();
-  scene=s;board=progress.boards[s.id];
-  $('number').textContent=num(scenes.indexOf(s)+1);$('name').textContent=s.name;
-  $('name').parentElement.setAttribute('aria-label',s.name+' · Toutes les fresques');
+  scene=s;board=progress.boards[s.id];category=s.category;
+  document.body.dataset.category=category;
+  for(const key of Object.keys(series))$('cat-'+key).setAttribute('aria-pressed',String(key===category));
+  document.title='Plan Large — '+edition().label+' · '+s.name;
+  $('number').textContent=num(edition().items.indexOf(s)+1);$('name').textContent=s.name;
+  $('name').parentElement.setAttribute('aria-label',s.name+' · Les '+edition().items.length+' fresques · '+edition().label);
   view.setAttribute('aria-label',s.name+' · '+s.about);
   world.style.width=s.w+'px';world.style.height=s.h+'px';
   shapes.setAttribute('viewBox','0 0 '+s.w+' '+s.h);
   shapes.setAttribute('width',s.w);shapes.setAttribute('height',s.h);
   loadPicture();outlines();
   size(true);score();
-  if(!initial){
+  if(initial)progress.last[category]=scene.id;
+  else{
    save();say(s.name+'. '+howMany(board.done.length)+' sur dix.');
    window.scrollTo({top:0,behavior:'instant'});
   }
@@ -411,9 +461,9 @@
   panel.hidden=false;panel.scrollTop=0;
   panel.classList.remove('matched','shake','lift');
   if(solved(f))return success(false);
-  panel.innerHTML=header('Quel film ?','')+
+  panel.innerHTML=header('Quel '+unit()+' ?','')+
     '<form id="guess" novalidate autocomplete="off"><div class="entry">'+
-    '<label class="sr" for="title">Titre du film</label><input id="title" type="text" inputmode="text" autocapitalize="sentences" enterkeyhint="send" autocomplete="off" autocorrect="off" spellcheck="false" aria-describedby="feedback" placeholder="Titre du film…" maxlength="150">'+
+    '<label class="sr" for="title">Titre du '+unit()+'</label><input id="title" type="text" inputmode="text" autocapitalize="sentences" enterkeyhint="send" autocomplete="off" autocorrect="off" spellcheck="false" aria-describedby="feedback" placeholder="Titre du '+unit()+'…" maxlength="150">'+
     '<button class="submit" id="submit" aria-label="Valider" type="submit" disabled><span>Valider</span>'+icon('arrow')+'</button></div></form>'+
     '<div id="choices" hidden></div><p class="message" id="feedback" role="status" aria-live="polite"></p>'+
     '<div id="hint" hidden role="status"></div><div class="actions">'+act('hint','Indice','lamp','','aria-pressed="false" aria-controls="hint"')+act('choices','Voir 4 choix','list','','aria-pressed="false" aria-controls="choices"')+'</div>';
@@ -490,11 +540,12 @@
   if(chosen&&!solved(chosen)&&showChoices&&order[i]&&!incorrect.has(i))attempt('choice',order[i]);
  }
  function success(fresh){
-  const final=count()===max,won=E.value(board,chosen.id),film=answerFor(chosen);
+  const final=count()===maximum(),won=E.value(board,chosen.id),film=answerFor(chosen);
+  const overall=E.solvedCount(progress.boards)===maxAll;
   const label=(fresh?'Bien vu !  +':'Déjà trouvé · ')+points(won);
   let buttons=act('close','Continuer','arrow','dark wide');
-  if(done())buttons='<div class="complete-row">'+act('collection','Mes films','album')+(final?act('ranking','Mon score','trophy','dark'):act('continue','Fresque suivante','arrow','dark'))+'</div>';
-  const badge=done()?'<div class="done-score">'+icon('trophy')+(final?'200 / 200 · '+points(E.total(progress.boards)):'10 / 10 · '+points(E.score(board)))+'</div>':'';
+  if(done())buttons='<div class="complete-row">'+act('collection',collectionTitle(),album())+(overall?act('ranking','Mon score','trophy','dark'):final?act('other-category',category==='cinema'?'Jeux vidéo':'Cinéma',category==='cinema'?'pad':'album','dark'):act('continue','Fresque suivante','arrow','dark'))+'</div>';
+  const badge=done()?'<div class="done-score">'+icon('trophy')+(overall?maxAll+' / '+maxAll+' · '+points(E.total(progress.boards)):final?maximum()+' / '+maximum()+' · '+points(categoryScore().points):'10 / 10 · '+points(E.score(board)))+'</div>':'';
   panel.innerHTML=header(label,titleOf(chosen),true)+badge+
     (film.why?'<details class="why"><summary>Le clin d’œil</summary><p>'+txt(film.why)+'</p></details>':'')+buttons;
   panel.classList.add('matched');panel.scrollTop=0;
@@ -510,8 +561,9 @@
   modal.scrollTop=0;
   modal.querySelector('[data-act=modal-close]').focus({preventScroll:true});
  }
- function gallery(){
-  openDialog('gallery','Les fresques','<div class="headline">'+icon('album')+'<span><strong>'+count()+' / '+max+'</strong> films</span><strong>'+points(E.total(progress.boards))+'</strong></div><div class="covers">'+covers()+'</div>');
+ function gallery(key=category){
+  const totals=categoryScore(key);
+  openDialog('gallery','Les fresques',tabs(key,'filter-series')+'<div class="headline">'+icon(info(key).symbol)+'<span><strong>'+totals.found+' / '+totals.max+'</strong> '+info(key).plural+'</span><strong>'+points(totals.points)+'</strong></div><div class="covers">'+covers(key)+'</div>');
  }
  function collection(){
   const found=board.done.map(findFilm);
@@ -520,7 +572,7 @@
    return '<li class="list-item"><button data-act="review" data-id="'+f.id+'">'+vignette(f)+'<span>'+txt(titleOf(f))+'<small>'+txt(note||'Premier essai')+'</small></span><b>'+points(E.value(board,f.id))+'</b></button></li>';
   });
   const left=10-list.length;
-  openDialog('collection','Mes films','<div class="headline"><span>'+txt(scene.name)+' · <strong>'+found.length+' / 10</strong></span><strong>'+points(E.score(board))+'</strong></div><ol class="list">'+list.join('')+'</ol>'+
+  openDialog('collection',collectionTitle(),'<div class="headline"><span>'+txt(scene.name)+' · <strong>'+found.length+' / 10</strong></span><strong>'+points(E.score(board))+'</strong></div><ol class="list">'+list.join('')+'</ol>'+
    (left?'<p class="missing">'+howMany(left)+' à découvrir</p>':'')+
    '<div class="chooser">'+(ranked?act('ranking','Classement','trophy','ghost'):act('reset','Recommencer','replay','ghost',!found.length&&!board.assisted.length&&!board.hints.length&&!Object.keys(board.misses).length?'disabled':''))+act('gallery','Fresques','grid','accent')+'</div>');
  }
@@ -530,24 +582,29 @@
  }
  function help(){
   const line=(i,t,p)=>'<div class="guide-line">'+icon(i)+'<div><strong>'+t+'</strong>'+p+'</div></div>';
-  openDialog('help','Comment jouer ?',line('spark','10 films par fresque',usingTouch?'Touche une silhouette. Pince pour zoomer.':'Clique sur un détail lumineux et saisis le titre. Molette pour zoomer, glisser pour se déplacer.')+
+  openDialog('help','Comment jouer ?',line('spark','10 '+edition().plural+' par fresque',usingTouch?'Touche une silhouette. Pince pour zoomer.':'Clique sur un détail lumineux et saisis le titre. Molette pour zoomer, glisser pour se déplacer.')+
   line('pen','Les petites fautes sont permises.','Les sigles, les titres courts et les titres originaux sont souvent acceptés.')+
-  line('star','100 points par film','−10 par erreur, −20 pour l’indice, −40 pour les quatre choix. Une aide se paie une seule fois par film. Essais illimités, minimum zéro.')+
-  line('check','Déjà trouvé','Un fin liseré vert reste sur les films trouvés. Touche le compteur pour les revoir.')+
-  (offline?'':line('trophy','20 000 points en jeu','Choisis un pseudo pour une partie classée. Ton score est conservé sur ce navigateur sans remise à zéro.'))+
+  line('star','100 points par '+unit(),'−10 par erreur, −20 pour l’indice et −40 pour les quatre choix. Une aide se paie une seule fois. Essais illimités, minimum zéro.')+
+  line('check','Déjà trouvé','Un fin liseré vert marque les zones résolues. Touche le compteur pour revoir tes titres.')+
+  (offline?'':line('trophy','40 000 points en jeu','Choisis un pseudo pour rejoindre le classement. Chaque catégorie peut rapporter 20 000 points.'))+
   '<p class="note">'+(store?'La partie libre est enregistrée sur cet appareil.':'Le stockage local est bloqué. La partie libre prendra fin quand tu fermeras la page.')+'</p>'+
   act('modal-close','Jouer','arrow','accent wide'));
  }
  const siteUrl='https://plan-large.emmanuel-galland117.chatgpt.site';
- const onlineButton='<a class="action accent wide" href="'+siteUrl+'" rel="noopener" target="_blank">Jouer en ligne '+icon('arrow')+'</a>';
- function stats(boards,label){
-  return '<div class="points-box"><span>'+txt(label)+'<small>'+E.solvedCount(boards)+' / 200 films</small></span><strong>'+points(E.total(boards))+'</strong></div>';
+ const onlineButton=()=>'<a class="action accent wide" href="'+siteUrl+'#'+category+'/'+scene.id+'" rel="noopener" target="_blank">Jouer en ligne '+icon('arrow')+'</a>';
+ function stats(boards,label,key='all',split=false){
+  const result=categoryScore(key,boards);
+  const detail=split?'<div class="summary-pair">'+Object.keys(series).map(k=>{
+   const part=categoryScore(k,boards);
+   return '<div>'+icon(info(k).symbol)+'<span>'+info(k).label+'<small>'+part.found+' / '+part.max+'</small></span><b>'+points(part.points)+'</b></div>';
+  }).join('')+'</div>':'';
+  return '<div class="points-box"><span>'+txt(label)+'<small>'+result.found+' / '+result.max+' '+info(key).plural+'</small></span><strong>'+points(result.points)+'</strong></div>'+detail;
  }
  function playerModal(rename=false){
-  if(offline)return openDialog('offline','Mon score',stats(free.boards,'Partie libre')+'<p>Le classement par pseudo est disponible dans la version en ligne.</p>'+onlineButton);
+  if(offline)return openDialog('offline','Mon score',stats(free.boards,'Partie libre','all',true)+'<p>Le classement par pseudo est disponible dans la version en ligne.</p>'+onlineButton());
   if(loadingPlayer){toast('Connexion en cours…');return}
   if(player&&!rename){
-    openDialog('profile','Mon profil',stats(player.boards,player.nickname)+
+    openDialog('profile','Mon profil',stats(player.boards,player.nickname,'all',true)+
      (ranked?act('ranking','Classement','trophy','accent wide'):act('ranked','Reprendre la partie classée','trophy','accent wide'))+
      (ranked?act('free','Jouer en partie libre','replay','ghost wide'):'')+
      '<div class="mini-actions">'+act('rename','Changer de pseudo','pen')+act('erase','Supprimer le profil')+'</div>'+
@@ -555,7 +612,7 @@
     return;
   }
   openDialog('create',rename?'Changer de pseudo':'Jouer au classement',
-   (rename?'':'<p>Ton pseudo, tes points et ton nombre de films seront publics.</p>')+
+   (rename?'':'<p>Ton pseudo, tes points et le nombre de titres trouvés seront publics.</p>')+
    '<form id="enrol"><label for="nickname">Pseudo public</label>'+
    '<input id="nickname" name="nickname" type="text" autocomplete="nickname" autocorrect="off" spellcheck="false" maxlength="20" required minlength="3" placeholder="3 à 20 caractères" value="'+(rename?txt(player.nickname):'')+'">'+
    (rename?'':'<label class="cookie"><input type="checkbox" required id="cookie"><span>J’accepte le cookie nécessaire pour retrouver mon profil sur ce navigateur.</span></label>')+
@@ -578,22 +635,26 @@
    finally{locked=false;form.removeAttribute('aria-busy')}
   });
  }
- let rankingRequest=0;
- async function ranking(page=0){
+ let rankingRequest=0,rankingKey='all';
+ async function ranking(page=0,key='all'){
   if(offline)return playerModal();
   const ticket=++rankingRequest;
-  openDialog('ranking','Classement général','<div class="headline">Chargement…</div>');
+  rankingKey=key;
+  const name=key==='all'?'Classement général':'Classement · '+info(key).label;
+  const filters=tabs(key,'filter-ranking',true);
+  const totals=categoryScore(key),max=totals.max;
+  openDialog('ranking',name,filters+'<div role="status" class="headline">Chargement…</div>');
   try{
-   const r=await api(null,'?view=ranking&page='+page);
+   const r=await api(null,'?view=ranking&page='+page+'&category='+key);
    if(!modal.open||modal.dataset.view!=='ranking'||ticket!==rankingRequest)return;
-   const row=a=>'<li class="rank-line'+(a.nickname===player?.nickname?' me':'')+'"><span>'+a.place+'</span><strong>'+txt(a.nickname)+'</strong><span>'+a.found+'/200</span><b>'+points(a.points)+'</b></li>';
+   const row=a=>'<li class="rank-line'+(a.nickname===player?.nickname?' me':'')+'"><span>'+a.place+'</span><strong>'+txt(a.nickname)+'</strong><span>'+a.found+'/'+max+'</span><b>'+points(a.points)+'</b></li>';
    const mine=r.mine&&!r.rows.some(p=>p.nickname===r.mine.nickname);
-   const intro=ranked?(!r.mine?'<p class="note">Trouve ton premier film pour entrer au classement.</p>':''):act('profile',player?'Mon profil':'Jouer au classement','user','accent wide');
+   const intro=ranked?(!r.mine?'<p class="note">Trouve ton premier '+info(key).unit+' pour entrer au classement.</p>':''):act('profile',player?'Mon profil':'Jouer au classement','user','accent wide');
    const pages=(page||r.more)?'<div class="chooser">'+act('rpage','Précédent','left','ghost','data-page="'+(page-1)+'" '+(!page?'disabled':''))+act('rpage','Suivant','right','ghost','data-page="'+(page+1)+'" '+(!r.more?'disabled':''))+'</div>':'';
-   body.innerHTML=(!ranked&&E.solvedCount(free.boards)?stats(free.boards,'Partie libre'):'')+(r.rows.length?'<ol class="ranks">'+r.rows.map(row).join('')+'</ol>':'<div class="empty-rank">'+icon('trophy')+'<strong>La première place est libre.</strong></div>')+
+   body.innerHTML=filters+(!ranked&&totals.found?stats(free.boards,'Partie libre',key):'')+(r.rows.length?'<ol class="ranks">'+r.rows.map(row).join('')+'</ol>':'<div class="empty-rank">'+icon('trophy')+'<strong>La première place est libre.</strong></div>')+
     (mine?'<ol class="ranks personal">'+row(r.mine)+'</ol>':'')+pages+intro+
-    '<p class="note">20 fresques · 200 films · 20 000 points</p>';
-  }catch(e){if(modal.dataset.view==='ranking'&&ticket===rankingRequest)body.innerHTML='<p>'+txt(e.message)+'</p>'+act('ranking','Réessayer','replay','accent wide')}
+    '<p class="note">'+info(key).items.length+' fresques · '+howMany(max,key)+' · '+(max*100).toLocaleString('fr-FR')+' points</p>';
+  }catch(e){if(modal.dataset.view==='ranking'&&ticket===rankingRequest)body.innerHTML=filters+'<p>'+txt(e.message)+'</p>'+act('filter-ranking','Réessayer','replay','accent wide','data-id="'+key+'"')}
  }
  function erase(){
   if(!player)return;
@@ -725,6 +786,10 @@
   const id=b.dataset.id;
   if(locked&&!['close','modal-close','sound','fit','full','plus','minus'].includes(b.dataset.act))return;
   switch(b.dataset.act){
+   case 'category':return showCategory(id);
+   case 'other-category':return showCategory(category==='cinema'?'jeux-video':'cinema');
+   case 'filter-series':return gallery(id);
+   case 'filter-ranking':return ranking(0,id);
    case 'profile':return playerModal();
    case 'rename':return playerModal(true);
    case 'free':return activate(false);
@@ -732,7 +797,7 @@
    case 'erase':return erase();
    case 'destroy':return destroy();
    case 'ranking':return ranking();
-   case 'rpage':return ranking(Number(b.dataset.page));
+   case 'rpage':return ranking(Number(b.dataset.page),rankingKey);
    case 'sound':sound=!sound;remember('son',sound?'on':'off');soundState();if(sound)playSound('juste');return;
    case 'prev':return changeScene(nextScene(-1));
    case 'next':return changeScene(nextScene(1));
@@ -804,6 +869,10 @@
  if(window.ResizeObserver)new ResizeObserver(resize).observe(stage);
  answers=freeAnswers;
  soundState();
- changeScene(scenes.find(s=>s.id===progress.scene),true);
+ window.addEventListener('hashchange',()=>{
+  const link=route();
+  if(link)changeScene(lastScene(link.key,link.id));
+ });
+ changeScene(initialLink?lastScene(initialLink.key,initialLink.id):inGroup(scenes,progress.scene),true);
  connect();
 })();

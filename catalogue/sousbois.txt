@@ -1,0 +1,93 @@
+Le pont des fougères|Théâtre de papier découpé|Le ruisseau déborde. Au pied des champignons, chacun invente sa façon de passer.|#74dfb4|50 42 1.7
+
+mineurs|Lemmings|Les Lemmings;Lemmings 1;Lemmings 2;Lemmings 3D;The Lemmings;Lemmings 2 The Tribes;Oh No More Lemmings;Lemmings Revolution;Lemmings Touch;Lemmings Puzzle Adventure;Lemmings HD|669|202
+La file de mineurs et les parachutistes
+Ces petits marcheurs avancent sans réfléchir, même au bord du vide.
+On leur confie des métiers. Le parachutiste ouvre son parapluie en tombant.
+Worms|Pikmin|The Lost Vikings
+154,51 163,28 176,32 167,20 180,5 204,5 209,25 199,37 210,46 225,17 211,15 225,8 242,22 231,19 214,57 189,49 211,76 195,79 182,62 164,78 158,69 174,54
+229,58 237,37 250,38 242,27 256,12 282,8 286,30 271,45 287,57 284,63 264,52 280,83 267,83 257,70 237,83 231,73 246,61
+289,65 299,38 313,38 317,24 342,17 355,34 339,51 354,61 365,45 355,40 360,36 380,47 372,47 354,73 338,64 351,87 339,90 326,76 306,90 299,82 314,69
+373,76 381,55 392,54 382,47 397,30 420,27 425,47 411,60 426,68 434,55 426,50 434,48 450,56 439,55 424,81 406,73 420,91 407,95 395,82 381,95 372,89 385,78
+452,73 458,52 469,51 461,43 474,26 495,24 504,43 489,55 504,64 519,45 506,40 530,47 522,48 505,77 490,71 507,89 492,94 479,79 466,91 459,82 470,73
+564,147 574,117 594,95 620,86 656,95 678,124 650,116 624,128 627,151 616,167 607,176 625,180 644,169 639,193 620,188 606,204 609,216 601,220 586,197 585,211 568,216 563,193 573,186 537,156 552,154 570,177 573,157 590,143 607,154 604,170 618,150 612,126 592,128
+625,249 632,219 652,195 683,181 715,183 746,204 710,206 688,224 694,249 704,239 730,239 733,252 720,274 731,278 751,269 749,284 726,286 715,281 709,294 730,304 713,322 708,307 691,305 682,314 678,299 666,308 667,288 688,274 675,275 656,254 669,251 682,268 692,265 683,225 659,226
+
+esprit|Ori and the Blind Forest|Ori;Ori 1;Ori Blind Forest;Ori and Blind Forest;Ori et la forêt aveugle;Ori et la forêt des aveugles;Ori and the Blind Forest Definitive Edition;Blind Forest;Ori et la forêt de Nibel;Ori 2;Ori and the Will of the Wisps;Ori Will of the Wisps;Will of the Wisps;OTBF;OATBF;Ori Blind Forrest|1124|119
+L’esprit bleu et la lueur blanche
+Un esprit gardien tente de ranimer la forêt de Nibel avec l’aide de Sein.
+La lumière de Sein accompagne les bonds du petit gardien de la forêt.
+Child of Light|Fe|Rain World
+717,170 748,148 801,135 849,144 908,170 952,169 977,144 990,127 1037,121 1022,110 989,111 1024,99 993,66 962,62 985,48 1024,47 1051,60 1076,93 1089,101 1074,80 1106,81 1130,100 1161,103 1134,82 1177,96 1196,96 1209,103 1212,114 1194,122 1140,131 1126,144 1141,146 1128,152 1127,161 1118,150 1105,154 1116,134 1084,135 1046,165 1035,168 1040,155 1026,159 1027,149 1057,133 1012,137 993,145 967,172 944,180 906,178 845,149 800,141 770,148
+1261,111 1287,96 1310,97 1354,91 1395,102 1388,87 1359,81 1325,69 1349,66 1379,71 1412,69 1426,77 1434,95 1426,109 1411,113 1397,123 1369,117 1333,124 1367,109 1345,104 1323,117 1294,134 1317,112 1296,103
+
+aimants|It Takes Two|It Take Two;It Takes 2;It Takes Too;It Take 2;ITT;IT2;It Takes Two Pass Ami;It Takes Two de Hazelight;Il faut être deux;Il faut deux|1335|296
+Les poupées aux aimants
+Un couple transformé en poupées doit faire équipe pour retrouver sa fille.
+Cody et May combinent les pôles de deux aimants dans le chapitre de la neige.
+A Way Out|Brothers A Tale of Two Sons|Unravel Two
+1268,317 1303,281 1320,271 1278,278 1285,264 1326,262 1302,252 1301,243 1314,243 1344,259 1345,249 1325,245 1329,225 1345,211 1357,212 1377,225 1377,238 1364,247 1380,256 1398,230 1427,221 1461,221 1461,244 1429,245 1405,261 1407,273 1426,283 1458,285 1456,311 1410,306 1378,288 1364,281 1386,324 1357,321 1341,340 1347,347 1326,346 1330,327 1307,325 1285,348 1271,348 1273,339 1290,324
+1476,221 1510,222 1538,231 1557,258 1586,254 1573,249 1577,229 1596,217 1617,233 1613,257 1598,260 1617,289 1640,288 1624,307 1615,309 1651,339 1646,351 1612,332 1586,311 1554,337 1537,336 1544,326 1577,290 1568,278 1554,282 1539,299 1513,309 1477,310 1478,284 1514,284 1531,271 1523,254 1474,243
+
+insectes|Hollow Knight|Hollow Knight 1;Hollow Knight Voidheart Edition;Hollow Knight Silksong;Hollow Knight 2;Silksong;Hollow Knight Silk Song;HK;HKSS;Hollow Night;Hollow Knights|869|302
+Le chevalier insecte face au papillon
+Sous Dirtmouth s’étend Hallownest, le royaume des insectes.
+L’arme du chevalier est un aiguillon. L’infection orange ronge le royaume.
+Blasphemous|Dead Cells|Salt and Sanctuary
+746,351 753,323 775,302 803,290 842,282 859,288 859,270 844,240 813,231 840,231 865,244 879,259 867,234 855,224 885,235 896,263 906,272 899,294 904,297 923,283 991,264 989,255 1002,264 1001,277 991,273 933,296 922,299 902,312 888,309 877,318 897,331 901,351 913,352 896,363 887,341 858,334 843,346 827,346 800,369 793,364 807,348 824,339 817,332 836,314 780,327
+967,232 982,207 1006,198 1033,211 1042,229 1069,193 1098,180 1084,221 1122,199 1155,178 1191,178 1215,191 1194,209 1182,208 1163,238 1138,254 1153,273 1131,270 1154,300 1161,343 1142,323 1134,332 1088,288 1086,323 1068,302 1060,281 1013,324 1037,285 998,313 1018,287 1028,276 1017,261 1026,239 1038,235 1010,228 992,235 1014,221 1034,224 1010,205 989,213
+
+fourmi|Grounded|Grounded 1;Grounded 2;Grounded le jeu;Grounded de Obsidian;Grounded par Obsidian;Grounded Fully Yoked;Grounded Fully Yoked Edition|107|485
+La petite exploratrice et la fourmi sur la canette
+Dans ce jeu d’Obsidian, un simple jardin devient un terrain de survie géant.
+La canette et la fourmi donnent la mesure des aventuriers miniaturisés.
+Smalland|The Forest|Green Hell
+0,580 54,549 149,534 204,527 266,529 304,542 326,585 331,633 319,664 295,677 243,675 194,679 129,656 94,635 35,643 2,668
+33,448 76,471 93,463 95,448 112,434 141,438 150,459 144,463 145,485 128,480 123,491 147,494 159,473 168,479 153,503 123,503 146,521 157,511 167,522 148,537 126,514 105,514 80,540 54,529 63,513 81,525 93,514 62,505 73,478
+171,462 183,444 201,440 220,454 207,429 175,438 194,422 212,426 227,452 245,458 255,449 276,455 292,481 311,460 339,479 321,473 311,484 340,491 358,510 363,564 355,554 347,527 322,517 328,552 318,520 296,500 284,516 274,529 279,501 280,485 268,506 249,503 232,536 230,527 246,495 267,499 271,480 243,474 213,475 204,493 194,498 197,479 222,460 199,446
+
+trois|Trine|Trine 1;Trine Enchanted Edition;Trine 2;Trine 3;Trine 4;Trine 5;Trine 3 The Artifacts of Power;Trine 4 The Nightmare Prince;Trine 5 A Clockwork Conspiracy;Trine le jeu;Trine Collection|454|436
+Le magicien, le chevalier et l’archère
+Un artefact lie les destins d’Amadeus, de Pontius et de Zoya.
+Le magicien crée une caisse pour ouvrir le passage au chevalier et à la voleuse.
+Magicka|Nine Parchments|Lost Vikings
+359,470 413,422 370,437 435,408 414,412 437,385 423,365 406,362 398,379 412,378 401,387 392,370 406,354 432,352 454,363 477,362 464,379 467,399 453,407 502,398 527,376 520,391 535,389 519,404 506,405 503,425 521,420 538,411 548,427 508,440 495,481 504,530 488,528 491,565 461,580 413,568 364,545 389,516 362,519 379,488
+543,402 548,351 653,339 672,361 666,411 617,415 564,416
+546,356 530,338 505,352 498,366 516,373 527,361 543,371
+537,449 582,433 595,417 617,401 650,406 643,422 584,443 544,462
+619,541 650,499 632,489 612,492 638,468 668,437 693,427 701,412 683,404 674,415 678,399 694,392 718,404 732,425 728,446 741,451 749,426 737,418 745,395 785,403 779,434 757,428 751,451 757,462 747,473 728,466 712,466 711,478 737,485 749,501 728,531 738,541 706,543 716,505 691,496 679,510 665,505 643,538 647,544
+749,494 779,468 815,465 797,428 804,430 807,448 812,423 819,443 821,431 826,448 818,465 834,454 825,431 836,408 870,421 865,434 863,458 868,455 884,420 886,410 895,412 904,451 894,475 869,495 858,523 874,524 851,533 854,508 832,505 804,538 810,544 775,547 796,513 775,506
+858,483 864,467 884,472 873,486
+
+laine|Unravel|Unravel 1;Unravel 2;Unravel Two;Unravel Too;Unravel de Coldwood;Unravel Yarny;Unravel le jeu;Unravel Bundle|951|483
+Le petit être qui déroule son fil
+Pour avancer, Yarny doit accepter de se détricoter en chemin.
+La laine du héros devient une corde tendue entre deux branches.
+Yoshi’s Woolly World|Chibi-Robo!|Puppeteer
+506,614 519,597 518,581 515,566 536,560 570,565 566,608 582,613 593,608 601,553 614,543 625,547 609,555 598,611 587,621 571,617
+903,527 911,524 912,515 924,505 931,476 945,467 940,453 948,438 963,432 979,438 986,452 980,466 967,469 986,471 1008,461 1020,467 1114,461 1225,443 1223,430 1247,441 1246,463 1222,449 1110,465 1021,472 1012,478 976,481 964,495 984,506 989,521 1001,521 1007,530 978,535 954,506 938,507 921,526 924,542 902,535
+
+kart|LittleBigPlanet|Little Big Planet;Little Big Planet 1;Little Big Planet 2;Little Big Planet 3;LittleBigPlanet Karting;Little Big Planet Kart;LBP;LBP1;LBP2;LBP3;LBPK;Sackboy;Sackboy A Big Adventure;Sackboy A Big Adventure PS5;Sackboy Une grande aventure|1368|624
+Le lapin cousu main au volant d’un kart
+Avec Sackboy, les joueurs ont aussi le droit de fabriquer leurs propres niveaux.
+Tissu, carton et boutons composent les décors faits main de la série.
+Tearaway|Yoshi’s Crafted World|Dreams
+1206,597 1249,573 1223,566 1245,553 1304,570 1296,544 1262,546 1230,535 1244,525 1270,522 1306,532 1286,516 1251,505 1260,494 1284,491 1312,497 1337,521 1358,528 1371,548 1364,564 1344,574 1362,578 1377,565 1404,568 1413,582 1460,566 1470,637 1452,642 1436,651 1414,647 1333,671 1310,684 1287,680 1274,668 1264,672 1253,623 1269,621 1269,604 1298,599 1294,585 1257,601 1220,617 1236,594
+1458,552 1452,537 1494,514 1584,493 1536,470 1575,457 1627,459 1645,484 1632,509 1518,546 1542,558 1552,584 1547,614 1525,641 1472,666 1353,694 1319,716 1251,729 1158,766 1228,818 1207,867 1102,812 1066,789 1061,770 1089,723 1126,692 1257,654 1265,676 1306,689 1344,671 1421,654 1464,646 1487,618 1533,588 1468,574
+
+capture|Pokémon|Pokemon Rouge;Pokémon Bleu;Pokémon Jaune;Pokémon Rouge et Bleu;Pokémon Vert;Pokémon Go;Pokémon Écarlate;Pokémon Violet;Pokémon Écarlate et Violet;Pokémon Épée et Bouclier;Pokémon Or et Argent;Pokémon Arceus;Légendes Pokémon Arceus;Pokémon Diamant et Perle;Pokémon Émeraude;Pokémon Rubis et Saphir;Pokémon Soleil et Lune;Pokémon X et Y;Pokémon Let's Go;Pocket Monsters;PKMN;Pokémon 1;Pokémon Z A;Légendes Pokémon Z-A|421|744
+La dresseuse et le petit dragon des fougères
+Un professeur te confie ton premier compagnon et un Pokédex à compléter.
+Une sphère s’ouvre pour capturer une créature sauvage et l’ajouter à l’équipe.
+Digimon World|Temtem|Palworld
+296,846 330,844 356,829 329,832 301,803 339,774 323,763 351,747 379,755 386,734 375,723 403,702 375,716 360,703 372,680 336,704 351,669 389,654 371,637 407,644 429,634 458,632 475,661 464,670 472,679 468,698 445,699 436,711 479,701 514,690 544,670 544,680 561,679 560,695 546,701 532,699 519,715 490,729 461,739 445,777 478,759 495,766 499,781 480,840 505,846 503,858 448,861 454,838 462,793 427,809 419,862 343,864 319,888 304,886
+570,690 580,670 597,659 618,663 620,675 604,689 663,674 705,687 733,699 735,681 767,650 755,677 785,664 811,679 778,684 770,696 806,686 809,705 782,703 807,729 775,713 778,742 801,751 779,754 755,745 764,719 748,721 730,716 701,712 668,698 621,705 601,726 580,717
+780,741 813,691 845,668 902,669 935,696 943,737 936,722 930,715 923,743 908,715 893,721 912,748 901,767 866,776 844,766 832,775 810,757
+
+musique|The Legend of Zelda|Zelda;Legend of Zelda;The Legend of Zelda Ocarina of Time;Zelda Ocarina of Time;Ocarina of Time;Zelda OOT;Zelda 64;The Legend of Zelda Ocarina of Time 3D;The Legend of Zelda Majora's Mask;Zelda Majora's Mask;Majora’s Mask;Zelda 1;The Legend of Zelda A Link to the Past;Link’s Awakening;Zelda Breath of the Wild;Zelda Tears of the Kingdom;The Legend of Zelda Breath of the Wild;The Legend of Zelda Tears of the Kingdom;TLOZ;LOZ;OOT;TLOZ OOT;Zelda L’Ocarina du temps;BOTW;TOTK;TLOZ BOTW;TLOZ TOTK;Zelda BOTW;Zelda TOTK;Breath of the Wild;Tears of the Kingdom;A Link to the Past;Zelda un lien vers le passé;Link to the Past;The Wind Waker;Wind Waker;Skyward Sword;Twilight Princess;Zelda Wind Waker;Zelda Skyward Sword;Zelda Twilight Princess;Zelda Link’s Awakening|1388|809
+Le voyageur à l’ocarina
+Quelques notes suffisent pour ouvrir certains passages du royaume d’Hyrule.
+L’ocarina, le bouclier et le coffre évoquent les énigmes de Link.
+Tunic|Oceanhorn|Secret of Mana
+1254,898 1295,865 1316,848 1298,834 1296,805 1307,784 1326,771 1324,750 1337,749 1318,721 1328,713 1340,747 1355,747 1342,722 1364,714 1372,701 1395,697 1415,708 1427,726 1414,720 1421,739 1417,746 1455,749 1458,760 1443,762 1436,787 1459,824 1415,842 1398,897 1318,915 1285,896
+1482,808 1484,759 1531,754 1526,716 1618,708 1630,743 1621,769 1602,775 1604,820 1562,815 1521,812

@@ -1,0 +1,84 @@
+Aux portes du bourg|Miniature flamande|On maçonnait encore la dernière tour quand le bélier a heurté la porte. Au pied du pont, la riposte tient dans un jeu de cartes.|#f4b256|52 58 1.65
+
+prodige|Civilization|Civilisation;Sid Meier's Civilization;Sid Meier Civilization;Civilization 1;Civilization 2;Civilization 3;Civilization 4;Civilization 5;Civilization 6;Civilization 7;Civilisation 5;Civilisation 6;Civilisation 7;Sid Meier's Civilization V;Sid Meier's Civilization VI;Sid Meier's Civilization VII;Sid Meier's Civilization 5;Sid Meier's Civilization 6;Sid Meier's Civilization 7;Civ;Civ1;Civ2;Civ3;Civ4;Civ5;Civ6;Civ7;Civ II;Civ III;Civ IV;Civ V;Civ VI;Civ VII;Civ6 Gathering Storm;Civilization VI Gathering Storm|275|174
+Le chantier d’une pyramide au milieu de champs hexagonaux
+Un dernier tour, et cette merveille du monde sera à toi.
+Les cases hexagonales entourent la cité qui bâtit les Pyramides.
+Humankind|Old World|Age of Wonders
+0,67 22,58 37,56 74,56 86,55 108,42 135,41 164,42 177,61 230,62 250,42 312,42 343,68 390,69 418,90 489,91 542,111 532,139 505,147 561,175 541,209 459,207 440,180 389,173 414,213 303,215 220,211 158,205 127,180 92,191 48,153 16,159 0,162 0,118 25,103 0,103
+
+armee|Total War|TotalWar;Total War Rome;Rome Total War;Rome 2 Total War;Total War Rome II;Rome II Total War;Medieval Total War;Médiéval II Total War;Medieval 2;Medieval Total War 2;Total War Medieval 2;Total War Medieval;Shogun Total War;Shogun 2 Total War;Total War Shogun 2;Total War Warhammer;Total War Warhammer II;Total War Warhammer III;Total War Attila;Total War Pharaoh;Total War Three Kingdoms;Total War Saga Troy;TW;TW Medieval;MTW2;M2TW;RTW;Rome Total War remastered;Total War Rome Remastered|260|407
+Le général à cheval et la formation de piquiers
+Tu gères la campagne au tour par tour, puis tu commandes tes troupes en temps réel.
+Ici, un seul ordre fait avancer tout un régiment de piquiers.
+Age of Empires|Stronghold|Knights of Honor
+33,304 66,272 130,257 177,261 159,271 81,282 75,327 85,294 91,289 136,289 125,306 85,303 92,331 128,304 152,346 151,274 179,282 233,272 228,308 203,302 156,319 154,357 219,316 238,362 247,280 259,292 354,296 333,307 358,317 295,321 251,328 250,372 273,326 322,327 318,383 335,410 354,371 373,368 364,356 349,354 344,338 373,329 387,340 395,355 387,366 427,356 452,359 423,371 393,377 391,404 401,397 448,388 442,440 413,434 438,469 418,507 410,502 417,479 398,465 389,505 398,516 374,517 381,475 339,456 345,494 363,506 349,511 326,485 321,507 306,512 311,478 288,497 296,463 194,476 121,473 90,458 48,431 45,389 61,357 62,326
+
+ballon|Clash of Clans|Clash of Clan;Clash des clans;Clash of the Clans;Clashofclans;COC;C O C;Clash clans;Clash clan;Clash of Clans Supercell;Clash of clans mobile|700|82
+Le ballon rouge qui lâche une bombe
+Améliore ton hôtel de ville et attaque les villages des autres joueurs.
+Le ballon vise en priorité les défenses adverses.
+Clash Royale|Boom Beach|Castle Clash
+606,201 612,191 620,185 615,178 625,159 631,160 643,146 650,131 637,120 652,112 627,69 624,35 630,3 636,0 750,0 759,10 801,4 833,16 861,18 883,30 923,29 876,36 832,27 806,36 775,33 768,64 738,106 750,122 762,136 775,106 773,129 759,144 755,162 742,181 747,151 729,147 726,186 672,190 665,153 647,165 635,159 625,174 627,188 642,197 648,213 635,228 620,228 609,219
+
+belier|Stronghold|Stronghold 1;Stronghold 2;Stronghold 3;Stronghold HD;Stronghold Definitive Edition;Stronghold Crusader;Stronghold Crusader II;Stronghold Crusader 2;Stronghold Crusader HD;Stronghold Crusader Extreme;Stronghold Crusader Definitive Edition;Stronghold Legends;Stronghold Warlords;Stronghold Kingdoms;Crusader Stronghold|1300|355
+Les défenseurs qui versent de l’huile sur le bélier
+Tes paysans adorent les rations supplémentaires mais détestent les impôts.
+Des ingénieurs remplissent leurs chaudrons d’huile bouillante pour défendre les remparts.
+Mount & Blade II: Bannerlord|Age of Empires II|The Settlers
+1059,439 1072,406 1093,373 1109,377 1100,393 1114,409 1130,383 1158,371 1179,367 1194,369 1208,340 1246,318 1287,310 1298,228 1288,202 1304,185 1298,155 1313,141 1330,143 1358,166 1362,179 1374,159 1355,146 1396,139 1411,151 1416,185 1432,153 1428,136 1453,132 1481,150 1483,175 1443,189 1437,214 1421,218 1395,338 1419,338 1429,356 1421,372 1381,380 1397,415 1370,422 1350,411 1320,428 1264,438 1230,437 1197,445 1172,438 1143,447 1111,445 1100,439 1086,446
+1348,312 1368,211 1385,187 1411,188 1380,335 1365,320
+1305,311 1326,206 1344,183 1352,189 1329,311
+
+cartes|Clash Royale|Clash Royal;Clashroyale;Clash Royale Supercell;Clash Royale mobile;CR;Clash Royal mobile;Clash royale de Supercell;Clash royale jeu|753|508
+La princesse aux cartes et les tours couronnées
+Huit cartes dans ton deck et une jauge d’élixir à surveiller.
+Les troupes invoquées traversent la rivière pour abattre les tours de l’autre camp.
+Clash of Clans|Hearthstone|Rush Royale
+567,577 571,500 587,498 591,441 581,428 580,400 597,398 595,357 607,344 630,342 637,329 646,346 672,356 663,397 677,403 677,428 664,444 668,520 685,531 666,544 651,550 643,567
+607,594 666,563 698,511 725,464 688,503 674,489 688,451 716,401 700,387 730,369 753,401 742,424 786,432 804,399 781,404 753,366 789,346 819,343 849,346 837,389 805,404 787,436 795,458 821,449 850,452 805,475 785,569 782,598 718,608 665,598
+845,390 849,375 868,384 893,364 885,340 871,351 865,325 842,318 900,304 913,324 924,304 944,312 975,305 960,327 944,326 930,361 876,394 851,381
+953,429 951,402 973,402 967,369 985,347 1001,350 1007,337 1040,350 1041,379 1032,400 1052,402 1044,546 1057,565 1049,585 970,584 945,574 957,500
+
+farine|The Settlers|Settlers;The Settlers 1;The Settlers 2;The Settlers II;The Settlers 3;The Settlers III;The Settlers IV;The Settlers 4;The Settlers 5;The Settlers 6;The Settlers 7;The Settlers New Allies;The Settlers Bâtisseurs d'empire;The Settlers L'héritage des rois;Die Siedler;Serf City;The Settlers Online;Settlers Online;Les Colons|1351|575
+Les porteurs qui transportent la farine du moulin au four
+Pose des drapeaux et trace des routes pour organiser le travail de tes colons.
+Les porteurs assurent le relais entre les artisans de chaque chaîne de production.
+Banished|Farthest Frontier|Foundation
+1060,509 1089,501 1111,501 1113,477 1179,459 1269,452 1306,486 1295,492 1299,571 1311,572 1325,550 1302,533 1313,513 1331,505 1351,522 1341,545 1364,530 1373,535 1408,544 1411,587 1432,554 1417,538 1419,525 1442,516 1464,529 1457,545 1464,558 1485,536 1512,545 1533,488 1579,483 1579,466 1601,465 1609,480 1648,499 1672,541 1672,616 1591,608 1565,621 1509,629 1504,596 1465,604 1486,635 1472,647 1447,616 1410,646 1396,643 1401,628 1425,606 1392,597 1361,601 1370,626 1381,628 1363,638 1330,604 1299,633 1283,629 1296,615 1221,612 1202,641 1156,645 1127,633 1102,585 1104,531 1061,545
+
+catapulte|Chivalry 2|Chivalry;Chivalry II;Chivalry Medieval Warfare;Chivalry 1;Chivalry 2 Medieval Warfare;Chiv;Chiv2;Chivalry Deadliest Warrior;Chivalry Two;Chevalerie 2|198|772
+Le chevalier projeté par la catapulte
+Les Agathiens et l’Ordre de Mason se disputent le champ de bataille.
+La catapulte peut expédier un coéquipier par-dessus les murailles.
+Mordhau|For Honor|Mount & Blade: Warband
+0,772 10,726 28,721 43,697 62,707 69,689 86,676 101,689 98,705 126,707 131,693 141,693 139,671 150,656 181,651 195,663 188,684 177,684 171,697 257,694 261,722 293,786 313,784 330,805 323,838 299,840 278,836 217,852 185,873 153,874 91,857 55,862 80,875 53,874 33,837 37,817 17,807 0,856
+162,780 184,741 195,782
+219,789 239,738 275,780
+240,604 245,588 264,604 279,581 266,577 280,558 300,556 312,579 325,583 336,570 347,553 365,555 357,569 338,590 359,603 385,601 396,580 410,586 403,611 383,619 358,620 323,644 297,628 296,616 270,626
+
+pretre|Age of Empires|Age of Empires II;Age of Empire;Age of Empire 2;Age of Empires 2;Age of Empires I;Age of Empires III;Age of Empires IV;Age of Empires Definitive Edition;Age of Empires 2 Definitive Edition;Age of Empires II Definitive Edition;Age of Empires 2 Age of Kings;Age of Empires II The Age of Kings;The Age of Kings;The Conquerors;AoE;AoE1;AoE2;AoE3;AoE4;AoE II;AoE III;AoE IV;AOE2DE;AOE II DE;Age of Empires II HD;Age of Empires 2 HD;L'âge des empires|405|779
+Le moine en bleu et le soldat agenouillé
+« Wololo ! » Et voilà un ennemi qui change de camp.
+Au terme de la conversion, le soldat rouge portera les couleurs du moine.
+Age of Mythology|Rise of Nations|Empire Earth
+300,911 331,889 351,842 376,775 366,740 379,716 384,695 405,685 419,698 437,719 453,707 461,710 468,643 444,642 443,628 466,628 466,605 477,606 477,625 502,625 498,642 474,641 475,688 468,716 459,912 455,915 461,714 452,722 455,766 427,773 438,905 403,913 344,922
+466,917 487,907 475,850 494,835 516,833 525,813 503,826 492,814 494,781 500,762 510,771 511,798 521,778 535,777 519,762 525,735 547,730 560,749 553,768 561,809 565,832 578,827 601,882 573,849 581,881 602,896 611,885 628,910 619,925 605,910 548,911 513,871 502,869 507,917
+509,719 519,709 557,709 576,719 562,728 528,728
+
+duel|For Honor|For Honour;Forhonor;For Honor Ubisoft;For Honor 2017;For Honor Marching Fire;For Honor marching fire edition;For Honor édition standard|917|757
+Le combat entre chevalier, samouraï et Viking
+Choisis l’une des trois directions de garde pour parer au bon moment.
+Les trois factions d’origine croisent ici leurs lames dans une seule mêlée.
+Chivalry 2|Mordhau|Kingdom Come: Deliverance
+629,902 667,831 629,809 651,759 706,702 750,690 774,680 791,687 800,725 827,707 838,703 893,652 877,623 902,643 927,620 909,652 991,726 1021,743 1067,740 1057,706 1043,669 1061,665 1067,697 1084,665 1100,664 1085,691 1133,698 1151,746 1130,773 1182,765 1186,779 1142,790 1206,803 1202,813 1156,798 1228,896 1220,906 1166,857 1120,867 1102,847 1041,852 1035,895 1043,910 992,908 1021,893 1024,834 1068,796 1081,770 1011,749 984,734 907,658 880,713 894,685 919,670 934,685 934,712 953,742 942,755 970,805 1007,878 1016,884 980,883 954,822 906,803 873,817 826,885 768,888 774,838 683,837 653,889 664,903
+786,877 811,826 789,798 789,751 835,714 892,657 855,718 849,726 879,756 822,815 852,813 806,875
+
+forge|Kingdom Come: Deliverance II|Kingdom Come;Kingdom Come Deliverance;Kingdom Come Deliverance 2;Kingdom Come 2;Kingdom Come II;KCD;KCD1;KCD2;KCDII;KC2;KCD II;Deliverance 2;Deliverance II;Kingdom Come Deliverance de Warhorse;Kingdom Come Deliverance II 2025;Kingdom Come Deliverance 2 Royal Edition|1354|786
+L’apprenti qui façonne une épée à la forge
+Henry de Skalice, fils de forgeron, parcourt la Bohême du XVe siècle.
+Pour forger une bonne lame, chauffe le métal et trouve le bon rythme au marteau.
+Mount & Blade II: Bannerlord|Medieval Dynasty|Gothic II
+1258,920 1264,907 1280,890 1287,852 1309,817 1324,765 1340,764 1322,731 1337,713 1375,706 1395,687 1425,688 1438,703 1427,722 1411,726 1454,748 1472,779 1506,806 1527,811 1523,830 1504,831 1476,850 1479,865 1499,877 1507,933 1361,933 1367,877 1393,867 1380,856 1333,855 1315,867 1290,913 1274,923
+1393,803 1406,752 1441,776 1487,802 1493,813 1412,813
+1469,691 1558,624 1592,632 1631,663 1665,676 1662,867 1644,857 1640,810 1534,810 1528,796 1492,770 1490,706

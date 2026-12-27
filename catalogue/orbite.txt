@@ -1,0 +1,103 @@
+Panique au port lunaire|Sérigraphie spatiale|Une météorite vient de percer le flanc d’un vaisseau. Pendant l’évacuation, les mécaniciens de la base découvrent que la cargaison a des pattes.|#66d4db|67 53 2.4
+
+invasion|Space Invaders|Space Invader;Spaceinvaders;Space Invaders Extreme;Les envahisseurs de l'espace;Les envahisseurs;Space Invaders Part II;Space Invaders 1978;SI|150|95
+Les rangs de crabes mécaniques et la tourelle en contrebas
+À chaque changement de sens, la formation se rapproche du canon.
+La formation descend par rangs entiers et accélère à chaque perte. Gare au dernier envahisseur !
+Galaxian|Defender|Xevious
+20,340 30,314 49,305 53,298 87,300 95,290 94,278 102,274 125,154 119,150 122,144 128,143 133,152 108,277 106,299 137,308 145,325 157,373 119,358 80,345
+66,56 71,36 80,28 95,27 105,32 115,58 101,44 81,43 73,56
+117,61 124,43 136,35 146,35 155,39 164,61 152,49 134,50 126,62
+169,68 175,50 185,42 201,42 216,63 205,56 188,56 182,65
+219,75 227,56 234,49 252,49 265,66 252,63 238,68 233,74
+259,81 268,62 280,55 292,57 304,78 292,70 277,70 266,83
+34,97 41,77 54,68 70,70 83,94 68,84 52,87 43,99
+86,104 91,87 102,77 118,76 131,102 118,91 104,93 96,107
+139,112 145,90 163,82 175,87 184,108 170,96 158,98 147,113
+193,118 196,99 208,90 225,90 237,111 225,102 209,104 202,121
+239,121 246,99 258,93 272,96 288,116 274,110 254,109 248,120
+24,151 32,123 44,114 61,115 76,140 56,131 39,134 33,150
+81,155 87,132 102,121 118,121 129,142 118,141 95,142 89,155
+135,150 143,135 151,125 168,125 183,150 168,141 155,143 149,157
+188,160 193,139 206,131 221,135 237,159 220,146 204,147 199,162
+
+roches|Asteroids|Astéroïdes;Asteroide;Asteroid;Asteroids Deluxe;Asteroids Atari;Atari Asteroids;Asteroids Recharged;Asteroids 1979|926|72
+Le vaisseau triangulaire qui brise les blocs de roche
+Dans ce classique d’Atari, sortir de l’écran par un bord fait réapparaître de l’autre côté.
+Le petit triangle pivotant et les rochers aux arêtes de lumière évoquent l’affichage vectoriel de la borne. Chaque tir fragmente le danger.
+Lunar Lander|Spacewar!|Gravitar
+666,65 751,95 851,110 849,113 753,99 672,126 690,106 641,111 634,104 678,102 667,98 599,94 666,86 686,88
+843,65 889,15 962,6 990,32 997,66 972,124 909,151 894,125 898,111 883,100 861,93
+846,115 863,111 876,135 854,173 822,163 830,139
+1024,58 1044,39 1079,31 1090,48 1062,83 1033,76
+1107,21 1138,0 1161,0 1179,13 1165,32 1125,45 1110,39
+801,45 822,31 832,41 824,53 808,62 799,59
+960,157 989,137 995,150 981,171 966,179 958,171
+879,182 900,170 908,180 906,191 886,199
+754,77 778,64 786,70 781,79 757,85
+
+rayon|Galaga|Galaga 1981;Galaga 88;Galaga '88;Galaga Legions;Galaga Wars;Galaga Namco;Galaga Arcade|1432|85
+Le scarabée doré et son rayon de capture
+Laisse le chef ennemi capturer ton chasseur, puis libère-le pour doubler ta puissance de feu.
+Le rayon tracteur des grands insectes permet de récupérer un second vaisseau. Deux chasseurs côte à côte tirent deux fois plus.
+Space Invaders|1942|Galaxian
+1264,60 1294,55 1318,58 1342,77 1350,60 1343,54 1346,49 1282,26 1348,47 1356,71 1387,53 1414,44 1442,45 1477,55 1552,18 1607,1 1662,4 1668,15 1656,31 1614,66 1574,78 1614,96 1625,122 1609,134 1551,123 1545,136 1520,126 1535,158 1529,167 1518,140 1494,129 1460,112 1482,141 1473,162 1476,135 1452,108 1441,119 1439,108 1421,99 1432,127 1422,163 1426,133 1415,115 1404,121 1428,240 1296,249 1362,129 1351,122 1332,144 1337,128 1346,115 1335,90 1318,67 1291,59
+
+vrille|Star Fox|Starfox;Star Wing;Starwing;Lylat Wars;Lylatwars;Star Fox 64;Starfox 64;Star Fox Adventures;Star Fox Zero;Star Fox Assault;Star Fox 2;SF64;SF;Starfox Adventures|348|225
+Le pilote aux oreilles pointues dans le chasseur bleu
+En pleine mission, Peppy conseille de faire un tonneau pour renvoyer les tirs.
+La vrille du pilote animalier dessine dans le ciel la fameuse manœuvre défensive de l’escadrille Fox.
+Panzer Dragoon|After Burner|Ace Combat
+146,238 416,143 379,186 402,197 417,219 450,226 465,237 562,211 599,193 611,174 596,178 559,184 505,169 473,155 469,137 493,128 527,131 572,145 598,160 588,138 553,118 492,103 439,91 397,94 434,83 494,90 568,114 602,137 623,162 621,193 599,219 543,239 462,252 428,270 502,372 245,279
+499,140 530,141 586,164 560,169 520,162 488,151 483,145
+
+fusee|Kerbal Space Program|KSP;Kerbal;Kerbal Space;Kerbal Space Programme;Kerbal Space Program 1;KSP1;Kerbal Space Program 2;KSP2;Kerbalspaceprogram;Kerbal Space Simulator|686|271
+Le pilote vert aux commandes d’une fusée bricolée
+Sur Kerbin, l’aventure commence au hangar. Encore faut-il construire une fusée qui tienne debout.
+La capsule du petit pilote vert a l’air de perdre un propulseur. Comme au centre spatial des Kerbals, l’assemblage fait partie du défi.
+Space Engineers|Astroneer|SimpleRockets 2
+568,319 592,304 599,284 608,265 628,244 633,245 655,212 679,215 681,187 695,168 718,157 740,165 754,183 755,205 746,225 724,232 716,254 725,260 742,248 750,280 726,330 700,320 703,344 693,389 679,355 664,351 624,433 634,379 604,394 630,349 598,353 620,320 600,315 578,350 585,318
+748,324 771,321 790,303 806,307 813,320 796,349 777,351 746,373 754,353 739,353 769,338
+
+incendie|FTL — Faster Than Light|FTL;Faster Than Light;Faster than Light FTL;FTL Faster than Light;FTL Advanced Edition;FTL AE;Faster Than Light Advanced Edition;Faster then Light|1311|432
+Le grand vaisseau rouge aux salles en feu
+Ouvrir les sas pour évacuer l’oxygène peut sauver ton équipage d’un incendie.
+Cette coupe du vaisseau permet d’envoyer ses hommes de salle en salle. À chaque saut, on arbitre entre réparations, énergie et survie.
+Starbound|Into the Breach|EVE Online
+920,434 946,411 1008,388 1077,368 1162,363 1182,343 1249,340 1267,359 1313,350 1382,356 1539,369 1617,303 1672,289 1672,342 1650,379 1672,393 1672,479 1639,489 1664,528 1665,540 1576,537 1552,489 1413,497 1440,534 1397,535 1367,494 1171,497 1146,529 1117,531 1131,492 1116,489 1060,551 1032,547 1070,487 1052,480 1010,484 970,487 928,462
+
+cristal|StarCraft|Star Craft;Starcraft Brood War;Brood War;Starcraft II;Starcraft 2;SC;SC1;SC2;SCBW;Starcraft Remastered;Wings of Liberty;Starcraft Wings of Liberty;Starcraft II Wings of Liberty|207|597
+Le robot qui taille les cristaux bleus
+Un VCS terran rentre avec du minerai. Il lui faudra aussi du gaz vespène.
+Le minerai bleu et le gaz vert alimentent les bases des Terrans, des Zergs et des Protoss. Un ouvrier fait la navette vers les gisements.
+Command & Conquer|Warcraft III|Supreme Commander
+0,364 31,410 30,471 109,402 137,439 130,500 164,470 183,507 178,542 184,541 197,524 236,519 278,537 300,559 301,597 322,612 321,653 306,674 287,674 263,661 251,650 239,658 273,710 302,724 308,741 253,746 245,732 205,678 189,680 175,727 150,734 134,711 151,672 189,640 201,632 178,609 144,640 116,704 121,716 156,740 205,774 124,753 48,710 0,706
+69,815 34,784 33,764 20,740 68,750 84,783 108,824 116,881 93,893 89,845
+
+feu|Outer Wilds|Outerwilds;Outer Wild;Outer Wilds Echoes of the Eye;Echoes of the Eye;OW;Outer Wilds Archaeologist Edition;Outer Wilds EOTE|442|703
+L’astronaute au feu de camp et son banjo
+Dans vingt-deux minutes, le Soleil explose. Tu as le temps de griller une guimauve.
+Le banjo des explorateurs et le signal des voyageurs rythment la boucle temporelle. Un feu de camp permet aussi de laisser filer le temps.
+The Outer Worlds|Firewatch|The Long Dark
+347,659 357,639 378,630 369,615 377,589 394,571 425,570 447,580 466,602 466,633 455,648 461,665 450,667 471,684 501,669 558,651 557,641 575,638 579,655 560,659 554,654 510,676 515,693 497,699 519,704 534,730 550,796 567,813 562,824 519,826 502,807 480,762 465,767 437,799 388,775 360,749 353,702
+316,670 328,674 346,722 366,777 391,778 409,798 408,825 388,850 360,852 338,836 331,812 339,791 351,784 332,725 311,686
+543,717 558,724 579,682 581,664 593,688 600,731 611,712 626,736 626,759 645,761 637,788 563,795 548,770 544,752
+621,672 632,656 654,655 683,667 698,687 705,677 694,666 697,655 707,664 705,684 714,705 706,724 678,737 678,788 663,789 661,749 647,759 633,757 651,733 632,715
+
+analyse|No Man’s Sky|No Mans Sky;No Man Sky;No man's sky beyond;No manssky;Nomanssky;NMS;No Man's Sky Next;No Man's Sky Origins;No Man's Sky Atlas Rises;No Man's Sky Worlds;No Men Sky|837|728
+Le voyageur orange qui scanne une nouvelle espèce
+Un multi-outil analyse la faune des planètes et l’Atlas guide le voyageur.
+Le viseur d’analyse identifie les créatures et les plantes d’une planète inexplorée. Chaque découverte peut ensuite être baptisée.
+Astroneer|The Outer Worlds|Spore
+685,922 688,907 706,889 714,848 746,798 758,756 745,723 738,700 751,643 766,625 790,619 791,592 787,587 797,577 805,583 801,598 797,616 832,622 837,608 861,592 884,592 904,619 903,643 882,664 897,695 916,680 915,654 961,651 954,676 936,678 944,699 911,724 878,732 900,777 896,859 906,881 930,888 931,900 863,906 861,866 848,811 817,783 757,854 735,909 721,927
+961,654 1085,624 1145,643 1138,646 1100,645 1053,653 1036,679 1058,684 1062,707 1053,716 959,676
+917,775 946,764 934,751 977,749 976,739 1033,753 1039,735 1068,707 1062,679 1041,677 1053,657 1100,649 1137,653 1115,666 1156,680 1131,692 1152,707 1130,708 1132,740 1112,716 1095,767 1077,791 1081,831 1100,866 1086,867 1056,805 1046,865 1034,868 1032,806 981,793 979,848 995,875 970,875 956,799 949,811 943,862 924,870 934,810 916,820 929,794 910,801
+
+imposteur|Among Us|AmongUs;Amoung Us;Amogus;Amung us;Among Us VR;Among Us 3D;Among;Amon Gus;AMU;AU|1342|812
+Le technicien caché dans l’aération derrière son collègue
+Un sabotage, un corps découvert, une réunion d’urgence. Qui ment à l’équipage ?
+L’un raccorde des fils pendant que l’autre se glisse dans un conduit. Voter pour le bon imposteur demande parfois un alibi solide.
+Goose Goose Duck|Project Winter|Fall Guys
+1196,884 1305,649 1451,640 1461,674 1462,870 1388,898 1339,901 1316,909 1296,906 1274,898 1283,876 1247,892
+1479,664 1495,635 1518,625 1511,605 1529,588 1552,591 1568,609 1571,633 1592,651 1603,645 1615,657 1610,672 1586,691 1572,724 1588,767 1581,809 1595,852 1550,858 1530,764 1511,855 1479,859 1484,798 1474,741 1484,704
+1619,648 1624,647 1628,677 1620,714 1615,749 1629,766 1622,772 1605,743 1614,701

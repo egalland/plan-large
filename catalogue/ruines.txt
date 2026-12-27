@@ -1,0 +1,88 @@
+L’arche des disparus|Affiche d’aventure entre deux guerres|Un avion vient de percuter l’arche. Tandis que le temple s’effondre, les rescapés cherchent un passage jusqu’à l’autre rive.|#ff9b48|52 40 1.65
+
+parachute|Just Cause|Just Cause 1;Just Cause 2;Just Cause 3;Just Cause 4;Just Cause II;Just Cause III;Just Cause IV;Justcause;JC;JC1;JC2;JC3;JC4;Just Cause 3 XXL;Just Cause 4 Reloaded;Just Cause 4 Complete Edition;Just Cause de Rico Rodriguez|469|44
+Le parachutiste qui s’accroche à la jeep
+Rico Rodriguez déstabilise des dictatures à coups d’explosions.
+Le grappin permet de passer du parachute à un véhicule en pleine course.
+Mercenaries|Far Cry|Saints Row
+352,54 363,21 370,0 547,0 578,11 617,47 622,63 605,86 569,117 554,113 473,144 461,160 466,170 450,197 441,195 455,170 439,165 431,176 381,209 368,205 213,271 196,271 194,269 209,266 370,199 412,163 392,160 370,173 373,154 392,147 422,149 418,139 434,128 361,57
+375,58 399,59 445,60 490,78 548,106 475,138 459,125 454,137 442,142 443,126
+78,275 127,276 102,232 141,256 116,209 164,237 174,186 192,207 225,185 212,222 250,200 223,253 207,260 168,271 210,286 269,252 248,282 280,281 258,308 233,307 226,325 132,309 123,293 91,291
+
+filet|Uncharted|Uncharted 1;Uncharted 2;Uncharted 3;Uncharted 4;Uncharted Drake's Fortune;Drake's Fortune;Uncharted Among Thieves;Uncharted 2 Among Thieves;Uncharted 3 Drake's Deception;Uncharted 3 L'illusion de Drake;L'illusion de Drake;Drake's Deception;Uncharted 4 A Thief's End;Uncharted A Thief's End;A Thief's End;Uncharted The Lost Legacy;The Lost Legacy;Uncharted Golden Abyss;Uncharted Nathan Drake Collection;Uncharted Legacy of Thieves;Uncharted Legacy of Thieves Collection;Uncharted III;Uncharted IV;UC3;U3;UC;UC1;UC2;UC4;U4;U2;Uncharted la fin d’un voleur;Uncharted 4 la fin d’un voleur|956|352
+L’explorateur agrippé au filet de l’avion
+Nathan Drake n’a jamais eu le vertige, même en cherchant l’Atlantide des sables.
+Le filet de fret rappelle les acrobaties aériennes du troisième épisode.
+Tomb Raider|Broken Sword|The Last Guardian
+768,214 857,160 843,120 847,68 881,120 895,121 909,90 950,68 1012,67 1040,61 1021,26 1026,23 1050,59 1078,58 1093,69 1245,0 1309,0 1228,56 1157,91 1100,83 1085,114 1057,124 1036,113 1018,125 998,133 983,190 974,253 959,262 944,298 936,312 916,308 906,287 937,220 961,160 980,126 931,147 894,190 803,216
+876,481 893,450 881,416 891,391 930,383 946,343 949,308 956,279 965,262 976,261 972,279 971,299 967,332 980,328 987,312 1002,321 996,348 1002,359 1011,346 1023,340 1059,359 1031,396 991,392 981,373 960,393 961,428 944,444 923,469 911,464 936,418 910,423 906,457 887,484
+
+sable|Prince of Persia|Prince de Perse;Le Prince de Perse;Prince of Persia 1;Prince of Persia 2;Prince of Persia 3;Prince of Persia 3D;Prince of Persia Les Sables du temps;Prince of Persia The Sands of Time;Les Sables du temps;The Sands of Time;Sables du Temps;POP;POP SOT;Prince of Persia L'âme du guerrier;Prince of Persia Warrior Within;Prince of Persia Les Deux Royaumes;Prince of Persia The Two Thrones;Les Deux Royaumes;L'âme du guerrier;Prince of Persia 2008;Prince of Persia Les Sables oubliés;Prince of Persia The Forgotten Sands;Prince of Persia The Lost Crown;The Lost Crown;Prince of Persia remake|1517|129
+La course sur la paroi au-dessus des pointes
+Une dague magique permet de remonter le temps après un saut manqué.
+La traînée de sable accompagne une course à l’horizontale sur le mur.
+Mirror’s Edge|Tomb Raider|Assassin’s Creed
+1409,295 1423,266 1453,218 1415,234 1407,220 1469,184 1479,154 1495,143 1509,118 1471,125 1456,149 1440,161 1433,152 1460,128 1466,112 1505,104 1538,98 1535,85 1510,93 1463,97 1490,84 1515,83 1543,71 1565,78 1562,99 1592,109 1614,105 1626,82 1637,88 1631,113 1596,129 1554,126 1520,153 1561,156 1569,164 1563,195 1552,228 1577,230 1564,246 1539,254 1533,214 1548,181 1497,197 1454,248 1431,270 1420,304
+1442,375 1453,335 1462,361 1471,318 1480,353 1492,308 1500,346 1514,302 1525,326 1537,293 1545,306 1555,283 1566,310 1581,252 1593,288 1609,244 1620,282 1639,238 1650,265 1663,219 1672,268 1495,353 1444,380
+
+cage|Far Cry 3|Far Cry;Far Cry 1;Far Cry 2;Far Cry 4;Far Cry 5;Far Cry 6;Far Cry III;Farcry3;FC3;FC 3;FC III;Far Cry 3 Classic Edition;Far Cry 3 Deluxe Edition;Far Cry trois;Far Cry de Ubisoft;FarCry;FC|360|441
+L’archer qui libère un tigre près de l’avant-poste
+Vaas aime demander si tu connais la définition de la folie.
+Ouvre une cage à distance et le fauve sèmera la panique parmi les gardes.
+Just Cause 3|Crysis|Metal Gear Solid V
+8,408 34,385 79,377 14,375 41,358 103,372 115,354 134,356 135,371 126,384 151,393 161,352 172,361 181,393 195,402 180,407 153,440 140,450 147,490 115,477 104,456 53,466 24,452 47,418 77,389 41,405
+158,456 169,421 207,400 258,405 292,424 275,443 315,418 353,403 396,413 408,423 415,431 389,449 404,461 399,475 379,465 370,451 299,479 293,503 265,507 231,500 206,489 173,486
+405,496 425,469 458,457 426,452 423,441 449,430 454,400 506,387 535,375 535,331 575,353 539,352 541,375 591,405 600,454 593,470 579,433 548,430 546,463 536,494 484,497 494,480 525,461 478,456 463,495
+
+voltige|Tomb Raider|Tomb Rider;Tomb Raider 1;Tomb Raider 2;Tomb Raider 3;Tomb Raider II;Tomb Raider III;Tomb Raider IV;Tomb Raider V;Tomb Raider La Révélation finale;Tomb Raider Sur les traces de Lara Croft;Tomb Raider L'Ange des ténèbres;Tomb Raider Legend;Tomb Raider Anniversary;Tomb Raider Underworld;Tomb Raider 1996;Tomb Raider 2013;Lara Croft;Lara Croft Tomb Raider;Lara Croft Tomb Raider Legend;Rise of the Tomb Raider;Rise of Tomb Raider;Shadow of the Tomb Raider;Tomb Raider I II III Remastered;Tomb Raider Remastered;TR1;TR2;TR3;TR;ROTTR;SOTTR|685|402
+L’archéologue qui tire avec deux pistolets en plein salto
+Dans le premier épisode, Lara Croft part au Pérou sur les traces du Scion.
+La paire de pistolets et les sauts acrobatiques évoquent ses premières aventures.
+Uncharted|Prince of Persia|Spelunky
+625,406 631,384 640,368 670,371 659,342 655,317 695,307 722,296 758,278 752,310 731,321 720,315 687,328 711,352 713,371 701,388 783,373 800,360 836,364 830,370 808,370 798,381 778,380 732,400 729,410 771,410 781,416 791,406 826,406 815,414 793,415 784,423 733,427 720,424 718,449 703,478 679,485 661,473 665,454 690,443 677,438 653,439 631,427 630,413
+
+fuite|Temple Run|Temple Run 1;Temple Run 2;Temple Run Brave;Temple Run Oz;Temple Run Classic;Temple run mobile;Templerun;Temple Run Imangi;TRun|1361|418
+Le fugitif, les pièces d’or et le singe lancé à ses trousses
+Tu as dérobé l’idole. Glisse le doigt pour sauter, tourner ou passer sous les obstacles.
+La piste de pièces file devant le coureur, poursuivi par les gardiens du temple.
+Subway Surfers|Pitfall!|Lara Croft: Relic Run
+1162,384 1174,361 1206,336 1234,320 1259,317 1268,340 1296,352 1307,397 1290,428 1264,429 1260,410 1280,395 1264,382 1248,395 1227,424 1225,437 1206,435 1195,419 1198,395 1186,392 1193,421 1171,424
+1312,436 1322,405 1336,388 1356,382 1314,376 1323,367 1314,362 1332,358 1356,365 1361,355 1351,350 1369,345 1382,345 1390,357 1399,362 1420,365 1427,390 1411,394 1410,376 1393,380 1386,417 1389,436 1364,482 1349,504 1345,525 1328,526 1335,509 1347,476 1364,443 1347,451 1335,444 1354,409 1345,398 1329,419 1323,446
+1182,441 1203,441 1237,453 1278,475 1318,471 1328,489 1317,505 1295,493 1262,488 1230,470 1207,447
+
+fouet|Indiana Jones et le Cercle ancien|Indiana Jones;Indy;Indiana Jones and the Great Circle;Indiana Jones le Cercle ancien;Le Cercle ancien;Cercle ancien;Indiana Jones et le grand cercle;Indiana Jones and the Great Circle 2024;The Great Circle;Great Circle;Indiana Jones 2024;Indiana Jones and the Fate of Atlantis;Indiana Jones et le Mystère de l'Atlantide;Indiana Jones et la Dernière Croisade;Indiana Jones et le tombeau de l'empereur;Indiana Jones and the Emperor's Tomb;Indiana Jones et la Machine infernale;Indiana Jones and the Infernal Machine;Indiana Jones Raiders of the Lost Ark;Raiders of the Lost Ark;IJ|204|783
+L’aventurière au fouet devant un cobra et une énorme boule de pierre
+Après un vol au Marshall College, le docteur Jones part pour le Vatican et Gizeh.
+Un trésor, un fouet et des serpents. Tout ce que le docteur Jones aime, à un détail près.
+Uncharted|Tomb Raider|Pitfall!
+112,815 132,781 155,748 179,743 183,729 204,701 225,680 250,679 279,694 292,706 262,714 270,729 263,743 244,741 286,766 294,776 340,786 361,778 374,769 397,737 445,717 485,713 522,721 542,733 545,749 532,764 503,766 485,779 483,788 510,793 486,798 476,786 483,772 530,757 536,740 523,729 477,720 427,729 406,742 380,776 383,790 369,807 341,803 331,798 289,803 269,796 245,823 274,847 317,887 338,941 277,941 222,885 202,901 154,871 177,849 191,837 151,833
+119,689 149,633 180,604 233,579 296,585 335,633 344,692 338,746 310,779 272,747 295,705 253,671 208,683 168,736 143,749
+365,889 383,874 440,878 445,867 416,844 410,819 429,803 454,800 458,819 440,815 461,854 460,884 438,900 373,901
+
+gueules|Pitfall!|Pitfall;Pitfall 1;Pitfall Atari;Pitfall 1982;Pitfall Harry;Pitfall Activision;Pitfall 2600;Pitfall II;Pitfall 2;Pitfall The Mayan Adventure;Pitfall L'aventure maya;Pitfall The Lost Expedition;Pitfall La grande aventure|855|624
+Le coureur qui prend appui sur les crocodiles
+Harry explore la jungle sur Atari 2600. Tu as vingt minutes pour récupérer les trésors.
+Attends que les crocodiles ferment la gueule pour leur sauter dessus.
+Jungle Hunt|Adventure Island|Temple Run
+742,692 755,673 785,656 812,646 831,630 818,626 825,610 836,611 841,589 814,593 803,613 790,607 798,596 820,576 855,575 865,563 889,568 883,591 890,602 924,598 914,606 885,610 870,599 844,619 887,632 902,652 918,680 937,675 935,684 913,689 889,647 853,644 799,671 759,680 751,691 758,694 749,697
+631,731 669,706 688,703 706,709 748,698 763,698 764,709 729,727 685,732
+822,726 843,704 863,698 879,707 933,689 944,695 935,707 894,722 845,729
+969,721 993,701 1009,697 1020,694 1068,678 1079,688 1064,702 1026,715
+
+nage|Jungle Hunt|Jungle King;Jungle Hunt Atari;Jungle Hunt 1982;Jungle King 1982;Jungle Hunt Taito;Jungle King Taito;Jungle Hunt arcade;Jungle Hunt Atari 2600|758|860
+Le nageur qui affronte un crocodile sous l’eau
+Après les lianes, le deuxième tableau de ce jeu d’arcade de Taito se passe sous l’eau.
+Un couteau pour se défendre, une réserve d’air à surveiller et des crocodiles à éviter.
+Pitfall!|Adventure Island|Congo Bongo
+584,821 615,809 638,820 678,845 701,840 719,838 766,844 783,828 808,834 812,852 819,864 804,868 793,863 801,881 836,884 847,874 888,852 859,876 857,891 845,885 834,897 788,890 773,876 728,871 660,869 631,861 653,854 628,831 604,823
+904,821 926,816 964,832 976,828 999,834 1042,846 1067,853 1101,874 1070,875 1046,890 1014,921 964,911 904,908 901,897 972,873 979,859 933,843 916,842
+
+corde|Spelunky|Spelunky 1;Spelunky 2;Spelunky II;Spelunky HD;Spelunky Classic;Spelunky Original;Spelunky 2008;Spelunky 2012;Spelunky de Derek Yu;Spelunky PS Vita;Spelunky Classic HD|1341|724
+Le spéléologue qui tend la main à un chien sur les pierres précieuses
+À chaque mort, les galeries se recomposent entièrement.
+Ramener un animal à la sortie rapporte un cœur de vie.
+SteamWorld Dig|Cave Story|Rogue Legacy
+1254,940 1280,827 1273,823 1283,802 1262,787 1267,753 1289,739 1301,716 1276,715 1270,702 1290,676 1318,646 1323,626 1315,550 1325,549 1334,617 1329,650 1336,670 1328,683 1360,687 1364,660 1395,650 1413,664 1426,665 1425,682 1409,684 1397,714 1384,710 1402,734 1457,776 1487,775 1462,783 1491,798 1464,798 1390,751 1365,749 1395,782 1381,828 1359,861 1322,894 1354,909 1350,927 1300,890 1322,834 1344,807 1297,800 1271,941
+1356,941 1371,887 1411,881 1433,856 1463,857 1499,818 1528,814 1546,787 1512,758 1504,738 1536,747 1528,729 1544,745 1558,754 1555,768 1600,772 1617,781 1629,742 1636,774 1621,787 1629,829 1651,816 1663,798 1672,796 1672,941
+1535,822 1556,818 1570,791 1606,811 1611,826
+1536,627 1554,648 1554,673 1572,684 1578,701 1590,689 1628,676 1646,681 1621,662 1594,658 1586,671 1573,666 1555,633

@@ -4,9 +4,27 @@ import {join,dirname} from 'node:path';
 import assert from 'node:assert/strict';
 import '../lib/engine.js';
 process.chdir(join(dirname(fileURLToPath(import.meta.url)), '..'));
-const dist='public/',ids=["noce","signal","musee","gouter","souper","glace","vague","bal","lune","parc","gare","ouest","foret","cuisine","paris","ville","tokyo","rome","enluminure","envol"];
+const dist='public/',cinema=["noce","signal","musee","gouter","souper","glace","vague","bal","lune","parc","gare","ouest","foret","cuisine","paris","ville","tokyo","rome","enluminure","envol"];
+const games=["canopee","recolte","port","braquage","orbite","sousbois","siege","course","ateliers","manoir","dragons","plage","labo","abysses","torii","ring","desert","brume","ruines","concert"];
+const ids=[...cinema,...games];
+const pixelArt=['glace','ville','envol','canopee','course'];
 const {locate,hit,identify,tokens}=globalThis.PL;
+// A shortcut may be shared only when the two titles belong to separate scenes.
+const shared={
+ ac:['recolte-papillon','port-saut'],
+ mk:['course-banane','ring-chaine'],
+ sf:['orbite-vrille','ring-paumes'],
+ tw:['siege-armee','dragons-potions'],
+ ff:['dragons-cristal','abysses-chaine'],
+ sc:['orbite-cristal','ring-lame']
+};
+shared.ff2=shared.ff;
+shared.sc1=shared.sc2=shared.sc;
+export const shortcuts=Object.freeze(shared);
 const exclusions={
+ 'orbite-feu':["The Outer Worlds","Outer Worlds","Outer World","The Outer World","The Outer Worlds 2"],
+ 'recolte-livraisons':["Payday","Pay Day"],
+ 'braquage-masques':["Hay Day","Hayday"],
  'enluminure-dragon':['Eragon'],
  'ville-tornade':['Twisters','Twisters 2024'],
  'noce-duo':['The Untouchables','Untouchables','Les Incorruptibles'],
@@ -41,10 +59,11 @@ function soften(r){
 }
 const keys=new Set(),titles=new Set(),vocab=new Map();
 const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/'+id+'.txt')).map(id=>{
+ const category=games.includes(id)?'jeux-video':'cinema';
  const webp=read('public/art/'+id+'.webp');
  const tag=webp.toString('ascii',12,16);
- const w=tag==='VP8X'?webp.readUIntLE(24,3)+1:webp.readUInt16LE(26)&16383;
- const h=tag==='VP8X'?webp.readUIntLE(27,3)+1:webp.readUInt16LE(28)&16383;
+ const w=tag==='VP8X'?webp.readUIntLE(24,3)+1:tag==='VP8L'?(webp.readUInt32LE(21)&16383)+1:webp.readUInt16LE(26)&16383;
+ const h=tag==='VP8X'?webp.readUIntLE(27,3)+1:tag==='VP8L'?((webp.readUInt32LE(21)>>>14)&16383)+1:webp.readUInt16LE(28)&16383;
  assert(w===1672&&h===941,id+' dimensions '+w+'x'+h);
  assert(exists('public/vignettes/'+id+'.webp'));
  const [first,...rest]=read('catalogue/'+id+'.txt','utf8').trim().split(/\r?\n\s*\r?\n/);
@@ -54,27 +73,29 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
   const [slug,answer,aliases,px,py]=label.split('|');
   const key=id+'-'+slug;
   assert(slug&&answer&&aliases&&px&&py&&alt&&hint&&why&&choices&&shapes.length>0,key);
-  assert(!keys.has(key)&&!titles.has(answer),key);
-  keys.add(key);titles.add(answer);
+  assert(!keys.has(key)&&!titles.has(category+':'+answer),key);
+  keys.add(key);titles.add(category+':'+answer);
   const a=choices.split('|');
   assert(a.length===3&&a.every(Boolean)&&new Set(a).size===3,key+' choix');
   const paths=shapes.map(line=>{
     const coords=line.split(/[\s,]+/).map(Number);
     assert(coords.length%2===0&&coords.length>=6&&coords.every((n,i)=>Number.isInteger(n)&&n>=0&&n<=(i%2?h:w)),key+' vérifie '+line.slice(0,40)+' taille '+coords.length);
-    return ['glace','ville','envol'].includes(id)||process.argv.includes('--raw')?coords:soften(coords);
+    return pixelArt.includes(id)||process.argv.includes('--raw')?coords:soften(coords);
   });
   const val=paths.flat(),x=val.filter((_,i)=>!(i%2)),y=val.filter((_,i)=>i%2);
   const box=[Math.floor(Math.min(...x)),Math.floor(Math.min(...y)),Math.ceil(Math.max(...x)),Math.ceil(Math.max(...y))];
   const f={id:key,title:answer,aliases:[...new Set(aliases.split(';'))],subject:alt,hint,why,others:a,anchor:[+px,+py],box,paths};
   if(exclusions[key])f.reject=exclusions[key];
   assert(hit(f,...f.anchor),key+' ancre en dehors de la silhouette');
-  for(const entry of tokens(f)){
-    assert(!vocab.has(entry)||vocab.get(entry)===key,key+' alias en double '+entry+' '+vocab.get(entry));
+  for(const token of tokens(f)){
+    const entry=category+':'+token;
+    const other=vocab.get(entry),shortcut=category==='jeux-video'&&Object.hasOwn(shortcuts,token)&&shortcuts[token];
+    assert(!other||other===key||(shortcut&&shortcut.includes(key)&&shortcut.includes(other)&&!other.startsWith(id+'-')),key+' alias en double '+entry+' '+other);
     vocab.set(entry,key);
   }
   return f;
  });
- assert.equal(films.length,10,'Dix films dans '+id);
+ assert.equal(films.length,10,'Dix titres dans '+id);
  for(const f of films){
   assert(locate(films,...f.anchor)===f,f.id+' superposition');
   for(const alias of [f.title,...f.aliases])assert(identify(films,alias)===f,f.id+' titre '+alias);
@@ -82,15 +103,15 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
  }
  const [cx,cy,mag]=cover.split(' ').map(Number);
  const total=films.reduce((t,f)=>t+f.paths.reduce((p,r)=>p+r.length/2,0),0);
- console.log(title,w,h,total+' points',films.length+' films');
- return {id,name:title,style,about:story,color:tint,cover:[cx,cy,mag],w,h,src:'art/'+id+'.webp',films};
+ console.log(title,w,h,total+' points',films.length+' titres');
+ return {id,category,pixel:pixelArt.includes(id),name:title,style,about:story,color:tint,cover:[cx,cy,mag],w,h,src:'art/'+id+'.webp',films};
 });
 if(!process.argv.includes('--partiel')){
- assert.equal(all.length,20);
- assert.equal(titles.size,200);
+ for(const category of ['cinema','jeux-video'])assert.equal(all.filter(s=>s.category===category).length,20);
+ assert.equal(titles.size,400);
  if(!process.argv.includes('--raw')){
   const visuals=all.map(s=>({...s,films:s.films.map(({id,subject,anchor,box,paths})=>({id,subject,anchor,box,paths}))}));
-  const keys=all.map(({id,films})=>({id,films:films.map(({id,title,aliases,hint,why,others,reject})=>({id,title,aliases,hint,why,others,reject}))}));
+  const keys=all.map(({id,category,films})=>({id,category,films:films.map(({id,title,aliases,hint,why,others,reject})=>({id,title,aliases,hint,why,others,reject}))}));
   write(dist+'engine.js',read('lib/engine.js'));
   write(dist+'films.js','globalThis.PL_SCENES='+JSON.stringify(visuals)+';\n');
   write('lib/titres.json',JSON.stringify(keys)+'\n');

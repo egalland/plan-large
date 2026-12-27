@@ -1,0 +1,85 @@
+Accident de parcours|Ligne claire|Une expérience de téléportation a crevé la canalisation du laboratoire. Les équipes improvisent pour sauver les spécimens et contenir la fuite.|#54dafa|59 43 2.4
+
+grue|Tetris|Tétris;Tetrix;Tetris 99;Tetris Effect;Tetris DX;Tetris Blitz;Tetris sur Game Boy;Tetris Game Boy;Tetris classique;Classic Tetris;Tetris Effect Connected|354|260
+Le grutier et la pièce rose en T
+Une ligne pleine disparaît. À toi de bien orienter les sept formes.
+Chaque pièce est un assemblage de quatre carrés. Une barre verticale dans la bonne colonne peut faire disparaître quatre lignes d’un coup.
+Puyo Puyo|Columns|Dr. Robotnik’s Mean Bean Machine
+41,9 80,0 383,0 628,33 635,72 587,71 565,72 410,56 403,82 383,90 379,121 387,134 429,225 441,231 441,282 394,285 394,330 338,329 336,283 293,283 292,234 297,228 315,226 358,136 369,117 364,97 349,99 334,86 333,54 173,43 152,49 154,90 173,96 169,88 177,68 189,57 212,56 226,74 224,89 237,97 229,106 217,121 204,122 212,133 222,140 233,120 246,118 246,126 225,151 239,157 253,125 266,122 270,133 245,159 245,217 199,218 190,245 151,262 128,249 159,233 165,220 77,214 97,194 61,167 58,41
+331,226 369,142 381,158 413,228
+36,360 41,319 68,297 134,299 138,329 194,322 192,291 267,291 268,348 300,349 303,388 232,388 228,398 190,393 186,362 136,365 131,381 128,400 101,403 93,422 61,425
+377,379 380,355 404,354 405,329 464,328 464,300 482,301 482,390 413,394
+
+capsules|Dr. Mario|Dr Mario;Docteur Mario;Doctor Mario;DrMario;Dr Mario World;Dr Mario 64;Dr Mario Online Rx;Dr Mario Virus Buster;Mario docteur|604|288
+Le réservoir de gélules et les trois microbes
+Pour éliminer un virus, aligne quatre éléments de sa couleur, à l’horizontale ou à la verticale.
+Les gélules bicolores tombent dans le flacon. Le médecin à moustache doit venir à bout des virus rouges, bleus et jaunes.
+Puyo Puyo|Tetris|Puzzle Bobble
+485,128 494,111 532,100 579,95 585,76 622,75 624,97 661,100 693,114 704,130 698,390 706,404 682,412 516,412 483,403 484,391
+
+passage|Portal|Portal 1;Portal 2;Portal Two;Portail;Les portails;Portals;Portal Companion Collection;Portal Still Alive;Portal Reloaded;Aperture Science;Portal Stories Mel|1057|268
+La personne en rose qui ressort de l’autre côté du mur
+Deux ouvertures de couleurs différentes et un cube à transporter. Le gâteau, lui, peut attendre.
+Les jambes disparaissent dans une ouverture orange et le torse surgit de l’ouverture bleue. Le générateur de portails relie deux surfaces éloignées.
+The Talos Principle|Superliminal|The Stanley Parable
+815,301 828,288 824,277 836,268 850,277 851,229 861,189 882,154 905,139 927,145 949,167 960,210 963,268 952,319 939,352 923,366 910,362 890,371 872,360 857,329 842,318 833,331 819,325
+1014,261 1024,189 1044,152 1064,131 1092,129 1113,149 1128,180 1133,224 1143,244 1130,259 1163,247 1211,264 1200,317 1164,331 1121,320 1101,364 1086,376 1064,386 1044,376 1027,349 1019,320
+
+meduse|Metroid|Metroid Prime;Metroid Fusion;Super Metroid;Metroid Dread;Metroid Prime 2;Metroid Prime 3;Metroid Prime 4;Metroid Zero Mission;Metroid Prime Remastered;Metroid Other M;Metroid II;Metroid Samus Returns;Metroid NES;Metroide|1437|165
+Le spécimen qui s’évade de sa cloche de verre et la scientifique en combinaison
+Cette espèce redoutée de la planète SR388 absorbe l’énergie vitale. Samus peut la geler.
+L’organisme en suspension évoque les parasites qui donnent leur nom au jeu. Un rayon de glace les rend vulnérables aux missiles.
+Contra|Castlevania|Alien Syndrome
+1306,270 1317,246 1333,232 1355,221 1364,204 1346,196 1330,177 1334,154 1353,133 1365,115 1391,100 1424,87 1456,88 1485,104 1504,137 1508,163 1499,199 1482,222 1463,234 1436,229 1425,261 1395,284 1397,307 1383,316 1384,287 1391,272 1410,258 1420,220 1407,220 1394,244 1372,257 1364,297 1350,320 1355,284 1362,259 1382,231 1390,209 1375,231 1358,244 1348,281 1341,290 1342,258 1352,232 1327,249 1318,282 1302,289
+1381,373 1392,372 1395,355 1408,338 1417,301 1437,272 1463,256 1486,255 1503,266 1504,355 1491,374 1490,405 1380,405
+1476,412 1490,405 1499,371 1528,351 1520,328 1506,311 1510,293 1525,285 1539,293 1555,269 1576,261 1593,274 1601,308 1612,313 1616,335 1600,370 1583,376 1570,368 1564,386 1592,406 1594,423 1561,427 1539,400 1537,383 1522,383 1517,422 1483,420
+
+pieddebiche|Half-Life|Half life;Halflife;Half Life 1;Half Life 2;Half Life Alyx;Half Life Opposing Force;Half Life Blue Shift;Half-Life Source;Half-Life 2 Episode One;HL;HL1;HL2;Black Mesa|203|507
+Le professeur qui brandit un pied-de-biche face au parasite
+Un accident de laboratoire à Black Mesa. Pour survivre, Gordon Freeman ramasse cet outil rouge.
+Le pied-de-biche sert à casser des caisses et à repousser les crabes de tête qui sautent sur les chercheurs.
+Deus Ex|Doom|Quake
+100,584 122,565 106,553 134,518 157,500 148,486 159,463 177,452 148,393 141,410 132,405 134,390 144,376 155,378 177,400 194,441 202,438 208,421 236,413 256,420 255,431 268,436 262,445 257,454 275,464 281,487 256,505 246,507 274,539 288,570 306,592 306,601 262,606 242,557 213,570 208,548 194,578 156,565 126,592 128,606 93,608
+313,535 322,517 352,494 341,489 325,496 315,482 323,462 340,459 329,445 301,432 309,428 337,437 347,453 346,437 321,417 323,414 347,427 357,448 384,421 415,419 451,433 467,457 478,492 501,516 511,543 494,539 480,516 451,501 475,537 477,553 469,549 426,500 399,504 381,498 354,539 333,552 343,531 369,488 355,505 321,535
+
+canon|Mega Man|Megaman;Mega Man 1;Mega Man 2;Mega Man 3;Mega Man X;Rockman;Rock Man;Rockman X;Megaman Zero;Mega Man 11;Mega Man Legacy Collection;Mega Man Battle Network;Mega Man 4;Mega Man X2;Mega Man 5;Mega Man ZX|683|502
+Le petit robot à chenilles équipé d’un bras-canon
+Après chaque victoire contre un Robot Master, le héros du Dr Light peut copier son arme.
+Le robot a greffé un canon à la place du bras. Son projectile bleu rappelle une décharge du Mega Buster.
+Metal Slug|R-Type|Blaster Master
+569,604 578,584 603,573 600,549 616,532 650,530 652,524 623,525 621,494 629,489 626,475 643,470 640,448 630,442 631,430 644,425 656,434 650,448 651,467 719,462 728,470 731,515 723,520 723,533 733,534 747,511 739,501 738,490 813,442 829,447 835,465 775,508 765,509 761,538 745,548 747,568 775,574 786,592 781,616 763,624 657,637 632,633 583,631 571,621
+829,441 849,427 825,409 851,407 838,369 868,388 880,372 888,387 911,365 906,398 946,376 921,409 950,414 920,433 938,457 912,450 906,470 885,454 884,483 870,454 857,473 857,452 838,464 834,450
+
+peinture|Splatoon|Splatoon 1;Splatoon 2;Splatoon 3;Splatoun;Splaton;Splatoon Wii U;Splatoon 2 Octo Expansion;Splatoon Side Order;Splatoon 3 Side Order;Spla Toon|1320|477
+La peintre au rouleau qui recouvre l’encre turquoise
+En guerre de territoire, l’équipe qui encre le plus de surface gagne la manche.
+Le rouleau laisse une large bande de couleur. Sous leur forme aquatique, les Inklings se déplacent plus vite dans l’encre de leur camp.
+de Blob|Jet Set Radio|The Unfinished Swan
+1195,600 1213,588 1225,552 1238,540 1223,533 1254,504 1274,493 1274,480 1290,473 1281,452 1309,447 1297,424 1279,434 1271,448 1251,441 1265,420 1277,404 1298,405 1317,415 1339,409 1361,412 1362,438 1369,448 1392,446 1413,454 1417,482 1422,486 1405,494 1394,504 1381,504 1376,495 1346,513 1420,554 1416,563 1483,543 1497,557 1493,577 1404,608 1393,605 1386,575 1407,560 1342,524 1356,536 1360,579 1377,586 1374,596 1332,595 1335,553 1325,558 1312,537 1299,564 1269,553 1242,590 1248,602 1229,608 1196,611
+1078,585 1087,569 1099,562 1100,547 1118,538 1126,543 1111,552 1113,558 1135,574 1135,592 1124,610 1092,612 1079,606
+1133,567 1149,555 1155,536 1171,533 1175,541 1163,545 1162,553 1183,565 1183,593 1167,603 1138,598 1140,574
+1496,544 1485,536 1419,544 1412,536 1465,523 1452,508 1505,513 1528,498 1588,493 1571,484 1672,481 1672,539 1613,553 1631,559 1549,584 1606,592 1509,597 1451,612 1411,614 1499,580 1506,562
+
+cle|Ratchet & Clank|Ratchet et Clank;Ratchet and Clank;Ratchet;Rachet et Clank;Ratchet Clank;Rachet Clank;Rachet and Clank;Ratchet & Clank Rift Apart;Rift Apart;Ratchet Gladiator;Ratchet et Clank 2;Ratchet et Clank 3;R&C;Ratchet & Clank A Crack in Time;RAC;R and C;Ratchet Clank Rift Apart;Clank|312|747
+Le mécanicien, sa clé géante et le robot accroché à son dos
+Un Lombax et un petit robot voyagent de planète en planète depuis la PlayStation 2.
+La clé à molette de Ratchet sert d’arme et d’outil. Clank se fixe sur son dos et lui permet de planer.
+Jak and Daxter|Sly Cooper|Banjo-Kazooie
+124,803 131,781 153,773 177,779 185,787 193,762 207,739 220,721 248,708 250,694 261,684 266,672 288,661 294,650 311,650 340,661 340,680 345,696 355,689 354,666 378,654 381,647 377,638 387,632 395,639 392,654 411,666 411,685 403,695 414,712 407,751 395,756 391,775 379,777 378,799 393,825 423,844 420,858 433,879 449,894 451,907 406,907 388,880 334,847 313,839 268,855 247,900 241,914 179,917 175,910 181,897 205,885 213,864 209,856 225,827 182,834 169,851 140,853 121,836 150,831 150,797
+79,812 81,780 93,757 110,745 133,745 151,767 124,778 111,791 111,816 122,850 164,862 123,872 96,864 82,834
+
+fraise|Pikmin|Pik Min;Pikmin 1;Pikmin 2;Pikmin 3;Pikmin 4;Pikmin 3 Deluxe;Hey Pikmin;Pikmin Bloom;Pikmins;Pikmine;Pikman|727|759
+Les quatre insectes coiffés de feuilles qui soulèvent la fraise
+Le capitaine Olimar rassemble de minuscules alliés au son du sifflet.
+Un seul porteur ne suffit pas pour un fruit aussi lourd. Les feuilles et les couleurs différencient les ouvriers de cette petite expédition.
+Lemmings|Patapon|Worms
+455,889 463,870 485,861 470,849 475,826 496,813 490,802 500,787 512,776 525,775 524,764 537,765 544,772 558,771 560,749 577,722 608,693 651,668 679,654 697,662 704,650 749,651 750,642 768,649 785,665 805,642 817,651 800,672 827,673 844,683 824,691 853,707 841,706 854,743 836,730 844,771 882,781 886,794 894,783 900,771 912,779 939,796 945,808 934,823 950,822 956,803 964,811 953,841 935,845 967,885 952,888 918,862 911,893 918,899 905,902 898,860 855,885 842,892 835,890 857,866 848,849 851,831 823,830 818,851 830,889 815,891 797,862 803,902 790,902 786,859 758,889 715,899 741,871 733,859 750,829 716,829 702,849 722,891 707,887 673,857 667,901 656,902 655,863 615,891 579,896 605,868 598,849 611,828 577,822 573,841 584,884 579,889 551,852 541,899 529,894 533,857 506,875 493,893 480,893
+
+meche|Bomberman|Bomber Man;Super Bomberman;Super Bomberman R;Super Bomberman R 2;Bomberman 64;Bomberman Land;Dyna Blaster;Dynablaster;Bomberman Live;Saturn Bomberman;Bomberman Online|1463|808
+Le démineur, la mèche allumée et la déflagration en croix
+Pose tes bombes, puis cache-toi derrière un mur avant que les flammes ne remontent ton couloir.
+Le souffle file en ligne droite dans quatre directions jusqu’au premier obstacle. Les caisses peuvent cacher des bonus.
+Mr. Do!|Dig Dug|Boulder Dash
+1347,885 1356,866 1374,851 1393,863 1404,842 1415,832 1406,826 1391,836 1383,820 1392,800 1411,776 1432,773 1450,781 1457,759 1473,746 1502,743 1530,749 1541,768 1530,806 1527,817 1545,825 1546,809 1565,799 1578,809 1578,828 1567,845 1541,858 1515,850 1535,880 1538,892 1551,888 1563,905 1525,939 1507,933 1478,889 1452,880 1414,906 1393,904 1375,887 1357,901 1346,897
+1209,900 1222,877 1238,874 1244,850 1234,833 1253,844 1264,829 1262,850 1291,835 1267,860 1275,869 1255,868 1271,888 1273,907 1260,929 1224,930 1210,917
+1054,703 1119,694 1096,686 1170,691 1220,699 1207,689 1317,691 1311,635 1329,646 1331,619 1343,634 1355,616 1362,639 1379,627 1374,690 1483,687 1560,691 1653,678 1629,696 1672,694 1672,716 1573,722 1594,731 1495,728 1418,735 1376,728 1384,758 1373,749 1382,804 1363,826 1342,815 1322,831 1324,796 1305,805 1324,737 1229,727 1149,739 1165,728 1059,730

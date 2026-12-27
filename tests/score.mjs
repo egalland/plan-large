@@ -24,7 +24,7 @@ function session(db){
   return call({action:'register',...payload});
  }
  const play=(move='answer',guess=film.title,f=film,s=first,extras={})=>call({action:'play',scene:s.id,film:f.id,move,guess,revision:rev,...extras});
- const ranking=(page=0)=>call(null,'?view=ranking&page='+page);
+ const ranking=(page=0,category='all')=>call(null,'?view=ranking&page='+page+'&category='+encodeURIComponent(category));
  return {call,create,play,ranking,rev:()=>rev};
 }
 function database(t){const db=openDB();t.after(()=>db.close());return db}
@@ -106,7 +106,7 @@ test('un score plancher à zéro laisse le film et la fresque accessibles',async
  assert.equal((await a.ranking()).d.mine.found,1);
 });
 
-test('les 200 titres peuvent être résolus avec 20 000 points et les 600 mauvaises propositions sont refusées',async t=>{
+test('les 400 titres peuvent être résolus avec 40 000 points et les 1 200 mauvaises propositions sont refusées',async t=>{
  const a=session(database(t));await a.create('Projection');
  let n=0;
  for(const scene of films)for(const f of scene.films){
@@ -120,8 +120,16 @@ test('les 200 titres peuvent être résolus avec 20 000 points et les 600 mauvai
   n++;
  }
  const data=(await a.ranking()).d;
- assert.equal(data.mine.points,20000);assert.equal(data.mine.found,n);assert.equal(n,200);
- assert.equal(E.total((await a.call()).d.profile.boards),20000);
+ assert.equal(data.mine.points,40000);assert.equal(data.mine.found,n);assert.equal(n,400);
+ const saved=(await a.call()).d.profile;
+ assert.equal(E.total(saved.boards),40000);
+ assert.deepEqual(saved.last,{cinema:'envol','jeux-video':'concert'});
+ for(const key of ['cinema','jeux-video']){
+  const board=(await a.ranking(0,key)).d;
+  assert.equal(board.mine.found,200);assert.equal(board.mine.points,20000);
+  assert.deepEqual(board.rows,[board.mine]);
+  assert.deepEqual(E.summary(saved.boards,films,key),{points:20000,found:200,max:200});
+ }
 });
 
 test('pagination et rang personnel au-delà de la première page',async t=>{
@@ -136,4 +144,50 @@ test('pagination et rang personnel au-delà de la première page',async t=>{
  const r=(await last.ranking()).d;
  assert.equal(r.rows.length,25);assert.equal(r.more,true);assert.equal(r.mine.place,27);
  const next=(await last.ranking(1)).d;assert.equal(next.rows.length,2);assert.equal(next.more,false);
+});
+
+test('l’ancienne partie cinéma reste intacte quand on rejoint la série jeux vidéo',async t=>{
+ const db=database(t),a=session(db),b=session(db),c=session(db);
+ const intro=films.find(s=>s.id==='canopee'),firstGame=intro.films[0];
+ await a.create('Ancienne salle');await b.create('Manette');await c.create('Mixte');
+ // Reproduce a v3 save, with no games yet and the old cinema-only score.
+ const movie=E.fresh();movie.done.push(film.id);
+ const original=JSON.stringify({scene:first.id,boards:{[first.id]:movie}});
+ await db.prepare('UPDATE players SET boards=?,points=100,found=1 WHERE nickname=?').bind(original,'Ancienne salle').run();
+ const prev=(await a.call()).d.profile;
+ assert.deepEqual(prev.boards[first.id],movie);
+ assert.deepEqual(prev.boards.canopee,E.fresh());
+ assert.equal((await a.ranking(0,'cinema')).d.mine.points,100);
+ assert.equal((await a.ranking(0,'jeux-video')).d.mine,null);
+ assert.equal((await a.ranking(0,'autre')).status,400);
+ const move=(p,op,name)=>p.play(op,name,firstGame,intro);
+ await move(a,'hint');await move(a,'answer',firstGame.title);
+ await move(b,'answer',firstGame.title);
+ await c.play('hint');await c.play();await move(c,'choices');await move(c,'answer',firstGame.title);
+ const result=async key=>{
+   const d=(await b.ranking(0,key)).d;
+   assert.equal(d.category,key);
+   return d.rows.map(r=>[r.nickname,r.points,r.found,r.place]);
+ };
+ assert.deepEqual(await result('all'),[['Ancienne salle',180,2,1],['Mixte',140,2,2],['Manette',100,1,3]]);
+ assert.deepEqual(await result('cinema'),[['Ancienne salle',100,1,1],['Mixte',80,1,2]]);
+ assert.deepEqual(await result('jeux-video'),[['Manette',100,1,1],['Ancienne salle',80,1,2],['Mixte',60,1,3]]);
+ assert.equal((await b.ranking(0,'cinema')).d.mine,null);
+ assert.equal((await b.ranking(0,'jeux-video')).d.mine.place,1);
+ const current=(await a.call()).d.profile;
+ assert.equal(current.scene,'canopee');assert.deepEqual(current.boards[first.id],movie);
+ assert.equal(current.answers[film.id].title,film.title);assert.equal(current.answers[firstGame.id].title,firstGame.title);
+ assert.deepEqual(current.last,{cinema:'noce','jeux-video':'canopee'});
+});
+
+test('la demande de restauration maximale tient même avec toutes les aides et les 400 titres',async t=>{
+ const a=session(database(t)),boards={};
+ for(const s of films){
+  const ids=s.films.map(f=>f.id);
+  boards[s.id]={done:ids,hints:ids,assisted:ids,misses:Object.fromEntries(ids.map(k=>[k,1000000])),removed:Object.fromEntries(ids.map(k=>[k,[0,1,2]]))};
+ }
+ const payload={action:'restoreFree',boards};
+ assert.ok(Buffer.byteLength(JSON.stringify(payload))<64000);
+ const res=await a.call(payload);assert.equal(res.status,200);assert.equal(Object.keys(res.d.answers).length,400);
+ assert.equal((await a.call()).d.profile,null);
 });

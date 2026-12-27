@@ -1,0 +1,96 @@
+Un samedi en chantier|Maquette en papier plié|Les premiers visiteurs affluent vers la fête foraine. Le pont craque au passage d’une voiture et les habitants s’empressent de construire une déviation.|#ffd16a|44 48 2.8
+
+boucle|RollerCoaster Tycoon|Roller Coaster Tycoon;Roller Coaster;Rollercoaster;Roller Coaster Tycoon Classic;RollerCoaster Tycoon 2;Roller Coaster Tycoon 3;Roller Coaster Tycoon Deluxe;RCT;RCT1;RCT2;RCT3;RCT Classic;OpenRCT2;Roller Coaster Tycoon World|362|111
+Le petit train jaune dans la grande boucle rouge
+Le prix du ticket, les files d’attente et les nausées des visiteurs dépendent de toi.
+La boucle est ton terrain de construction. Le jeu de Chris Sawyer te laisse même régler les freins de chaque attraction.
+Theme Hospital|Zoo Tycoon|Two Point Campus
+27,91 59,65 99,50 148,60 207,110 252,139 279,74 309,34 351,12 402,8 439,35 463,84 460,117 484,154 525,162 512,199 476,175 452,155 426,180 371,197 317,182 289,147 280,170 244,159 171,103 146,85 102,70 60,85 26,114
+316,49 354,25 395,23 425,38 446,81 447,118 427,127 405,108 412,96 402,87 385,100 376,117 370,113 378,89 367,84 355,96 352,106 346,86 333,75 313,85 302,77
+320,124 402,162 395,174 361,178 334,167 324,148
+
+maire|SimCity|Sim City;Simcity 2000;Sim City 3000;SimCity 4;SimCity 5;SimCity BuildIt;SimCity 2013;Sim City Classic;Sim City Deluxe;Sim City Creator;SimCity Societies|760|182
+Le maire au télescope et les immeubles attaqués
+Après les budgets, le zonage et les impôts, le maire peut déclencher une catastrophe sur sa propre ville.
+La soucoupe qui s’attaque à la ville rappelle les catastrophes de la série de Will Wright. Le haut-de-forme est un clin d’œil au conseiller de la version Super Nintendo.
+Les Sims|Tropico|Cities Skylines
+684,246 693,173 692,118 701,104 703,84 723,77 724,65 741,61 741,37 748,36 749,61 758,67 760,85 783,90 784,104 797,110 805,133 827,126 844,107 866,120 878,134 879,99 894,78 921,78 935,53 944,74 964,72 948,89 964,103 964,133 991,135 994,322 971,323 966,292 948,291 948,326 806,333 803,282 783,287 786,316 704,311 709,277 690,266
+833,42 859,12 877,7 902,18 904,28 884,39 911,75 896,74 873,42 832,56
+995,320 1004,243 1012,243 1012,192 1033,183 1034,168 1061,165 1063,148 1083,146 1084,161 1103,167 1109,180 1129,183 1137,198 1151,197 1157,300 1136,311 1131,332 1107,330 1101,303 1088,302 1087,334
+1022,52 1096,45 1114,31 1127,7 1142,5 1151,40 1205,43 1200,74 1177,75 1175,63 1150,62 1158,194 1138,194 1131,58 1044,56 1043,87 1065,120 1066,142 1007,144 1009,121 1035,89 1035,60
+
+usine|Factorio|Factoria;Factoryo;Factorio Space Age;Factorio Space Exploration;Factorio 1;Factorio 2|1423|224
+Les bras articulés qui trient le minerai sur le quai
+Tout automatiser pour lancer une fusée, quitte à polluer la planète et à fâcher ses habitants.
+Les bras mécaniques prélèvent le minerai sur des tapis roulants pour alimenter les fours. Ces chaînes de production finissent par couvrir la carte.
+Oxygen Not Included|Dyson Sphere Program|Satisfactory
+1173,184 1236,124 1368,122 1374,69 1414,65 1419,121 1464,121 1460,70 1498,65 1506,121 1626,119 1672,159 1672,316 1637,315 1630,304 1606,312 1583,311 1577,301 1549,308 1532,308 1515,301 1479,301 1414,298 1332,293 1273,301 1240,301 1207,293 1201,264 1193,248 1198,217 1192,192
+1374,68 1379,46 1410,41 1411,26 1437,25 1457,2 1538,0 1495,15 1479,37 1460,38 1437,48 1421,48 1412,65
+1462,65 1467,40 1491,39 1507,26 1537,20 1554,0 1651,0 1640,22 1605,27 1592,43 1547,44 1532,58 1505,56 1498,65
+
+salon|Les Sims|Sims;The Sims;Les Sims 1;Les Sims 2;Les Sims 3;Les Sims 4;Sims 1;Sims 2;Sims 3;Sims 4;The Sims 2;The Sims 3;The Sims 4;Les Sims mobile;Sims Freeplay;Sim's;TS4;The Sims 1;LS4;TS1;TS2;TS3;Les Sims Freeplay|190|353
+La femme sur le canapé sous un losange vert
+Un peu de simflouz, et le canapé comme la maison sont à toi.
+Le prisme vert flotte au-dessus de la personne que tu contrôles. À toi de surveiller ses besoins et de lui trouver un travail.
+Animal Crossing|Tomodachi Life|Stardew Valley
+72,407 74,333 116,328 127,302 164,283 196,290 215,312 225,326 267,325 278,366 302,378 300,404 263,418 187,423 113,422 106,441 75,439
+176,245 213,189 250,246 214,301
+304,377 311,353 325,342 340,357 338,373 375,371 369,403 361,412 336,414 311,414 316,389
+
+tablier|Poly Bridge|PolyBridge;Poly Bridge 1;Poly Bridge 2;Poly Bridge 3;Poly Bridges;Polybridge 2;Polybridge 3;PB2;PB3|861|392
+Le pont rouge qui s’effondre sous la voiture jaune
+Relie les deux rives sous contrainte de budget, puis lance la simulation de physique.
+La voiture doit atteindre l’autre rive. Le poids du véhicule met les poutres et les articulations de ton ouvrage à rude épreuve.
+Bridge Constructor Portal|World of Goo|Besiege
+602,397 701,396 702,364 746,340 779,366 777,402 805,402 805,394 813,386 821,371 868,355 880,361 892,375 907,374 915,384 940,377 948,398 934,401 949,420 922,433 839,453 783,484 774,482 774,507 724,498 714,483 702,479 606,465
+987,416 1013,387 1129,415 1129,367 1168,340 1197,364 1191,410 1259,398 1259,464 1195,472 1195,510 1128,519 1128,480 998,455 1010,439 984,430
+927,451 952,418 960,425 939,452
+964,416 980,403 994,406 976,422
+946,479 971,438 987,446 959,486
+916,480 929,475 956,517 941,525
+
+camion|Moving Out|MovingOut;Moving Out 2;Moving out 1;Moving Out Movers in Paradise;Movin Out;Moving Out Deluxe Edition|237|554
+Le panda et son collègue qui déménagent le canapé violet
+Un canapé trop large pour la porte ? Trouve un partenaire et lancez-le par la fenêtre !
+Deux employés de l’agence de déménagement de Packmore transportent un canapé vers leur camion. Synchroniser leurs gestes est tout le défi.
+Overcooked!|Unpacking|Tools Up!
+245,442 390,423 470,445 475,473 492,470 502,530 498,586 479,591 470,610 451,607 440,593 400,601 387,623 368,630 376,646 352,655 327,630 310,661 275,663 288,620 263,626 263,668 173,665 200,617 154,620 141,627 162,659 125,666 104,644 84,665 44,662 63,616 69,580 44,539 60,511 92,498 126,504 134,515 161,494 240,484
+
+rampe|Fortnite|Fort Night;Fortnit;Fort Nite;Fortnite Battle Royale;Fortnite BR;FN;Fortnite Sauver le monde;Fortnite Save the World;Fortnight;Fortnaite;Fortnite OG;Fortnite Creative;Fortnite construction;Fortnite chapitre 1|688|553
+L’architecte aux cheveux mauves qui dresse une rampe en bois
+Dans ce battle royale, il suffit d’un plan bleu et d’un peu de bois pour se protéger en pleine partie.
+Une pioche pour récolter et un plan pour bâtir. La rampe pousse presque aussitôt sous les pieds de la joueuse.
+Apex Legends|Fall Guys|Free Fire
+410,424 486,394 539,373 600,409 599,452 562,464 602,486 604,518 624,485 645,473 671,484 692,478 711,488 719,507 719,528 725,507 803,514 783,587 728,579 716,590 734,637 784,643 790,656 696,664 693,640 686,611 667,650 657,659 619,663 629,624 637,601 608,591 603,620 596,638 548,627 542,606 545,587 520,584 528,550 507,538 504,488 499,458 485,432 450,417 424,425
+445,635 536,607 524,630 533,652 444,658
+535,641 582,639 600,644 600,663 539,668
+795,645 781,612 806,568 851,521 854,496 872,496 877,603 852,637
+
+pioche|Minecraft|Mine Craft;Minecraft Bedrock;Minecraft Java;Minecraft Java Edition;Minecraft Bedrock Edition;Minecraft Dungeons;Minecraft Legends;Minecraft Story Mode;Minecraft Pocket Edition;Minecraft PE;Minecrafte;MC;Mincraft;Maincraft;Minecraft Classic|1377|504
+Le mineur à la pioche turquoise sous un arbre cubique
+Deux bâtons et trois diamants sur la table de fabrication. Que vas-tu extraire avec cette pioche ?
+La pioche de diamant permet d’extraire de l’obsidienne pour bâtir un portail du Nether. Ici, même la cime de l’arbre est en cubes.
+Roblox|LEGO Worlds|Dragon Quest Builders
+1285,594 1306,545 1290,536 1297,492 1313,488 1319,470 1335,449 1351,429 1386,431 1404,450 1404,471 1398,488 1400,511 1414,514 1440,492 1413,479 1412,467 1446,473 1463,485 1458,501 1474,503 1468,538 1451,532 1455,503 1411,539 1400,552 1384,554 1378,566 1385,580 1385,597 1348,594 1346,577 1325,602
+1449,435 1483,406 1534,405 1534,355 1550,355 1561,340 1606,340 1607,367 1645,358 1667,376 1667,412 1647,413 1647,438 1625,439 1626,458 1596,460 1597,523 1624,527 1624,546 1567,552 1567,501 1554,491 1550,441 1477,441
+1409,551 1424,536 1435,534 1448,534 1479,544 1485,476 1527,487 1524,557 1477,584 1445,584 1445,604 1389,614 1393,592 1412,578 1399,573
+
+metro|Mini Metro|MiniMetro;Mini Metro Plus;Mini Métro +;Minimetro;Mini Metro London;Mini Metro Paris;Mini Metro mobile|454|820
+Les trois lignes de métro et leurs stations géométriques
+Un passager carré attend sur le quai d’une station ronde. À toi de tracer la ligne qui l’amènera à un carré.
+Les lignes de couleur s’enchevêtrent sur un plan réduit à des formes géométriques. La bonne correspondance évite la saturation du réseau.
+Mini Motorways|Transport Tycoon|Railroad Tycoon
+53,744 75,726 103,731 230,725 245,744 333,739 367,754 384,764 393,732 416,703 453,697 480,706 504,727 509,765 536,778 597,761 649,750 749,749 780,714 809,748 889,747 887,776 830,778 847,798 716,796 732,774 660,772 591,809 604,822 672,854 757,867 836,860 847,885 694,899 619,875 566,874 521,918 482,925 305,925 271,916 113,921 105,912 80,914 81,896 114,895 125,873 303,869 322,897 468,897 518,879 541,846 505,837 499,872 421,874 410,839 115,849 71,854 72,835 102,828 109,802 281,799 305,822 405,817 318,789 239,780 149,770 74,764 59,762
+
+caverne|Terraria|Teraria;Terraria 1;Terraria Otherworld;Terraria Journey's End;Terraria Journeys End;Terra ria|1199|777
+L’explorateur à la torche, le slime et les cristaux de la caverne
+Creuse de profil sous ton premier abri. Tu pourras bientôt affronter l’Œil de Cthulhu.
+Les plateformes, l’échelle de corde et le slime montrent ce que l’on rencontre en creusant à la verticale dans ce monde en deux dimensions.
+Starbound|Spelunky|Core Keeper
+1094,784 1150,770 1143,748 1129,754 1139,734 1107,723 1118,710 1145,696 1173,716 1198,710 1209,725 1223,729 1220,744 1227,741 1233,719 1223,698 1243,664 1244,687 1258,676 1256,718 1245,722 1234,766 1203,773 1213,801 1244,842 1211,848 1185,821 1167,846 1137,845 1154,815 1114,810
+1255,778 1298,722 1305,735 1276,789 1284,795 1280,804 1267,798 1259,835 1248,833 1257,793 1243,788
+1313,803 1320,781 1341,763 1370,755 1393,764 1410,787 1417,806 1397,816 1341,815 1320,811
+1441,757 1458,733 1498,736 1519,753 1519,798 1440,800
+1539,804 1524,736 1547,749 1550,707 1574,713 1576,688 1607,667 1622,694 1614,747 1635,710 1653,711 1643,763 1672,750 1672,793 1604,807
+1288,809 1304,809 1305,833 1324,835 1324,821 1344,821 1341,913 1325,930 1324,894 1306,895 1308,924 1290,921
+1305,852 1320,852 1322,878 1306,878

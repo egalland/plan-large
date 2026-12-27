@@ -1,0 +1,85 @@
+La vallée des sortilèges|Vitrail au jaune d’argent|Une brèche s’ouvre au-dessus du col et la caravane s’emballe. Un cri couvre le fracas des ailes.|#f9d741|47 47 1.65
+
+cri|The Elder Scrolls V: Skyrim|Skyrim;The Elder Scrolls V;The Elder Scrolls 5;The Elder Scrolls 5 Skyrim;TES V Skyrim;TES 5 Skyrim;TES5;TESV;Elder Scrolls Skyrim;Elder Scrolls V;Elder Scrolls 5 Skyrim;Skyrim Special Edition;Skyrim VR;Skyrim Anniversary Edition;Skyrim SE;Skyrim Legendary Edition;TES Skyrim;Skyrim Remastered;TES;The Elder Scrolls;Elder Scrolls;TES V|497|134
+La guerrière dont le cri repousse le dragon
+En Bordeciel, il suffit de trois mots pour projeter les ennemis au loin.
+Le cri Déferlement emporte tout sur son passage. Fus Ro Dah !
+Dragon’s Dogma|Dark Souls|Dragon Age
+4,65 118,0 426,0 438,53 474,93 493,81 464,54 472,32 511,42 494,25 518,24 530,37 543,24 548,46 595,50 570,63 594,98 590,115 607,102 612,65 599,37 561,16 590,13 616,31 616,13 649,42 689,56 712,53 702,9 746,43 761,128 743,213 708,162 650,224 635,193 580,212 545,192 520,202 470,266 421,285 375,281 330,263 304,283 331,314 300,301 303,267 329,246 390,268 416,262 441,239 397,224 409,197 432,198 413,162 361,168 361,143 386,143 366,110 342,118 334,74 295,75 270,100 239,66 203,64 182,101 172,63 104,47 74,49
+0,284 32,194 80,158 130,149 160,131 213,135 243,150 242,181 257,208 252,251 290,270 277,347 240,344 243,315 182,348 146,342 124,376 114,371 129,326 74,346 81,308 2,314
+
+breche|Dragon Age: Inquisition|Dragon Age;Dragon Age 3;Dragon Age III;Dragon Age 3 Inquisition;Dragon Age III Inquisition;Inquisition;DAI;DA3;DA Inquisition;Dragon Age Inquisition édition jeu de l'année;Dragon Age Inquisition GOTY;DA;Dragon Age l’Inquisition|873|270
+La main tendue vers la déchirure verte
+La marque sur ta paume permet de refermer les failles de l’Immatériel.
+La Brèche déverse ses démons sur Thédas. Seule l’Ancre de l’Inquisiteur peut la sceller.
+The Witcher 3|Baldur’s Gate 3|Pillars of Eternity
+768,285 798,260 842,244 866,225 850,225 867,204 887,217 915,185 885,168 909,163 886,141 912,145 900,126 918,82 900,43 827,10 812,0 1021,0 999,24 972,73 984,110 967,143 947,179 966,190 942,199 923,186 901,219 910,262 904,300 931,339 906,341 899,310 875,307 859,346 843,345 852,318 810,319 789,298 791,281
+791,95 814,63 854,40 856,58 881,60 881,51 894,67 911,81 899,76 875,91 897,104 855,93 830,132 829,112 816,121 841,85 824,69
+982,59 1008,22 1041,9 1065,32 1079,26 1090,7 1115,14 1119,35 1095,36 1131,68 1096,55 1081,82 1047,79 1027,103 1000,97 1034,60 1032,77 1043,40 1015,35
+970,158 988,131 1018,114 1043,153 1018,144 1004,184 983,169 996,149
+
+ailes|Genshin Impact|Genshin;GI;Genshin Impact 2020;Genshin Impact de Mihoyo;Genshin Impact Hoyoverse;Genshinimpact;Yuan Shen;Yuanshen|1450|98
+La voyageuse qui plane au-dessus des moulins
+Ton périple à travers Teyvat commence dans la région de Mondstadt.
+Le planeur permet de prendre les courants ascendants de la cité du vent.
+Honkai: Star Rail|Wuthering Waves|Tower of Fantasy
+1237,49 1274,30 1324,15 1352,13 1407,39 1422,77 1440,82 1431,66 1460,52 1478,74 1502,45 1544,22 1593,15 1644,23 1656,30 1610,51 1588,83 1549,76 1515,99 1478,96 1457,134 1435,143 1396,177 1396,163 1418,137 1393,148 1407,130 1434,119 1401,111 1371,128 1383,106 1412,100 1374,93 1351,83 1321,95 1285,66 1283,47
+1337,333 1372,325 1376,285 1387,272 1402,283 1418,264 1402,250 1409,240 1428,253 1445,235 1453,243 1435,263 1443,286 1461,278 1459,252 1494,239 1496,218 1476,198 1483,186 1502,201 1519,182 1527,190 1512,212 1529,225 1521,235 1559,214 1575,205 1596,217 1617,163 1591,144 1599,135 1625,154 1649,132 1658,142 1635,164 1659,187 1652,194 1634,182 1666,228 1672,287 1565,302 1498,317 1416,325
+
+griffon|World of Warcraft|WoW;World of Warcraft Classic;WOW Classic;World of Warcraft Vanilla;WOW vanilla;World of Warcraft Dragonflight;World of Warcraft The Burning Crusade;WOW retail;Warcraft Online;World of Warcraft retail;WOW Dragonflight;World of Warcraft The War Within;WOW WotLK;WOW TBC;Wrath of the Lich King;WoW Wrath of the Lich King|259|448
+Le cavalier à la lance sur un griffon
+Pour la Horde ou pour l’Alliance, des milliers de joueurs se donnent rendez-vous en Azeroth.
+La monture volante évoque les trajets aériens entre deux quêtes de ce jeu en ligne.
+Guild Wars 2|EverQuest|Lineage II
+0,527 28,506 53,511 66,521 55,539 83,540 126,504 84,501 57,489 34,470 0,495 13,465 43,447 104,443 58,425 97,420 30,410 50,397 4,374 45,372 33,358 78,363 179,392 207,400 245,391 191,377 207,361 245,365 279,356 306,364 316,390 297,399 308,406 344,396 360,395 501,358 522,359 468,388 448,401 452,385 363,409 381,409 407,416 432,422 440,449 425,438 408,444 424,465 387,452 371,492 419,489 449,499 452,519 438,527 427,509 413,528 399,512 405,536 390,548 390,531 377,551 364,539 338,552 338,539 296,556 267,549 223,541 210,570 178,576 156,596 142,588 176,550 108,585 95,617 57,616 75,584 133,545 150,515 113,532 66,552 48,543 47,523 6,547
+
+cristal|Final Fantasy|FF;Final Fantasy 1;Final Fantasy 2;Final Fantasy 3;Final Fantasy 4;Final Fantasy 5;Final Fantasy 6;Final Fantasy 7;Final Fantasy 8;Final Fantasy 9;Final Fantasy 10;Final Fantasy 11;Final Fantasy 12;Final Fantasy 13;Final Fantasy 14;Final Fantasy 15;Final Fantasy 16;Final Fantasy XIII;Final Fantasy XIV;Final Fantasy XV;Final Fantasy XVI;Final Fantasy VII Remake;Final Fantasy VII Rebirth;Final Fantasy IX;FF6;FF7;FF8;FF9;FF10;FF12;FF13;FF14;FF15;FF16;FFIV;FFVI;FFVII;FFVIII;FFIX;FFX;FFXII;FFXIII;FFXIV;FFXV;FFXVI;FF7 Remake;FF7 Rebirth;FFVII Remake;FFVII Rebirth;Final Fantasy Online;FF1;FF2;FF3;FF4;FF5;FF11;FF VII;FF VIII;FF XI;FF XII;FF XIII;FF XVI;FF XIV;Final Fantasy Tactics|705|473
+Le mage à dos d’oiseau jaune parmi les cristaux
+Les invocations de Shiva, Ifrit et Bahamut reviennent d’un épisode à l’autre.
+Les cristaux et les chevauchées à dos de chocobo sont deux traditions de la série.
+Chrono Trigger|Dragon Quest|Tales of Arise
+569,503 600,477 631,467 610,458 643,457 663,467 703,453 643,451 628,440 669,437 700,418 677,405 694,397 723,397 742,407 744,430 759,439 772,433 779,410 777,398 794,392 796,407 782,419 774,450 764,463 793,465 809,456 819,431 809,420 827,405 853,412 874,425 846,428 865,438 835,435 811,488 772,512 759,524 804,528 843,545 851,556 814,552 809,562 759,546 732,529 678,539 623,579 601,580 609,569 626,569 656,531 623,523 625,513 588,526 598,498
+454,534 470,515 448,471 453,457 478,463 478,435 493,409 521,422 536,464 531,411 543,396 556,407 554,362 571,335 597,351 603,380 623,322 701,281 715,309 708,355 743,340 752,375 740,394 687,389 667,410 664,431 628,434 564,479 565,529 544,526 529,550 495,543
+
+hache|Golden Axe|Golden Axe 1;Golden Axe 2;Golden Axe 3;Golden Axe II;Golden Axe III;Golden Axe The Revenge of Death Adder;Golden Axe arcade;Golden Axe Megadrive;Golden Axe Sega;La hache d'or;Goldenaxe|1150|249
+Le guerrier à la hache dorée sur un lézard cracheur de feu
+Pour délivrer le roi et sa fille, il faut vaincre Death Adder.
+Dans ce jeu de combat de Sega, on peut voler les montures des ennemis.
+Altered Beast|Rastan|Dungeons & Dragons: Tower of Doom
+966,337 978,304 1002,282 1045,269 1046,274 1015,282 990,310 1001,329 1031,328 1070,302 1103,280 1117,269 1091,253 1092,223 1125,201 1104,175 1093,199 1086,195 1102,163 1114,152 1129,130 1108,127 1097,141 1085,125 1099,98 1125,90 1146,100 1149,113 1161,109 1172,132 1159,151 1134,154 1136,141 1121,146 1113,170 1127,198 1158,180 1182,185 1196,206 1186,220 1197,237 1227,213 1253,204 1282,210 1296,222 1290,231 1277,229 1263,241 1284,254 1281,266 1255,258 1245,280 1219,309 1236,324 1272,339 1279,350 1230,352 1209,333 1175,344 1190,355 1143,364 1128,354 1106,359 1107,346 1117,340 1093,338 1066,368 1026,381 1031,366 1055,345 1013,351 984,346
+1270,238 1315,231 1340,216 1334,226 1352,224 1382,214 1412,224 1385,229 1360,243 1387,242 1364,257 1324,262 1343,271 1305,266
+
+chariot|Dragon Quest|DQ;Dragon Warrior;Dragonquest;Dragon Quest I;Dragon Quest II;Dragon Quest III;Dragon Quest IV;Dragon Quest V;Dragon Quest VI;Dragon Quest VII;Dragon Quest VIII;Dragon Quest IX;Dragon Quest X;Dragon Quest XI;Dragon Quest 11 S;DQ1;DQ2;DQ3;DQ4;DQ5;DQ6;DQ7;DQ8;DQ9;DQ10;DQ11;DQIII;DQIV;DQV;DQVI;DQVIII;DQIX;DQXI;Dragon Quest La Fiancée céleste;Dragon Quest L'Odyssée du roi maudit;Dragon Quest Les Sentinelles du firmament;Dragon Quest Les Combattants de la destinée;Dragon Quest XI Les Combattants de la destinée|1218|450
+Le chariot poursuivi par des créatures gélatineuses
+Les gluants et les premiers points d’expérience vont souvent de pair.
+Le chariot permet de changer de compagnons dans plusieurs épisodes de la série.
+Chrono Cross|Final Fantasy|Breath of Fire
+920,488 941,457 978,450 1017,464 1030,452 1059,443 1092,454 1091,474 1149,481 1164,450 1167,429 1269,401 1298,407 1308,420 1302,478 1308,499 1294,513 1268,515 1244,505 1200,532 1183,514 1154,515 1141,529 1123,524 1114,540 1101,544 1111,523 1084,515 1044,546 1028,543 1038,527 1024,521 1011,538 997,543 1014,518 1005,506 985,519 971,554 958,557 967,542 949,541 947,521 960,504 931,497
+1319,468 1336,449 1326,428 1346,428 1347,407 1364,416 1376,394 1386,413 1402,398 1396,423 1416,416 1408,434 1429,437 1406,448 1421,462 1391,476 1370,495 1352,483 1331,484 1336,474
+1417,451 1435,437 1443,410 1465,400 1486,406 1502,388 1536,391 1530,406 1499,415 1534,422 1512,444 1485,443 1515,457 1485,465 1465,481 1446,481 1428,465
+1546,441 1558,406 1589,386 1625,392 1644,412 1647,441 1636,457 1592,465 1556,471
+
+potions|The Witcher|Witcher;The Witcher 1;The Witcher 2;The Witcher 3;Witcher 3;The Witcher 3 Wild Hunt;The Witcher III Wild Hunt;Wild Hunt;TW3;TW 3 Wild Hunt;The Witcher Wild Hunt;Le Sorceleur;Le Sorceleur 3;The Witcher 2 Assassins of Kings;The Witcher 3 la Chasse sauvage;The Witcher III;The Witcher 3 Blood and Wine;The Witcher 3 Hearts of Stone;Witcher Wild Hunt;The Witcher 3 GOTY;The Witcher 3 Complete Edition;TW;TW2;Witcher 3 Wild Hunt;The Witcher La Chasse Sauvage|165|794
+La chasseuse aux deux épées et à la fiole rouge
+Les contrats de chasse aux monstres sont le gagne-pain de Geralt de Riv.
+Deux épées, l’une en acier et l’autre en argent, et une potion pour tenir face au loup-garou.
+Dragon’s Dogma|Elden Ring|Bloodborne
+0,873 16,821 44,781 73,751 92,724 55,675 68,659 81,673 102,698 101,656 116,631 151,614 189,621 199,647 198,679 179,701 187,716 211,678 228,676 220,710 245,720 249,745 259,735 254,693 246,666 258,649 278,646 268,628 287,626 287,644 304,672 288,700 299,768 282,793 257,803 214,789 222,826 265,856 277,902 305,941 37,941 60,909 41,900 61,826 93,757 71,767 27,834 37,852 23,896 9,898
+319,922 336,890 364,877 368,841 390,800 372,823 324,805 303,833 284,816 304,786 337,773 376,790 388,774 378,756 344,713 328,736 314,714 328,690 380,700 368,670 341,671 331,650 359,650 363,637 335,628 339,604 374,603 433,618 421,633 498,684 516,726 505,762 527,819 486,869 456,843 419,859 390,876 359,903
+
+de|Baldur’s Gate 3|Baldur's Gate;Baldurs Gate III;Baldur Gate 3;Baldur Gate III;Baldur Gate;BG3;BG III;BGIII;BG 3;Baldur's Gate 3 édition deluxe;Baldur's Gate III deluxe;Baldurs Gate 3 Larian;La Porte de Baldur;La porte de Baldur 3;Baldur's Gate 3 2023;Baldur's Gate 3 Deluxe Edition;Baldurs Gate trois;BG;Baldur|649|799
+L’aventurier qui lance un dé face aux tentacules
+Un parasite de flagelleur mental se tortille dans ta tête.
+Les tests de compétence se jouent sur un dé à vingt faces, comme dans Donjons et Dragons.
+Divinity: Original Sin 2|Icewind Dale|Pathfinder: Kingmaker
+434,941 498,873 548,800 525,755 540,740 575,733 588,730 583,705 608,687 632,685 653,704 642,747 672,750 684,729 683,688 693,706 711,689 716,707 693,741 704,774 680,810 710,815 727,793 733,756 743,771 773,749 773,770 747,790 723,842 691,850 701,869 749,889 769,941
+696,664 699,605 764,578 815,617 812,678 746,710
+756,845 774,795 807,783 905,774 866,770 857,730 828,716 807,742 822,749 804,765 786,739 812,710 871,705 896,737 913,684 946,646 922,619 876,635 894,658 861,658 869,626 918,605 962,623 963,662 940,709 954,721 983,668 1042,645 1097,650 1125,686 1115,744 1066,775 1082,806 976,857 949,915 890,919 880,877 906,844 856,850 827,894 816,889 847,837 789,829 808,859 796,887 760,875
+
+massue|Monster Hunter|Monster Hunter 1;Monster Hunter 2;Monster Hunter 3;Monster Hunter Tri;Monster Hunter 4;Monster Hunter 4 Ultimate;Monster Hunter Generations;Monster Hunter Freedom;Monster Hunter Freedom Unite;Monster Hunter World;Monster Hunter World Iceborne;Monster Hunter Iceborne;Monster Hunter Rise;Monster Hunter Rise Sunbreak;Monster Hunter Wilds;Monster Hunter Stories;Monster Hunter Frontier;Monster Hunter Now;MH;MH2;MH3;MH4;MH4U;MHGU;MHFU;MHW;MHWI;MHR;MHRise;MHWilds;MHWILDS;MHW Iceborne;MH Sunbreak;MH Rise;MH World;MH Wilds|1190|831
+Le petit chevalier et son arme démesurée face à la wyverne
+Le monstre abattu fournit les matériaux pour fabriquer ton prochain équipement.
+Le chasseur a choisi la grande épée pour affronter cette wyverne.
+Dauntless|Dragon’s Dogma|Wild Hearts
+1059,918 1084,883 1118,852 1064,855 1078,829 1127,820 1141,803 1092,799 1114,783 1153,788 1168,760 1193,760 1207,792 1237,777 1212,747 1356,650 1383,732 1258,816 1243,793 1203,846 1235,861 1258,907 1271,912 1221,915 1212,879 1177,884 1158,901 1124,888 1094,921
+1136,728 1150,675 1200,631 1270,595 1356,592 1375,554 1446,521 1389,568 1447,553 1467,540 1469,509 1480,528 1472,573 1503,555 1497,582 1576,612 1564,570 1541,544 1518,547 1568,508 1672,475 1672,614 1643,636 1672,687 1672,820 1603,861 1650,786 1600,751 1551,797 1527,785 1512,810 1497,778 1464,800 1470,742 1426,745 1394,772 1393,747 1448,684 1467,629 1429,640 1406,696 1382,680 1397,656 1377,629 1344,650 1308,678 1278,666 1243,701 1221,669 1178,678

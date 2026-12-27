@@ -1,17 +1,23 @@
 import '../lib/engine.js';
-import {scenes} from '../scripts/assembler.mjs';
+import {scenes,shortcuts} from '../scripts/assembler.mjs';
 import assert from 'node:assert/strict';
 const {PL:E}=globalThis,all=scenes.flatMap(s=>s.films);
 const ts=Date.now();
 let explicit=0,aliasCount=0,shortCount=0;
-assert.equal(new Set(all.map(f=>f.id)).size,200);
-assert.equal(new Set(all.map(f=>f.title)).size,200);
+assert.equal(new Set(all.map(f=>f.id)).size,400);
+const groups=Object.fromEntries(['cinema','jeux-video'].map(type=>[type,scenes.filter(s=>s.category===type).flatMap(s=>s.films)]));
+for(const items of Object.values(groups)){
+ assert.equal(items.length,200);
+ assert.equal(new Set(items.map(f=>f.title)).size,200);
+}
 for(const s of scenes){
  assert.equal(s.films.length,10);
  for(const f of s.films){
   for(const a of [f.title,...f.aliases]){
-   const matched=E.identify(all,a);
-   assert.equal(matched?.id,f.id,'alias dans la liste complète '+a+' → '+matched?.id+' au lieu de '+f.id);
+   const matched=E.identify(groups[s.category],a);
+   const common=s.category==='jeux-video'&&E.variants(a).find(token=>Object.hasOwn(shortcuts,token)&&shortcuts[token].includes(f.id));
+   if(common)assert.equal(matched,null,'le contexte de la fresque est requis pour '+a);
+   else assert.equal(matched?.id,f.id,'alias dans la liste complète '+a+' → '+matched?.id+' au lieu de '+f.id);
    assert(E.accepts(f,a.toUpperCase()));
    assert.equal(E.identify(s.films,a)?.id,f.id);
    assert.equal(E.identify(s.films,' '+a.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/ +/g,'   ')+' ! ')?.id,f.id,a);
@@ -28,7 +34,48 @@ for(const s of scenes){
   }
  }
 }
+for(const [token,ids] of Object.entries(shortcuts)){
+ const hits=groups['jeux-video'].filter(f=>E.accepts(f,token));
+ assert.deepEqual(hits.map(f=>f.id).sort(),[...ids].sort());
+ assert.equal(new Set(hits.map(f=>f.id.split('-')[0])).size,hits.length);
+}
+for(const f of groups['jeux-video']){
+ for(const o of groups['jeux-video'])if(f!==o)assert(!E.accepts(f,o.title),f.title+' accepte '+o.title);
+}
 const cases={
+ 'port-saut':['A.C.',"Assassin's Creed IV",'AC','AC IV','AC4','black flag'],
+ 'recolte-papillon':['ac','AC NH','New horizons'],
+ 'ring-chaine':['MK','M.K.'],
+ 'ring-lame':['SC2','Soul Calibur'],
+ 'orbite-cristal':['SC','SC II'],
+ 'dragons-cristal':['FF','FF7','FF VII','FF7 Rebirth'],
+ 'dragons-cri':['TES V','Skyrim','The Elder Scrolls'],
+ 'dragons-de':['BG3','BG III'],
+ 'torii-nuage':['Wukong','black myth'],
+ 'manoir-crochet':['DbD','dead by day light'],
+ 'concert-cubes':['Beat Sabre','Beat Saber VR'],
+ 'canopee-tuyau':['mario','Super mario bross','Mario bros','SMB','Super Mario'],
+ 'canopee-tourbillon':['crash','crash bandicot'],
+ 'canopee-anneaux':['sonic','Sonic 2'],
+ 'recolte-etoile':['Stardew Valey','Stardew Valley'],
+ 'recolte-livraisons':['Hayday','Hay Day'],
+ 'braquage-masques':['Pay Day','PAYDAY 2'],
+ 'braquage-vol':['GTA V','G.T.A.','G.T.A. V','GTA','grand theft auto 5','c’est le jeu GTA'],
+ 'orbite-analyse':['N.M.S.','No Man Sky'],
+ 'orbite-feu':['outer wilds'],
+ 'sousbois-musique':['Zelda','The legend of zelda','BOTW','TOTK','O.O.T.','zelda oot'],
+ 'sousbois-capture':['Pokemon','Pokémon'],
+ 'course-banane':['Mario kart','mariokart','MK','MK8D','MK Wii'],
+ 'ateliers-pioche':['Minecraft','mine craft','minecraf'],
+ 'manoir-nuit':['FNAF'],
+ 'labo-pieddebiche':['HL','HL 2','Half Life'],
+ 'labo-cle':['Ratchet et Clank','ratchet & clank','Rachet Clank'],
+ 'desert-carton':['M.G.S.','metal gear','MGS V'],
+ 'dragons-potions':['Witcher','The Witcher 3'],
+ 'dragons-cri':['Skyrim'],
+ 'ring-paumes':['Street Fighter','Street Fighter II'],
+ 'plage-turbo':['rocket league','RL'],
+ 'concert-tapis':['DDR','Dance Dance Revolution'],
  'envol-cavale':['Catch me if you can','arrete moi si tu peu','AMSTP'],
  'enluminure-anneau':['S.D.A.','LOTR','Le retour du roi'],
  'enluminure-lettre':['HP','Harry Poter','L école des sorciers'],
@@ -81,6 +128,9 @@ const negatives=['','!!!',' ',null,undefined,'le','film','la','films','a','e','i
 for(const g of negatives){
  const matched=E.identify(scenes.slice(0,6).flatMap(s=>s.films),g);
  if(matched){console.log('Faux positif',g,'→',matched.id);issues++}
+}
+for(const [id,wrong] of [['orbite-feu','The Outer Worlds'],['recolte-livraisons','Payday'],['braquage-masques','Hay Day'],['canopee-tuyau','Mario Kart'],['desert-carton','GTA']]){
+ assert.equal(E.accepts(all.find(f=>f.id===id),wrong),false,id+' refuse '+wrong);
 }
 console.log('Titres et variantes',aliasCount,'tests explicites',explicit,'refus attendus',negatives.length,'sigles exacts',shortCount,'durée',Date.now()-ts,'ms');
 assert.equal(issues,0);

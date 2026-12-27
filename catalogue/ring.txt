@@ -1,0 +1,82 @@
+Minuit sur le ring|Affiche de lucha libre|Le signal du dernier round vient de retentir. Dans les gradins, les équipes de réserve ne tiennent plus en place.|#ffba61|52 54 2.45
+
+paumes|Street Fighter|Street Fighter 1;Street Fighter 2;Street Fighter 3;Street Fighter 4;Street Fighter 5;Street Fighter 6;Street Fighter II;Super Street Fighter;Super Street Fighter 2;Street Fighter 2 Turbo;Super Street Fighter 2 Turbo;Street Fighter II The World Warrior;Street Fighter 3 Third Strike;Third Strike;Street Fighter Alpha;Street Fighter Alpha 2;Street Fighter Alpha 3;Ultra Street Fighter 4;SF;SF1;SF2;SF3;SF4;SF5;SF6;SFII;SFIII;SFIV;SFV;SFVI;SFA;SSF2|550|532
+La combattante qui lance une boule de feu bleue
+Un quart de cercle vers l’avant et un coup de poing. Ryu connaît la combinaison par cœur.
+La boule d’énergie projetée des deux mains évoque le célèbre Hadoken.
+Garou Mark of the Wolves|Samurai Shodown|Virtua Fighter
+296,689 304,675 328,659 337,649 368,635 399,600 416,588 430,574 423,556 425,528 451,497 471,485 420,507 400,518 362,521 349,511 372,496 356,491 367,482 361,459 387,455 415,431 458,444 449,424 457,415 480,412 493,426 512,426 530,439 536,462 528,491 514,499 560,499 610,498 625,471 642,466 658,469 665,481 651,537 641,549 576,554 518,547 495,580 493,592 520,584 573,577 610,577 629,587 667,649 654,664 664,684 673,718 687,733 726,747 732,765 638,763 641,722 617,683 603,689 571,685 567,652 487,651 435,664 384,701 361,714 345,697 318,700
+668,494 696,501 728,487 694,471 749,469 676,424 734,434 715,406 772,435 823,428 865,457 861,435 894,491 891,520 874,544 823,579 842,558 784,588 713,593 755,563 682,572 740,528 660,524
+
+metal|Tekken|Tekken 1;Tekken 2;Tekken 3;Tekken 4;Tekken 5;Tekken 6;Tekken 7;Tekken 8;Tekken Tag;Tekken Tag Tournament;Tekken Tag Tournament 2;Tekken Revolution;Tekken Dark Resurrection;TTT;TTT2;TK7;TK8|1276|501
+Le lutteur au poing de métal
+La famille Mishima règle ses comptes au tournoi du King of Iron Fist.
+Ce poing de fer traduit le titre japonais. Les éclairs rappellent les uppercuts électriques du clan.
+Killer Instinct|Dead or Alive|Bloody Roar
+932,497 955,474 982,466 984,461 1001,461 1005,466 1067,456 1089,447 1104,456 1111,466 1173,452 1186,458 1183,430 1197,409 1229,391 1227,399 1262,387 1252,404 1278,396 1266,411 1317,392 1301,415 1327,411 1308,429 1320,429 1302,440 1336,443 1366,440 1383,452 1421,466 1433,491 1427,520 1417,538 1400,552 1379,546 1361,533 1364,509 1350,505 1340,542 1347,565 1387,592 1418,624 1442,625 1472,636 1499,651 1508,672 1497,716 1489,729 1444,708 1403,704 1390,666 1353,664 1303,639 1249,638 1190,657 1141,641 1124,673 1066,717 1060,730 1067,762 1007,779 970,779 967,769 983,755 1011,739 1027,710 1063,632 1071,634 1115,589 1144,573 1196,565 1208,562 1186,543 1168,525 1136,532 1104,521 1088,537 1022,529 1003,543 964,548 944,536
+
+chaine|Mortal Kombat|Mortal Combat;Mortal Kombat 1;Mortal Kombat 2;Mortal Kombat 3;Mortal Kombat 4;Mortal Kombat 9;Mortal Kombat X;Mortal Kombat 10;Mortal Kombat 11;Mortal Kombat 12;Mortal Kombat XL;Mortal Kombat 2011;Mortal Kombat 2023;Ultimate Mortal Kombat 3;Mortal Kombat Trilogy;Mortal Kombat Armageddon;Mortal Kombat Deadly Alliance;MK;MK1;MK2;MK3;MK4;MK9;MKX;MKXL;MK10;MK11;MK12;UMK3|127|387
+Le harpon au bout d’une chaîne
+Après le dernier coup, il reste parfois le temps d’exécuter une Fatality.
+Le harpon de Scorpion ramène l’adversaire à portée de poing.
+SoulCalibur|Primal Rage|Guilty Gear
+5,570 16,538 44,506 53,488 82,461 42,471 100,422 106,399 71,400 88,379 78,356 112,335 60,344 26,361 48,325 14,367 27,324 16,324 38,300 17,305 53,280 31,282 61,264 107,257 132,274 143,298 149,319 143,334 203,309 222,303 233,309 229,324 212,332 173,353 184,391 166,388 169,416 203,416 234,436 264,499 260,509 275,523 293,530 296,541 244,539 243,520 220,485 185,497 187,468 148,461 134,490 133,472 69,516 40,541 35,571
+234,305 266,278 303,245 337,224 386,205 449,195 444,187 487,199 445,215 452,202 383,215 340,231 302,255 266,288 237,311
+72,351 79,355 61,373 50,397 56,413 68,418 92,418 75,426 51,419 44,402 51,379
+
+etoile|Super Smash Bros.|Super Smash Brothers;Smash Bros;Smash Brothers;Super Smash;Smash;Smash Bros Ultimate;Super Smash Bros Ultimate;Smash Ultimate;Super Smash Bros Melee;Smash Bros Melee;Smash Melee;Melee;Super Smash Bros Brawl;Smash Bros Brawl;Smash Brawl;Brawl;Smash 64;Super Smash Bros 64;Smash Bros Wii U;Super Smash Bros for Wii U;Super Smash Bros for Nintendo 3DS;Smash 4;SSB;SSBM;SSBU;SSBB;SSB4;SSB64|1133|146
+Le combattant qui disparaît dans le ciel
+Plus son pourcentage augmente, plus un adversaire peut être expédié loin de la plateforme.
+Une longue traînée dans le ciel et un éclat d’étoile signalent cette sortie de l’arène.
+Brawlhalla|MultiVersus|Rivals of Aether
+857,225 917,185 949,180 961,160 997,158 1002,129 1036,108 1069,104 1082,114 1099,117 1116,134 1128,132 1134,114 1158,101 1192,104 1207,91 1204,74 1220,66 1252,60 1281,58 1321,75 1344,54 1365,43 1397,51 1416,59 1416,50 1434,53 1459,44 1463,39 1450,26 1437,35 1441,28 1455,22 1478,34 1492,28 1493,36 1486,42 1517,32 1498,42 1524,46 1525,53 1498,49 1473,61 1437,78 1420,64 1402,70 1379,76 1366,71 1352,77 1346,94 1328,99 1294,85 1263,80 1247,97 1253,103 1241,122 1223,138 1198,149 1164,144 1146,158 1118,162 1089,149 1057,135 1042,149 1032,169 994,180 952,199 930,198 903,218 884,215
+1501,19 1558,20 1556,9 1567,18 1580,0 1573,20 1605,27 1570,28 1568,42 1563,30 1541,67 1558,25
+
+lame|SoulCalibur|Soul Calibur;Soulcalibur 1;Soulcalibur 2;Soulcalibur 3;Soulcalibur 4;Soulcalibur 5;Soulcalibur 6;Soul Caliber;Soul Edge;Soul Blade;Soulcalibur Legends;SC3;SC4;SC5;SC6;SCVI;SC;SC1;SC2|1517|375
+Le duelliste à la grande lame de cristal
+Deux épées rivales, l’une sacrée et l’autre maudite, attirent les guerriers du monde entier.
+La lame aux reflets surnaturels rappelle l’épée qui s’oppose à Soul Edge.
+Bushido Blade|Samurai Shodown|Battle Arena Toshinden
+1417,563 1434,544 1458,474 1465,455 1491,427 1503,412 1485,390 1443,394 1419,393 1419,410 1411,414 1406,404 1387,386 1390,378 1375,368 1385,365 1373,331 1357,288 1364,255 1371,271 1362,291 1374,316 1377,279 1402,236 1468,208 1431,252 1410,304 1401,355 1416,351 1415,366 1426,371 1462,361 1472,344 1496,339 1493,298 1488,281 1496,261 1503,284 1511,258 1527,250 1528,266 1542,249 1557,246 1546,265 1588,260 1579,279 1562,289 1585,289 1597,304 1570,310 1588,323 1576,325 1540,322 1533,336 1562,337 1596,348 1643,380 1672,387 1672,441 1658,455 1660,470 1619,489 1634,514 1668,539 1662,547 1623,545 1589,497 1555,506 1544,492 1497,486 1489,480 1461,539 1458,561 1439,571
+1350,299 1362,309 1364,327 1354,318
+1433,251 1465,245 1455,255 1437,261
+
+limite|Virtua Fighter|Virtual Fighter;Virtua Fighters;Virtua Fighter 1;Virtua Fighter 2;Virtua Fighter 3;Virtua Fighter 4;Virtua Fighter 5;Virtua Fighter 3tb;Virtua Fighter 4 Evolution;Virtua Fighter 5 Ultimate Showdown;Virtua Fighter 5 Final Showdown;Virtua Fighter 5 REVO;VF;VF1;VF2;VF3;VF4;VF5|657|146
+Le coup de pied au bord du carré
+Chez Sega, trois boutons suffisent pour frapper du poing, donner un coup de pied et se protéger.
+Sur ce tatami sans cordes, pousser son adversaire hors du carré suffit pour gagner le round.
+Fighting Vipers|Dead or Alive|Power Stone
+596,143 597,129 613,109 632,99 627,92 633,78 647,77 657,84 659,98 650,108 671,110 683,98 692,97 697,106 687,115 662,120 669,133 740,124 769,126 802,128 811,117 816,129 811,141 747,143 729,155 683,174 685,202 675,211 674,230 659,230 655,209 646,205 644,168 632,190 623,187 599,184 596,172 619,171 637,155
+769,200 793,196 806,163 834,148 857,146 890,125 856,120 850,111 858,103 874,107 887,114 911,116 890,95 896,84 906,87 920,105 924,115 940,106 954,110 962,124 955,142 946,133 935,137 931,155 888,186 844,198 829,234 815,232 824,189 808,212 777,209
+
+tonneau|Streets of Rage|Street of Rage;Streets of Rage 1;Streets of Rage 2;Streets of Rage 3;Streets of Rage 4;Bare Knuckle;Bare Knuckle 2;Bare Knuckle 3;SOR;SOR1;SOR2;SOR3;SOR4|424|360
+Le poulet qui jaillit du bidon
+Axel et Blaze font le ménage dans les rues à grands coups de barre de fer.
+Un poulet rôti caché dans un bidon rend de la vie. Sur Mega Drive, on ne pose pas de questions.
+Golden Axe|Battletoads|River City Ransom
+302,491 315,461 342,416 339,401 352,366 343,363 347,342 349,314 359,300 377,287 381,264 399,258 417,263 425,283 438,289 445,317 459,329 467,345 480,353 484,362 547,378 546,389 479,376 466,381 441,372 472,408 445,414 399,405 386,413 349,453 334,472 328,492
+499,302 502,286 518,269 549,262 571,267 593,280 596,295 572,295 564,309 542,318 527,331 511,326
+512,399 537,396 570,384 636,357 656,402 659,413 669,438 629,459 581,484 546,476 539,456 528,435
+558,352 567,335 583,320 607,314 623,318 641,305 650,300 656,309 649,315 636,313 626,326 623,345 602,361 574,369 556,364
+
+equipe|The King of Fighters|King of Fighters;King of Fighter;The King of Fighter;King of Fighters 94;King of Fighters 95;King of Fighters 96;King of Fighters 97;King of Fighters 98;King of Fighters 99;King of Fighters 2000;King of Fighters 2001;King of Fighters 2002;King of Fighters 2003;King of Fighters 13;King of Fighters 14;King of Fighters 15;King of Fighters XV;KOF;KOF 94;KOF 95;KOF 96;KOF 97;KOF 98;KOF 99;KOF 2000;KOF 2001;KOF 2002;KOF 2003;KOF XIII;KOF XIV;KOF XV;KOF 13;KOF 14;KOF 15|1167|313
+L’équipe de trois et le poing en feu
+Dans ce tournoi de SNK, il faut aussi choisir l’ordre de passage de ses trois combattants.
+Les trois équipiers rappellent la formule du tournoi. La flamme est un clin d’œil à Kyo Kusanagi.
+Fatal Fury|Art of Fighting|Guilty Gear
+1015,382 1029,366 1025,334 1030,317 1053,305 1063,272 1035,260 1027,250 1034,224 1028,205 1043,184 1064,182 1083,165 1078,185 1087,183 1070,204 1051,213 1040,244 1065,244 1078,251 1075,234 1087,223 1103,225 1110,237 1106,247 1096,255 1115,261 1135,285 1152,270 1158,252 1168,246 1179,253 1180,268 1197,257 1198,241 1189,226 1192,219 1203,221 1208,242 1211,261 1200,285 1216,289 1216,271 1227,261 1244,265 1249,277 1244,290 1264,319 1263,338 1248,346 1268,382 1239,389 1225,357 1219,389 1200,402 1195,351 1196,400 1181,361 1172,345 1144,342 1142,385 1127,396 1108,387 1085,337 1044,335 1041,382
+1089,316 1107,294 1123,307 1144,296 1142,321 1127,323 1117,343 1116,358
+
+age|Sifu|Shifu;Si Fu;Sifu 2022;Sifu Sloclap;Sifu de Sloclap|235|791
+Le vieux maître et ses pièces porte-bonheur
+Chaque défaite te coûte des années de vie. Ta revanche peut prendre des décennies.
+Le talisman permet de se relever, mais le combattant revient chaque fois un peu plus vieux.
+Absolver|Shenmue|Sleeping Dogs
+0,732 15,705 52,676 92,684 111,657 150,642 166,646 169,619 153,626 140,610 146,589 169,572 186,575 201,584 201,593 223,589 255,601 280,622 287,639 296,656 289,669 292,683 302,697 346,705 365,722 382,736 417,733 397,747 365,751 380,768 459,752 466,758 492,746 496,724 507,700 524,686 538,687 551,694 549,716 540,737 538,766 530,782 473,803 468,861 447,916 321,867 303,887 310,902 370,929 378,941 0,941 0,812 44,766 59,733 32,762 0,770
+
+freres|Double Dragon|Double Dragon 1;Double Dragon 2;Double Dragon 3;Double Dragon 4;Double Dragon II The Revenge;Double Dragon Gaiden;Super Double Dragon;Double Dragon Neon;Double Dragon Advance;Double Dragon Revive;Double Dragons;DD;DD2;DD3|1262|849
+Les frères aux deux dragons
+Billy et Jimmy Lee affrontent les Black Warriors pour retrouver Marian.
+Les deux dragons sur les vestes des frères donnent le titre de ce classique du combat en coopération.
+Final Fight|Bad Dudes|Renegade
+1059,941 1091,927 1184,929 1174,912 1184,898 1175,877 1110,890 1088,881 1085,840 1101,790 1121,734 1140,716 1162,711 1181,723 1194,743 1189,760 1168,776 1153,775 1141,813 1175,803 1196,769 1219,761 1202,733 1201,705 1210,680 1227,668 1251,658 1281,668 1302,695 1304,717 1317,739 1349,762 1358,775 1369,750 1394,722 1391,713 1420,709 1454,718 1466,729 1499,737 1541,768 1558,763 1550,739 1528,735 1513,716 1518,698 1530,684 1551,677 1579,687 1593,710 1592,723 1606,738 1611,761 1625,800 1614,828 1591,834 1525,828 1518,861 1534,895 1521,904 1583,913 1622,923 1654,941 1385,941 1368,929 1356,892 1346,941

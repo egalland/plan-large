@@ -1,36 +1,40 @@
 # Plan Large
 
-**[Jouer en ligne](https://plan-large.emmanuel-galland117.chatgpt.site)** · 20 fresques · 200 films · 20 000 points
+**[Jouer aux jeux vidéo](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video) · [Jouer au cinéma](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema)**
 
-![La corde de Kanagawa, un sauvetage en pleine mer](public/art/vague.webp)
+40 fresques  ·  200 jeux vidéo  ·  200 films  ·  40 000 points
 
-Un mariage s’envole sur la Riviera. Une vague menace les embarcations au large de Kanagawa. Sous la verrière d’une gare, les passagers courent dans la vapeur. Chaque fresque raconte une histoire et contient dix clins d’œil au cinéma.
+[![La crue du vieux moulin, une traversée en pixel art](public/art/canopee.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/canopee)
+
+Le pont du moulin vient de céder. Un cabriolet a fait un tête-à-queue en plein virage. Dans la brume, la montagne se met à marcher. Chaque tableau raconte une histoire. À toi de retrouver les dix titres qui s’y cachent.
 
 ## Comment jouer
 
-1. Survole le tableau ou touche une silhouette. Une lumière épouse le détail qui sert de piste.
-2. Clique et propose le titre du film. Le jeu accepte des titres courts, des sigles, des traductions et les petites fautes de frappe.
+1. Choisis « Cinéma » ou « Jeux vidéo ». Clique sur le titre pour parcourir les vingt tableaux de la catégorie. Survole le dessin ou touche une silhouette. Une lumière épouse le détail qui sert de piste.
+2. Clique et propose le titre du jeu ou du film. Les titres courts, les sigles, les traductions et les petites fautes de frappe sont pris en compte. Un sigle commun à deux licences est interprété selon la fresque.
 3. Besoin d’aide ? Ouvre l’indice ou affiche quatre propositions. Les déductions apparaissent avant ton choix.
-4. Retrouve les films découverts grâce au contour vert ou au compteur sous l’image. « Le clin d’œil » explique chaque référence.
+4. Retrouve tes découvertes grâce au contour vert ou au compteur sous l’image. « Le clin d’œil » explique chaque référence.
 
 La molette ou le pincement permettent de zoomer. Glisse pour te déplacer. Au clavier, utilise `Tab`, `Entrée`, `Échap`, `+`, `−`, `0` et les flèches. L’icône du haut-parleur coupe les bruitages.
 
 ## Score et classement
 
-| Action | Effet sur le film |
+| Action | Points par titre |
 | --- | ---: |
 | Bon titre au premier essai, sans aide | 100 pts |
 | Erreur à l’écrit ou dans les choix | −10 pts |
 | Premier affichage de l’indice | −20 pts |
 | Premier affichage des quatre choix | −40 pts |
 
-Le score d’un film ne descend jamais sous zéro. Le nombre d’essais reste illimité. Dix films trouvés rapportent jusqu’à 1 000 points. Une aide déjà demandée peut être relue gratuitement. Le rang dépend du total des points puis du nombre de films trouvés. Les joueurs à égalité partagent leur rang.
+Les essais sont illimités. Le score de chaque titre s’arrête à zéro. Une aide déjà demandée peut être relue gratuitement. Dix bonnes réponses rapportent jusqu’à 1 000 points par tableau.
 
-**Partie libre** — La progression reste dans le navigateur. Chaque fresque peut être recommencée indépendamment. Les six fresques de la deuxième version et leur progression locale sont conservées.
+Le classement général cumule les deux catégories, chacune plafonnée à 20 000 points. Les onglets « Cinéma » et « Jeux vidéo » permettent de comparer les scores d’une seule catégorie. Le rang dépend des points, puis du nombre de titres trouvés. Les joueurs à égalité partagent leur rang.
+
+**Partie libre** — La progression reste dans le navigateur. Chaque fresque peut être recommencée indépendamment. Le jeu retrouve la dernière fresque visitée dans chaque catégorie et reprend les sauvegardes cinéma des versions 2 et 3.
 
 **Partie classée** — Le choix d’un pseudo démarre une partie séparée à zéro. Le serveur lit l’action, valide la réponse et calcule les points. Une réponse déjà validée ne rapporte rien une deuxième fois. La révision de la partie empêche deux onglets de facturer deux fois le même essai.
 
-Le pseudo, les points et le nombre de films sont publics dès le premier film trouvé. Le cookie de profil est nécessaire à ce mode et doit être accepté explicitement. Il expire au bout de 180 jours d’inactivité. Effacer ce cookie fait perdre l’accès au profil. Le menu du profil permet de changer de pseudo ou de supprimer la partie classée. Aucune adresse électronique n’est demandée.
+Le pseudo, les points et le nombre de titres sont publics dès la première découverte. Le cookie de profil est nécessaire à ce mode et doit être accepté explicitement. Il expire au bout de 180 jours d’inactivité. Effacer ce cookie fait perdre l’accès au profil. Le menu du profil permet de changer de pseudo ou de supprimer la partie classée. Aucune adresse électronique n’est demandée.
 
 ## Lancer le jeu en local
 
@@ -40,7 +44,7 @@ Avec Node.js 22.13 ou une version plus récente, depuis la racine du dépôt, la
 node scripts/local.mjs
 ```
 
-Ouvre [le jeu local](http://127.0.0.1:8787). Aucun paquet tiers à installer. L’adaptateur local crée une base SQLite dans `.local/`. Cette base est indépendante du classement en ligne et exclue de Git.
+Ouvre [le jeu local](http://127.0.0.1:8787). Aucun paquet tiers à installer. L’adaptateur local crée une base SQLite dans `.local/`. Cette base est indépendante du classement en ligne et exclue de Git. Les migrations sont appliquées automatiquement au démarrage. La deuxième ajoute deux compteurs à zéro pour les jeux vidéo. Les anciennes parties conservent leurs scores de cinéma.
 
 ### Vérifier le jeu et produire le fichier autonome
 
@@ -50,11 +54,38 @@ npm test
 npm run offline
 ```
 
-La commande d’export crée `exports/Plan-Large.html`. Ce fichier réunit les 20 tableaux, les tracés, les polices et les sons. Ouvre-le directement dans un navigateur pour jouer hors ligne. Le classement partagé reste sur le site.
+La commande d’export crée `exports/Plan-Large.html`. Ce fichier réunit les 40 tableaux, leurs vignettes, les tracés, les polices et les sons. Ouvre-le directement dans un navigateur pour jouer hors ligne. Seules les images consultées sont décodées. Sur un nouvel appareil, cette édition s’ouvre sur les jeux vidéo. Le classement partagé reste sur le site.
 
-Les tests vérifient la géométrie des 460 tracés, les 200 titres, leurs variantes, les 600 mauvaises propositions, deux parties complètes, le zoom, le clavier, la reprise et les accès concurrents.
+Les tests vérifient les 1 041 tracés, les 400 titres et leurs variantes, les 1 200 mauvaises propositions et deux parties complètes. Ils couvrent aussi le zoom, le clavier, les liens directs, la reprise des anciennes parties, les classements et les accès concurrents.
 
-## Les fresques
+## Jeux vidéo
+
+| N° | Ouvrir la fresque | Direction artistique |
+| ---: | --- | --- |
+| 01 | [La crue du vieux moulin](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/canopee) | Pixel art tropical |
+| 02 | [Le bal des potirons](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/recolte) | Gouache et crayon de couleur |
+| 03 | [Le boulet de la discorde](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/port) | Bande dessinée en tons directs |
+| 04 | [Casse à marée haute](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/braquage) | Polar à l’encre de Chine |
+| 05 | [Panique au port lunaire](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/orbite) | Sérigraphie spatiale |
+| 06 | [Le pont des fougères](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/sousbois) | Théâtre de papier découpé |
+| 07 | [Aux portes du bourg](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/siege) | Miniature flamande |
+| 08 | [Dernier virage](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/course) | Pixel art de borne d’arcade |
+| 09 | [Un samedi en chantier](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/ateliers) | Maquette en papier plié |
+| 10 | [Le lac entre au salon](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/manoir) | Gravure de roman noir |
+| 11 | [La vallée des sortilèges](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/dragons) | Vitrail au jaune d’argent |
+| 12 | [Les jeux de la jetée](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/plage) | Linogravure balnéaire |
+| 13 | [Accident de parcours](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/labo) | Ligne claire |
+| 14 | [La brèche de Nacre](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/abysses) | Gouache Art déco |
+| 15 | [L’orage des érables](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/torii) | Estampe japonaise en couleurs |
+| 16 | [Minuit sur le ring](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/ring) | Affiche de lucha libre |
+| 17 | [La piste écarlate](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/desert) | Affiche au linoléum |
+| 18 | [Le dernier viaduc](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/brume) | Fusain, pointe sèche et aquarelle |
+| 19 | [L’arche des disparus](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/ruines) | Affiche d’aventure entre deux guerres |
+| 20 | [Rappel en stéréo](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/concert) | Gouache et celluloïd |
+
+## Cinéma
+
+[![La corde de Kanagawa, un sauvetage en pleine mer](public/art/vague.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/vague)
 
 | N° | Tableau | Direction artistique |
 | ---: | --- | --- |
@@ -83,9 +114,9 @@ Les tests vérifient la géométrie des 460 tracés, les 200 titres, leurs varia
 
 La version publiée s’appuie sur un Worker et une base D1. Cette édition du dépôt contient la même interface, les mêmes règles et le même gestionnaire de requêtes. Le serveur local les relie à SQLite, sans identifiant de déploiement.
 
-- `site/index.html` et `public/` contiennent l’interface, les 20 illustrations WebP en 1 672 × 941 pixels, les vignettes et les sons.
+- `site/index.html` et `public/` contiennent l’interface, les 40 illustrations WebP en 1 672 × 941 pixels, les vignettes et les sons.
 - `lib/engine.js` gère les variantes de titres, les coordonnées, le zoom et les points. Le script d’assemblage en produit une copie dans `public/`.
 - `lib/game-server.mjs` traite les réponses, les pseudos et le classement. Les migrations SQL se trouvent dans `drizzle/`.
 - `catalogue/` contient les textes et sommets des contours. Le script `scripts/assembler.mjs` sépare les silhouettes du jeu des solutions côté serveur. **Ces fichiers et les tests dévoilent les réponses.**
 
-Les illustrations originales ont été créées avec l’aide de la génération d’images, puis chaque zone a été délimitée sur le dessin final. Les deux bruitages sont des créations Sound. Les licences SIL Open Font License des polices Bricolage Grotesque et Archivo Black figurent dans `public/type/`.
+Les illustrations originales ont été créées avec ImageGen. Chaque zone a été délimitée sur le dessin final. Dans la série jeux vidéo, les personnages sont originaux. Leurs gestes, la mise en scène et les mécaniques de jeu permettent de reconnaître les licences. Les deux bruitages sont des créations Sound. Les licences SIL Open Font License des polices Bricolage Grotesque et Archivo Black figurent dans `public/type/`.

@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#111216">
-  <meta name="description" content="Explore 20 fresques de cinéma, retrouve 200 films et compare ton score au classement général.">
-  <title>Plan Large — Les films cachés</title>
+  <meta name="description" content="Explore 40 fresques illustrées, retrouve 200 films et 200 jeux vidéo. Joue en solo ou compare ton score au classement.">
+  <title>Plan Large — Cinéma et jeux vidéo</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="preload" href="art/noce.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=3.0">
-  <link rel="stylesheet" href="layout.css?v=3.0">
-  <link rel="stylesheet" href="cinema.css?v=3.0">
-  <meta property="og:title" content="Plan Large — Les films cachés">
-  <meta property="og:description" content="20 fresques. 200 films. À toi de retrouver les titres.">
+  <link rel="stylesheet" href="style.css?v=4.0">
+  <link rel="stylesheet" href="layout.css?v=4.0">
+  <link rel="stylesheet" href="cinema.css?v=4.0">
+  <link rel="stylesheet" href="categories.css?v=4.0">
+  <meta property="og:title" content="Plan Large — Cinéma et jeux vidéo">
+  <meta property="og:description" content="40 fresques de cinéma et de jeux vidéo. 400 titres à retrouver.">
   <meta property="og:image" content="https://plan-large.emmanuel-galland117.chatgpt.site/art/noce.webp">
-  <script defer src="icons.js?v=3.0"></script>
-  <script defer src="films.js?v=3.0"></script>
-  <script defer src="engine.js?v=3.0"></script>
-  <script defer src="game.js?v=3.0"></script>
+  <script defer src="icons.js?v=4.0"></script>
+  <script defer src="films.js?v=4.0"></script>
+  <script defer src="engine.js?v=4.0"></script>
+  <script defer src="game.js?v=4.0"></script>
 </head>
 <body>
   <div id="ambience" aria-hidden="true"></div>
@@ -33,12 +33,15 @@
           </g>
         </svg>
         <span>Plan<span>Large</span></span>
-        <button class="square library" data-act="gallery" title="Les 20 fresques" aria-label="Les 20 fresques"><i data-icon="grid"></i></button>
+        <div class="editions" role="group" aria-label="Catégorie">
+          <button type="button" id="cat-cinema" data-act="category" data-id="cinema" aria-label="Cinéma" aria-pressed="true" title="Cinéma"><i data-icon="album"></i><span>Cinéma</span></button>
+          <button type="button" id="cat-jeux-video" data-act="category" data-id="jeux-video" aria-label="Jeux vidéo" aria-pressed="false" title="Jeux vidéo"><i data-icon="pad"></i><span>Jeux vidéo</span></button>
+        </div>
       </div>
       <nav class="selector" aria-label="Fresques">
         <button class="square prev" data-act="prev" title="Fresque précédente" aria-label="Fresque précédente"><i data-icon="left"></i></button>
         <button class="scene-name" data-act="gallery" title="Toutes les fresques" aria-haspopup="dialog">
-          <span id="number"></span><span id="name"></span><i data-icon="down"></i>
+          <span id="number"></span><span id="name"></span><i data-icon="grid"></i>
         </button>
         <button class="square next" data-act="next" title="Fresque suivante" aria-label="Fresque suivante"><i data-icon="right"></i></button>
       </nav>
@@ -75,7 +78,7 @@
     <footer id="tools">
       <div class="scene-tools">
         <button class="score" data-act="collection" title="Mes films" aria-haspopup="dialog">
-          <i data-icon="album"></i><span id="count"></span>
+          <i id="collection-icon" aria-hidden="true"></i><span id="count"></span>
           <span id="meter" aria-hidden="true"></span>
         </button>
 
@@ -95,7 +98,7 @@
       </div>
     </footer>
     <section id="shelf" aria-label="Toutes les fresques">
-      <div class="shelf-top"><h2>Les fresques</h2><span id="total"></span></div>
+      <div class="shelf-top"><h2 id="shelfTitle">Les fresques</h2><span id="total"></span></div>
       <div id="covers"></div>
     </section>
     <div id="toast" hidden role="status"></div>
