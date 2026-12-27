@@ -1,0 +1,87 @@
+L’escale impossible|Gravure marine aquarellée|Une langue de glace dérive au milieu du détroit. Les navires virent de bord et les marchands se précipitent pour sauver leurs cargaisons.|#47c4cc|49 54 1.65
+
+glace|The Terror|Terror;The Terror 2018;The Terror AMC;The Terror saison 1;The Terror saison un;The Terror série;The Terror de Dan Simmons;The Terror Franklin;Terreur;La Terreur;The Terror season one|409|123
+L’ours fantôme qui domine le navire prisonnier des glaces
+L’expédition Franklin cherche le passage du Nord-Ouest.
+La banquise emprisonne les navires. Le Tuunbaq, lui, traque les marins.
+The North Water|The Head|Fortitude
+252,229 265,210 282,205 298,157 323,148 331,111 343,92 346,86 366,73 388,79 424,58 471,69 496,87 492,119 467,167 459,134 436,155 426,177 451,200 475,187 503,161 505,226 524,250 496,277 447,283 386,277 358,265 313,268 280,253
+401,251 426,231 421,248 454,217 444,250 406,262
+
+condor|Les Mystérieuses Cités d’or|Les cités d'or;Les mystérieuses cités d'or 1982;Mystérieuses cités d'or;Les mystérieuses cités d'or 2012;Les Cités d'Or 1982;Les cités d'or Esteban;Esteban et les cités d'or;Esteban Zia et Tao;The Mysterious Cities of Gold;Mysterious Cities of Gold;Taiyo no Ko Esteban;LMCDO;MCO;Le Grand Condor;Les cités d'or dessin animé|822|125
+L’oiseau d’or qui survole la cité perchée
+Esteban, Zia et Tao sillonnent le Nouveau Monde.
+Le Grand Condor transporte les trois enfants à la recherche des cités perdues.
+Ulysse 31|Il était une fois… les Explorateurs|Les Aventures de Tintin
+546,0 587,15 574,0 611,15 607,1 629,2 670,17 710,24 732,49 759,71 805,88 817,58 830,57 837,79 844,58 852,73 862,54 871,77 892,54 921,55 927,75 907,69 883,100 934,85 986,45 1048,34 1099,0 1118,0 1082,32 1145,0 1123,39 1151,28 1111,57 1147,52 1094,73 1115,74 1064,87 1082,99 1033,92 1045,103 1003,101 1009,112 983,106 980,124 947,119 891,140 870,130 834,151 813,148 799,165 795,156 712,181 755,162 691,158 730,148 703,139 766,135 801,123 753,130 718,125 678,107 657,104 678,87 610,92 633,78 585,74 613,65 564,50 594,50 541,30
+1007,201 1050,174 1077,161 1084,116 1110,139 1134,101 1151,111 1177,135 1202,161 1243,177 1238,189 1112,192 1099,240 1033,244 1061,207
+
+roc|Les Aventures de Sinbad|Sinbad;Sindbad;Les aventures de Sindbad;Les aventures de Sinbad le marin;Sinbad le marin;Sindbad le marin;Les aventures de Sinbad 1996;Sinbad 1996;The Adventures of Sinbad;The Adventures of Sinbad 1996;The adventures of Sindbad;Sinbad et Doubar;Sinbad la série|1411|219
+Le marin dont le bateau s’envole dans les serres d’un oiseau géant
+Deux frères de Bagdad sillonnent les mers à bord du Nomad.
+Le roc, oiseau fabuleux, rappelle les voyages du marin et de son frère Doubar.
+Merlin|Hercule|Xena, la guerrière
+1164,29 1203,0 1640,0 1672,20 1652,22 1661,34 1570,62 1672,63 1672,96 1635,85 1664,113 1616,102 1614,165 1595,133 1588,150 1549,95 1508,87 1461,112 1448,123 1458,147 1497,134 1539,131 1519,189 1502,245 1523,248 1483,303 1429,298 1331,267 1322,211 1314,191 1334,198 1368,167 1382,157 1411,109 1403,92 1437,80 1401,78 1376,60 1352,58 1358,80 1344,69 1332,85 1319,58 1330,16 1262,31 1259,18 1209,60 1219,32 1181,52 1193,36 1162,40
+1386,155 1411,114 1437,120 1447,157 1415,183 1400,169 1387,179
+1349,210 1373,180 1388,197 1373,209 1374,227
+
+pillage|Black Sails|Black Sail;Blacksails;Black Sails 2014;Black Sails Starz;Black Sails série;Black Sails la série;Black Sails saison 1;Black Sails les voiles noires;Les voiles noires;Voiles noires;Les pirates de Nassau|273|311
+Le navire aux voiles noires et le galion pillé
+À Nassau, le capitaine Flint convoite l’or de l’Urca de Lima.
+Flint et John Silver naviguent ici bien avant les événements de L’Île au trésor.
+Blackbeard|Crossbones|Our Flag Means Death
+153,390 156,373 161,312 177,297 161,287 186,244 217,246 230,214 237,242 263,243 289,279 318,281 333,317 326,354 353,349 364,351 355,392 333,427 328,461 319,459 296,462 295,444 284,421 219,423 211,466 191,449 193,400
+357,344 373,330 386,329 401,307 425,312 428,322 450,337 440,341 410,334 422,343 409,365 399,356 402,347 369,353
+346,451 381,415 353,417 386,402 414,384 436,387 432,411 452,423 435,430 428,444 409,453 425,431 398,427 379,454
+384,488 400,467 431,445 457,426 467,386 450,350 462,294 501,301 521,287 559,314 579,270 595,317 626,320 658,336 656,370 679,403 658,433 640,517 535,494 646,551 690,566 609,586 466,560 412,549 406,558 395,510
+
+harpon|The North Water : Dans les eaux du Grand Nord|The North Water;North Water;Dans les eaux du Grand Nord;Dans les eaux du nord;Les eaux du Grand Nord;The North Water 2021;The North Water BBC;The North Water avec Colin Farrell;The North Water avec Jack O'Connell;The North Water série;TNW|1109|467
+Le harponneur, le chirurgien et la baleine
+En 1859, Patrick Sumner embarque comme chirurgien sur un baleinier.
+Au milieu des glaces, le chirurgien doit se méfier du harponneur Henry Drax.
+The Terror|Fortitude|The Head
+693,372 709,361 753,371 786,396 811,381 868,382 903,376 880,406 849,427 804,436 775,481 754,503 708,498 735,462 748,439 723,411 707,377
+810,509 835,519 856,501 868,478 892,457 919,447 941,455 936,433 954,440 957,457 985,448 970,482 996,487 1011,464 1026,473 1007,495 1052,507 1038,535 1005,535 988,514 976,558 950,558 925,505 891,497 873,534 814,541
+945,399 1047,424 1103,411 1130,421 1138,451 1188,472 1172,480 1137,466 1114,477 1148,532 1184,520 1171,491 1188,489 1186,517 1225,509 1201,506 1241,482 1197,473 1244,464 1238,445 1261,435 1284,453 1305,473 1291,533 1249,568 1246,592 1151,586 1109,562 1040,552 1069,511 1056,482 1097,460 1035,432
+
+soie|Marco Polo|Marco Polo Netflix;Marco Polo 2014;Marco Polo série;Marco Polo série Netflix;Marco Polo avec Lorenzo Richelmy;Marco Polo Les cent yeux;Marco Polo 2014 Netflix;Marco Polo la série;MarcoPolo|329|529
+Le marchand, les soieries et le chameau sur le quai
+Un voyageur vénitien se retrouve à la cour de Kubilai Khan.
+La caravane a parcouru la route de la soie, comme la famille du jeune Vénitien.
+Shōgun|Les Médicis|L’Empire ottoman
+0,213 24,237 39,174 48,204 47,242 70,196 145,235 154,283 150,342 145,395 180,406 163,443 97,444 88,451 0,451
+0,478 24,454 40,456 58,478 80,466 127,449 190,454 206,495 219,484 235,432 274,429 288,444 265,449 263,514 275,499 295,517 290,486 297,469 318,462 341,502 352,492 381,502 398,542 389,555 409,612 414,649 404,677 400,699 337,704 284,697 224,681 224,653 206,626 174,617 136,626 116,650 66,660 31,644 16,618 0,627
+
+armure|Shōgun|Shogun;Shogun 2024;Shogun 1980;Shogun Disney;Shogun FX;Shogun la série;Shogun Disney Plus;Shogun de James Clavell;Shōgun 2024 FX;Shogun Toranaga;James Clavell's Shogun|1361|492
+Le seigneur japonais et le navigateur à l’astrolabe
+Après un naufrage au Japon, John Blackthorne entre au service de Toranaga.
+Les connaissances du pilote anglais changent la donne pour les seigneurs rivaux.
+Marco Polo|Pachinko|Blue Eye Samurai
+1297,546 1329,490 1327,469 1354,431 1393,432 1390,416 1416,417 1425,404 1446,420 1437,381 1467,391 1454,439 1443,453 1427,446 1411,475 1408,504 1392,508 1405,540 1403,573 1408,622 1425,633 1389,644 1334,633 1338,611 1319,602
+1459,497 1485,464 1508,493 1517,511 1506,525 1534,528 1544,509 1528,477 1540,451 1555,445 1583,460 1580,485 1610,489 1629,527 1658,604 1672,612 1672,635 1642,634 1614,626 1604,641 1542,637 1515,645 1522,627 1474,633 1491,586 1492,554 1506,533 1467,521
+1613,464 1628,436 1642,425 1659,438 1657,473 1668,510 1662,561 1648,563 1619,502
+
+drapeau|Our Flag Means Death|OFMD;O F M D;Our Flags Mean Death;Our Flag Means Death 2022;Our Flag Means Death HBO;Our Flag Means Death série;Le Gentleman pirate;Gentleman pirate;Notre drapeau signifie la mort;Our Flag Mean Death;Our Flag Means Death HBO Max|491|788
+Le pirate qui coud son pavillon pendant le thé
+Stede Bonnet abandonne sa vie de gentleman pour devenir capitaine.
+Sur le Revenge, la couture et les bonnes manières surprennent les flibustiers.
+Black Sails|Galavant|Norsemen
+0,903 38,860 36,747 63,702 115,681 120,651 146,629 172,622 199,630 216,645 211,689 189,720 226,736 267,738 280,766 278,794 313,785 322,814 303,828 334,847 358,841 354,798 344,772 356,740 383,711 424,716 436,687 401,696 429,662 419,648 442,639 484,621 525,607 577,625 595,646 594,672 565,650 542,643 529,653 551,687 558,707 611,722 639,758 667,835 645,875 675,929 655,941 0,941
+223,764 226,810 248,821 273,815 262,793 271,785
+
+reportage|Les Aventures de Tintin|Tintin;Tintin et Milou;Les aventures de Tintin et Milou;Les aventures de Tintin 1991;Les Aventures de Tintin dessin animé;Tintin 1991;Les aventures de Tintin d'Hergé;The Adventures of Tintin;The Adventures of Tintin 1991;Les aventures de Tintin la série;Le Secret de la Licorne;Tintin et le secret de la licorne;Tintin série animée|768|690
+La reporter, le petit chien blanc et la maquette de bateau
+Un morceau de parchemin se cache dans le mât d’une maquette de la Licorne.
+L’appareil photo et le chien blanc évoquent le reporter belge et son fidèle Milou.
+Les Aventures de Spirou et Fantasio|Les Mystérieuses Cités d’or|Inspecteur Gadget
+646,740 661,714 618,704 627,650 645,640 686,655 719,633 687,624 671,603 703,570 725,552 751,546 786,558 796,610 773,640 819,643 847,675 875,632 879,617 845,603 857,558 887,541 899,518 919,547 947,578 929,611 920,610 908,635 892,639 878,684 877,705 844,729 824,720 839,791 795,803 797,856 831,941 695,941 658,892 676,848 691,807 658,793
+815,892 821,873 844,868 851,814 846,783 842,740 872,727 891,713 901,729 918,737 894,751 881,775 899,799 934,768 949,766 936,786 899,816 882,831 861,899 838,941
+
+bras|One Piece|OnePiece;One Piece Netflix;One Piece live action;One Piece anime;One Piece 1999;One Piece 2023;One Piece la série;One Piece en prises de vues réelles;OP;One Piece de Eiichiro Oda;One Piece Luffy;One Piece animé|1505|737
+Le marin aux bras élastiques qui tente de rattraper un chapeau
+Luffy veut atteindre le bout de Grand Line pour devenir le roi des pirates.
+Le fruit du démon permet au pirate au chapeau de paille d’étirer ses bras à volonté.
+Fairy Tail|Naruto|Hunter × Hunter
+985,653 998,624 1033,615 1047,626 1044,642 1076,624 1083,632 1073,657 1005,703 1000,689 982,694 952,725 960,699 942,697 955,680 1001,677
+1038,703 1063,713 1083,695 1081,714 1101,733 1098,755 1072,763 1054,753 1057,723
+1086,661 1111,649 1096,637 1126,648 1123,634 1143,655 1164,668 1228,667 1411,695 1445,692 1437,668 1459,654 1489,659 1515,678 1548,695 1567,734 1591,750 1611,787 1650,801 1657,823 1672,828 1672,857 1657,854 1635,842 1557,808 1502,805 1469,803 1429,825 1381,875 1346,879 1339,870 1371,837 1407,790 1414,765 1479,758 1453,740 1454,724 1327,733 1181,754 1152,757 1132,769 1137,750 1116,748 1133,738 1117,716 1142,726 1152,713 1166,734 1186,742 1327,718 1427,707 1222,678 1155,679 1116,696 1124,673

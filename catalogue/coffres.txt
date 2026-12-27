@@ -1,0 +1,80 @@
+L’argent du fleuve|Carte à gratter et pochoir|Sur les marches de la banque, une bourrasque emporte le butin. Tous les chemins mènent au dernier bateau.|#e27558|64 45 2.45
+
+billets|La Casa de Papel|Casa de Papel;Casa del Papel;La casa del papel;La maison de papier;Money Heist;Casa de Papel Espagne;La Casa de Papel Netflix;La casa de papel espagnole;LCDP;CDP|1270|290
+Les braqueurs et les planches de billets
+Le Professeur donne des noms de villes aux membres de son équipe.
+À Madrid, les braqueurs de la Fabrique nationale de la monnaie impriment eux-mêmes leur butin.
+Kaleidoscope|Berlin|Braquo
+917,455 970,436 1043,401 1104,371 1132,336 1206,297 1225,264 1190,296 1199,269 1210,247 1208,238 1219,235 1220,221 1248,219 1254,234 1271,234 1309,257 1335,225 1362,173 1333,179 1325,187 1332,172 1345,152 1341,145 1350,136 1373,133 1381,149 1408,151 1428,170 1426,191 1418,213 1423,250 1404,245 1405,207 1382,257 1363,299 1338,311 1332,355 1347,380 1357,402 1359,433 1340,431 1323,413 1300,351 1297,330 1266,348 1245,401 1217,406 1224,394 1240,351 1212,383 1182,402 1152,412 1120,467 1061,516 1014,496 1054,475 1075,439 1006,454
+
+tatouage|Prison Break|PrisonBreak;Prison Break La Grande Évasion;La grande évasion;Prison Break la série;Prison Break saison 1;Prison Break 2005;PB;Prison Break Fox|787|719
+Le fugitif tatoué qui sort du souterrain
+Michael Scofield se fait incarcérer à Fox River pour sauver son frère.
+Le tatouage recouvre une grande partie de son corps et dissimule les plans de la prison.
+Oz|Wentworth|Orange Is the New Black
+625,813 640,803 651,805 665,750 694,700 698,676 713,666 742,659 768,660 762,640 765,628 782,614 796,611 816,614 830,626 835,638 827,641 832,653 825,662 810,660 814,668 836,672 853,682 864,697 871,718 895,764 900,776 887,806 868,824 837,833 833,827 845,815 856,815 872,779 842,741 823,763 809,788 816,803 817,844 799,879 756,881 721,876 687,865 669,849 682,817 717,785 737,759 724,713 698,752 666,822 631,820
+814,864 827,846 850,834 879,826 917,821 948,826 975,836 999,851 1009,870 1007,895 988,911 942,923 907,926 879,918 847,911 820,898 808,886
+
+casquettes|Peaky Blinders|Peaky Blinder;Les Peaky Blinders;Picky Blinders;Peaky;Peaky Blinders BBC;Peaky Blinders Netflix;Peaky Blinders Birmingham;Peaky Blinders série|986|668
+Les bookmakers en casquette
+À Birmingham, les Shelby contrôlent les paris hippiques.
+Les lames cachées dans la visière des casquettes font la réputation du gang.
+Boardwalk Empire|Gangs of London|Taboo
+855,610 871,597 874,561 890,546 898,531 928,514 956,494 973,487 1011,494 1025,511 1017,534 1027,544 1057,573 1034,588 1091,596 1117,680 1133,636 1107,613 1098,595 1126,548 1092,541 1104,520 1133,502 1171,491 1177,498 1161,517 1172,533 1168,543 1160,544 1194,565 1200,521 1225,473 1188,480 1231,457 1262,453 1278,438 1290,449 1350,473 1373,483 1376,506 1354,502 1358,519 1328,507 1304,564 1315,599 1310,638 1332,647 1313,703 1288,741 1283,720 1311,665 1265,657 1248,702 1230,691 1219,657 1236,738 1205,812 1198,831 1227,849 1226,855 1154,853 1169,810 1194,765 1151,755 1141,789 1084,770 1042,852 1016,857 1047,771 963,794 980,760 900,748 927,665 892,692 865,683 841,608
+896,587 904,566 925,554 947,544 947,573 932,588 944,599 908,600 897,631
+
+avocat|Better Call Saul|Better Call Saul Netflix;Better Call Saul AMC;Better call Saül;Better Call Saul Goodman;BCS;B C Saul;Bettercallsaul|877|343
+L’avocat et sa réclame géante
+Avant de défendre Walter White, cet avocat d’Albuquerque s’appelait Jimmy McGill.
+Costume criard et publicité tapageuse, tout est bon pour attirer de nouveaux clients.
+Suits|Goliath|La Défense Lincoln
+758,402 782,379 843,343 861,300 843,306 813,347 795,362 792,355 802,336 787,341 811,325 833,290 863,276 893,282 881,264 889,248 912,240 920,243 936,259 930,269 935,281 916,285 951,284 981,279 1000,268 987,265 995,256 1028,253 1042,261 1032,268 1047,287 1008,294 996,286 944,310 927,318 885,397 899,412 881,482 872,488 886,501 868,505 847,496 859,455 868,422 846,431 800,451 772,474 766,463 782,434 828,411 849,390 809,408
+797,62 1069,0 1071,206 800,226
+
+cargaison|Narcos|Narcos Colombie;Narcos Colombia;Narcos Netflix;Narcos saison 1;Narcos Pablo Escobar;Narcos Escobar;Les Narcos;Narcos 2015|305|506
+La cargaison clandestine de l’hydravion
+Deux agents américains traquent le patron du cartel de Medellín.
+Les pains blancs chargés dans l’avion rappellent le trafic de cocaïne organisé par Pablo Escobar.
+El Chapo|Snowfall|Queen of the South
+0,405 324,391 343,393 338,402 152,423 173,434 239,421 224,480 225,492 249,493 256,478 239,470 250,452 278,441 303,451 331,470 342,491 356,519 350,548 361,570 368,604 339,604 324,562 309,555 294,571 289,623 250,623 248,610 254,610 251,542 236,533 210,535 225,626 159,626 156,584 37,594 20,571 8,542 57,538 69,491 49,530 40,532 44,516 65,475 14,428 0,431
+89,493 143,515 106,540 71,541
+17,427 57,424 64,449
+
+bateau|Ozark|Ozarks;Ozark Netflix;Ozark saison 1;Ozark 2017;Les Ozarks;Ozark série;The Ozarks|143|188
+Le bateau-casino et la mallette
+Marty et Wendy Byrde quittent Chicago pour le Missouri avec de l’argent à blanchir.
+Le casino flottant Missouri Belle permet aux Byrde de recycler les fonds du cartel.
+Bloodline|Ray Donovan|Animal Kingdom
+0,134 64,123 65,76 61,70 73,63 86,69 80,81 82,120 108,119 107,77 102,70 123,66 127,79 122,81 123,120 164,128 168,47 176,49 175,55 208,62 254,84 278,87 265,99 281,131 233,120 189,99 172,102 170,128 216,145 256,171 265,224 271,244 284,240 291,229 302,229 312,244 304,250 307,264 334,263 336,290 354,292 354,319 312,331 319,360 308,373 291,348 282,358 261,313 246,327 221,316 225,284 180,262 168,313 153,337 126,331 79,345 45,335 12,346 0,337
+
+club|Sons of Anarchy|Sons Of Anarchy FX;Sons of Anarchy série;Sons of Anarchie;Sons of Anarchy SAMCRO;SOA;S.O.A.;SAMCRO;Les fils de l’anarchie|500|453
+Le motard aux couleurs de son club
+À Charming, Jax Teller hésite entre sa famille et sa bande.
+La veste en cuir ornée d’un grand écusson identifie les membres du club de motards.
+Mayans M.C.|Banshee|The Shield
+420,395 462,372 432,376 441,366 475,369 490,352 507,349 522,368 512,379 526,394 551,383 572,410 583,412 599,404 608,388 622,388 635,395 638,414 627,417 628,458 640,467 642,487 661,491 679,505 695,544 686,570 663,581 644,569 628,550 632,583 602,596 568,600 528,638 480,652 449,639 432,607 435,555 450,520 441,500 449,472 436,453 431,427 442,398 473,388
+547,397 555,394 565,407 547,404
+537,449 579,440 612,414 617,458 589,463 555,457 533,465
+488,593 495,568 514,570 507,584 485,615
+
+neige|Fargo|Fargo série;Fargo FX;Fargo la série;Fargo 2014;Fargo saison 1;Fargo Noah Hawley;Fargo TV|312|781
+La valise happée par le broyeur
+Un vendeur d’assurances du Minnesota croise la route de Lorne Malvo.
+Le broyeur rend hommage au film des frères Coen. La mallette enfouie dans la neige relie le film et la série.
+True Detective|Mare of Easttown|La Forêt
+0,941 39,893 89,848 78,831 97,810 126,802 171,762 99,747 61,766 93,728 151,711 198,697 240,708 235,682 268,669 284,649 322,645 356,654 368,674 363,697 345,689 347,702 357,714 340,708 337,723 365,727 366,746 377,727 482,733 502,677 523,658 557,645 621,642 635,656 583,676 556,701 557,779 517,781 516,794 573,792 574,807 609,819 616,842 620,906 627,908 625,920 600,924 601,941 293,941 299,906 249,900 271,852 245,859 238,896 270,941 181,941 149,909 108,941
+
+cabine|The Wire|Sur écoute;Sur écoutes;The Wire Sur écoute;Wire;The Wire HBO;The Wire série;Écoutes;The Wire 2002|1436|643
+L’enquêteur branché sur le téléphone public
+À Baltimore, Jimmy McNulty remonte le réseau d’Avon Barksdale.
+Pour déjouer la surveillance des cabines, les dealers passent des messages codés sur leurs bips.
+The Shield|The Night Of|Homicide
+1241,878 1297,778 1312,736 1332,665 1348,625 1378,593 1415,562 1409,547 1427,520 1465,511 1495,520 1512,536 1488,541 1513,550 1498,559 1511,568 1504,581 1526,616 1524,524 1531,505 1559,495 1592,497 1616,511 1616,669 1595,674 1592,743 1558,739 1554,672 1518,678 1509,635 1498,674 1462,688 1419,696 1392,720 1403,802 1426,813 1425,890 1372,919 1265,909 1263,891
+1419,895 1449,889 1482,837 1508,779 1523,702 1530,676 1535,676 1523,727 1514,783 1491,839 1467,874 1436,900 1415,902
+
+insigne|The Shield|Shield;The Shield FX;The Shield 2002;The Shield série;The Shield Vic Mackey;The Shield police;Shield FX|1501|286
+La policière au bélier et son insigne en forme de bouclier
+À Los Angeles, la brigade de Vic Mackey franchit trop souvent la ligne rouge.
+Le grand insigne traduit le titre et rappelle l’autorité dont abuse la Strike Team.
+Southland|The Wire|Bosch
+1392,457 1419,403 1448,359 1441,349 1453,297 1464,292 1474,246 1499,230 1486,222 1495,209 1513,204 1538,206 1546,217 1541,229 1545,246 1530,248 1555,266 1574,278 1618,270 1633,270 1639,289 1634,303 1617,303 1593,307 1520,316 1515,327 1550,343 1568,360 1571,393 1559,406 1569,425 1595,437 1578,443 1545,443 1541,417 1538,387 1486,354 1448,409 1424,440 1425,459

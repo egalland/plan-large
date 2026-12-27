@@ -4,7 +4,7 @@ import {runInNewContext} from 'node:vm';
 import assert from 'node:assert/strict';
 const code='globalThis.PL_SCENES=globalThis.PL_OFFLINE='+read('tests/data.json','utf8')+';\n'+['engine','icons','game'].map(n=>read('public/'+n+'.js','utf8')).join('\n;\n');
 const noop=()=>{};
-function game(seed=null,touch=false,noStorage=false,hash='',legacy=null,start=undefined){
+function game(seed=null,touch=false,noStorage=false,hash='',legacy=null,start=undefined,automatic=true){
  const nodes={},node=id=>nodes[id]||=(new El(id));
  let uid=0;
  class El {
@@ -34,7 +34,7 @@ function game(seed=null,touch=false,noStorage=false,hash='',legacy=null,start=un
  const doc=node('document');
  Object.assign(doc,{body:node('body'),documentElement:node('root'),getElementById:node,createElementNS:(_,tag)=>node(tag+(uid++))});
  const ctx={document:doc,console,setTimeout:noop,clearTimeout:noop,requestAnimationFrame:fn=>fn(),cancelAnimationFrame:noop,scrollTo:noop,matchMedia:()=>({matches:touch}),Image:class{},
- addEventListener:noop,innerHeight:992,localStorage:{getItem:key=>{if(noStorage)throw Error('disabled');return key==='plan-large.son'?'off':key==='plan-large.progress.v4'?seed:key==='plan-large.progress.v3'?legacy:null},setItem:(key,s)=>{if(noStorage)throw Error('disabled');assert.equal(key,'plan-large.progress.v4');seed=s}},
+ addEventListener:noop,innerHeight:992,localStorage:{getItem:key=>{if(noStorage)throw Error('disabled');return key==='plan-large.son'?'off':key==='plan-large.progress.v5'?seed:key==='plan-large.progress.v4'?legacy:null},setItem:(key,s)=>{if(noStorage)throw Error('disabled');assert.equal(key,'plan-large.progress.v5');seed=s},removeItem:noop},
  getComputedStyle:n=>({display:n.id==='shelf'?'none':'grid'}),ResizeObserver:class{observe(){}}};
  ctx.window=ctx;
  ctx.PL_START=start;
@@ -47,9 +47,49 @@ function game(seed=null,touch=false,noStorage=false,hash='',legacy=null,start=un
  const click=(x,y)=>{const e=event(x,y);viewport.pointerdown(e);viewport.pointerup(e)};
  const type=t=>{node('title').value=t;node('title').events.input();node('guess').events.submit({preventDefault:noop})};
  const press=key=>doc.events.keydown({key,target:{closest:()=>null},preventDefault:noop});
- return {doc,node,click,act,type,press,viewport,event,location:ctx.location,save:()=>JSON.parse(seed),snapshot:()=>seed,scenes:ctx.PL_SCENES,html:()=>node('answer').innerHTML};
+ const register=nickname=>{
+  node('alias').value=nickname;node('start').events.input();
+  return node('start').events.submit({preventDefault:noop});
+ };
+ if(automatic&&!node('entrance').hidden)register('Spectateur');
+ return {doc,node,click,act,type,press,register,viewport,event,location:ctx.location,save:()=>JSON.parse(seed),snapshot:()=>seed,scenes:ctx.PL_SCENES,html:()=>node('answer').innerHTML};
 }
 const esc=s=>s.replaceAll('&','&amp;').replaceAll("'",'&#39;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const unsigned=game(null,false,false,'#series/lucioles',null,undefined,false);
+assert.equal(unsigned.node('app').inert,true);
+for(const attempt of ['','yy','999','admin','_a_','Plan Large','<img>']){
+ await unsigned.register(attempt);unsigned.press('Escape');
+ unsigned.act('category','jeux-video');unsigned.act('profile');unsigned.act('gallery');unsigned.act('ranking');unsigned.act('free');
+ unsigned.click(...unsigned.scenes[40].films[0].anchor);
+ assert(!unsigned.node('entrance').hidden);
+ assert.equal(unsigned.node('app').inert,true);
+ assert.equal(unsigned.node('details').children.length,0);
+ assert.equal(unsigned.snapshot(),null);
+}
+await unsigned.register('Épisode 42');
+assert.equal(unsigned.node('app').inert,false);
+assert.equal(unsigned.node('entrance').hidden,true);
+assert.equal(unsigned.node('cookie').required,false);
+assert.equal(unsigned.node('nick').textContent,'Épisode 42');
+assert.equal(unsigned.node('name').textContent,'La nuit des lucioles');
+unsigned.click(...unsigned.scenes[40].films[0].anchor);
+assert(unsigned.html().includes('Quelle série ?'));
+unsigned.type('ST');
+assert.equal(unsigned.save().boards.lucioles.done.length,1);
+unsigned.act('profile');assert(!/partie libre|mode classé/i.test(unsigned.node('modalBody').innerHTML));
+unsigned.act('rename');unsigned.node('nickname').value='Épisode 43';unsigned.node('enrol').events.input();
+await unsigned.node('enrol').events.submit({preventDefault:noop});
+assert.equal(unsigned.save().nickname,'Épisode 43');
+const auto=game(unsigned.snapshot(),false,false,'',null,'series',false);
+assert(auto.node('entrance').hidden);
+assert.equal(auto.node('nick').textContent,'Épisode 43');
+assert.equal(auto.node('count').textContent,'1 / 10');
+auto.act('profile');auto.act('erase');auto.act('destroy');
+assert.equal(auto.node('app').inert,true);assert(!auto.node('entrance').hidden);
+assert.equal(auto.node('details').children.length,0);
+await auto.register('Essai 456');
+assert.equal(auto.save().boards.lucioles.done.length,0);
+assert.equal(auto.node('points').textContent,'0');
 let rejects=0;
 for(const withChoices of [false,true]){
  const g=game(null,withChoices);
@@ -65,7 +105,7 @@ for(const withChoices of [false,true]){
    g.click(x,y);
    assert.equal(g.doc.activeElement.id,'title');
    assert(g.html().includes('id="guess"'));
-   assert(g.html().includes(j>=20?'Titre du jeu':'Titre du film'));
+   assert(g.html().includes(j>=40?'Titre de la série':j>=20?'Titre du jeu':'Titre du film'));
    assert(!g.html().includes(esc(f.hint)));
    assert(!g.html().includes(esc(f.why)));
    g.type(s.films.find(o=>o.id!==f.id).title);
@@ -95,21 +135,22 @@ for(const withChoices of [false,true]){
    assert.equal(g.save().boards[s.id].done.length,i+1);
    if(i!==9)g.act('close');
   }
-  assert(g.html().includes(j===39?'400 / 400':j===19?'200 / 200':'10 / 10'));
+  assert(g.html().includes(j===59?'600 / 600':j%20===19?'200 / 200':'10 / 10'));
   const player=g.save().boards[s.id];
   assert.equal(player.hints.length,withChoices?10:0);
   assert.equal(player.assisted.length,withChoices?10:0);
-  if(j<39)g.act(j===19?'other-category':'continue');
+  if(j<59)g.act(j%20===19?'other-category':'continue');
  }
- assert.equal(Number(g.node('points').textContent.replace(/\s/g,'')),withChoices?0:32000);
+ assert.equal(Number(g.node('points').textContent.replace(/\s/g,'')),withChoices?0:48000);
  const again=game(g.snapshot());
  assert.equal(again.node('count').textContent,'10 / 10');
- again.act('collection');assert(again.node('modalBody').innerHTML.includes('Trombone Champ'));
- again.act('reset');assert.equal(again.node('modal').dataset.view,'reset');
- again.act('confirm');assert.equal(again.save().boards.concert.done.length,0);
+ again.act('collection');assert(again.node('modalBody').innerHTML.includes('MacGyver'));
+ assert(!again.node('modalBody').innerHTML.includes('Recommencer'));
+ assert.equal(again.save().boards.concert.done.length,10);
+ assert.equal(again.save().boards.frontiere.done.length,10);
  assert.equal(again.save().boards.envol.done.length,10);
  assert.equal(again.save().boards.noce.done.length,10);
- again.act('gallery');assert(again.node('modalBody').innerHTML.includes('190 / 200'));
+ again.act('gallery');assert(again.node('modalBody').innerHTML.includes('200 / 200'));
  again.act('filter-series','cinema');assert(again.node('modalBody').innerHTML.includes('200 / 200'));
  again.act('scene','signal');assert.equal(again.save().scene,'signal');
  again.act('review','signal-automate');assert(again.html().includes('Intelligence artificielle'));
@@ -128,7 +169,7 @@ const keys=fresh.node('details').children[0];keys.events.focus();keys.events.key
 assert.equal(fresh.doc.activeElement.id,'title');
 fresh.press('Escape');assert(fresh.node('answer').hidden);assert.equal(fresh.doc.activeElement.id,keys.id);
 const legacy=JSON.parse(g.snapshot());
-delete legacy.last;
+delete legacy.last;delete legacy.nickname;
 legacy.boards=Object.fromEntries(g.scenes.slice(0,20).map(s=>[s.id,legacy.boards[s.id]]));
 const two=game(null,false,false,'#jeux-video/course',JSON.stringify(legacy));
 assert.equal(two.node('name').textContent,'Dernier virage');
@@ -149,4 +190,10 @@ assert.equal(direct.location.hash,'#jeux-video/canopee');
 assert.equal(game(direct.snapshot(),false,false,'#cinema').node('name').textContent,g.scenes[19].name);
 assert.equal(game(null,false,false,'',null,'jeux-video').node('name').textContent,g.scenes[20].name);
 assert.equal(game(null,false,false,'#cinema/canopee').node('name').textContent,g.scenes[0].name);
-console.log('Deux parties terminées à 400 / 400, '+rejects+' refus contrôlés. Reprise, réinitialisation isolée, zoom tactile, clavier et stockage désactivé validés.');
+const third=game(direct.snapshot(),false,false,'#series/frontiere');
+assert.equal(third.save().scene,'frontiere');third.act('next');assert.equal(third.save().scene,'lucioles');
+third.act('prev');assert.equal(third.save().scene,'frontiere');third.act('category','cinema');
+assert.equal(third.save().scene,'envol');third.act('category','series');assert.equal(third.save().scene,'frontiere');
+assert.equal(game(null,false,false,'',null,'series').node('name').textContent,g.scenes[40].name);
+assert.equal(game(third.snapshot(),false,false,'#series/canopee').node('name').textContent,g.scenes[59].name);
+console.log('Deux parties terminées à 600 / 600, '+rejects+' refus contrôlés. Pseudo obligatoire, reprise, effacement, zoom tactile, clavier et stockage désactivé validés.');

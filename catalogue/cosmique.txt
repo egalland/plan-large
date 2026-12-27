@@ -1,0 +1,86 @@
+Embarquement immédiat|Peinture à la caséine|Une fissure bleue gagne le dôme. La gravité vient de lâcher et la dernière porte de sortie se remplit d’eau.|#eebc69|44 49 2.45
+
+faisceau|Star Trek|Star Trek la série originale;Star Trek The Original Series;Star Trek TOS;Star Trek 1966;La Patrouille du cosmos;Patrouille du cosmos;Star Trek TNG;Star Trek La Nouvelle Génération;Star Trek The Next Generation;Star Trek Voyager;Star Trek Discovery;Star Trek Enterprise;Star Trek Strange New Worlds;Star Trek Deep Space Nine;TOS;TNG;ST TOS;ST TNG|764|238
+Les voyageurs qui se dématérialisent
+Un capitaine de l’Enterprise, un officier vulcain et une mission d’exploration de cinq ans.
+Un appel sur le communicateur et le téléporteur ramène l’équipe à bord.
+Babylon 5|Andromeda|The Orville
+641,346 648,342 654,235 664,194 671,162 684,130 704,151 715,230 719,329 727,351 728,260 742,154 742,77 753,0 771,0 782,48 785,136 781,208 799,187 794,232 803,355 814,352 817,295 831,191 831,144 848,137 860,157 856,209 871,282 866,350 881,359 803,371 810,388 783,389 700,375 719,358 641,357
+
+cabine|Doctor Who|Dr Who;Docteur Who;Docteur Qui;Doctor Who BBC;Doctor Who 1963;Doctor Who 2005;DoctorWho;DW|193|215
+L’immense bibliothèque dans une cabine bleue
+Un Seigneur du Temps venu de Gallifrey peut changer de visage en se régénérant.
+Comme le TARDIS, cette cabine bleue est bien plus grande à l’intérieur qu’à l’extérieur.
+Sliders|Timeless|Code Quantum
+71,328 84,273 87,259 94,218 101,179 105,138 104,122 115,112 133,90 164,71 196,60 225,61 247,62 269,69 292,79 304,93 311,110 313,130 330,118 341,119 337,149 334,185 329,236 326,270 326,311 321,342 316,371 304,373 261,365 233,359 207,355 158,346 144,344 103,338 76,335
+
+seuil|Stargate SG-1|Stargate;Stargate SG1;Stargate SG 1;La Porte des étoiles;Stargate la porte des étoiles;SG1;SG-1;Stargate série;Stargate Command|1562|304
+Le grand anneau où s’engouffre l’explorateur
+Sous le mont Cheyenne, une équipe compose des adresses à l’aide de symboles.
+Une fois le passage ouvert, on traverse cette surface liquide pour rejoindre une autre planète.
+Farscape|Terra Nova|Sliders
+1346,527 1336,499 1344,483 1371,472 1343,461 1331,456 1333,384 1345,367 1319,383 1320,354 1289,377 1291,333 1275,341 1288,297 1305,266 1341,240 1384,222 1422,184 1453,167 1464,187 1479,152 1520,137 1571,138 1611,149 1647,166 1672,197 1672,567 1640,555 1613,544 1575,531 1543,506 1433,509
+1178,608 1180,584 1227,527 1221,513 1199,517 1194,506 1198,486 1229,481 1209,460 1231,428 1264,429 1268,420 1278,432 1288,429 1290,414 1308,407 1317,415 1327,416 1315,424 1319,439 1312,444 1324,468 1343,469 1345,477 1339,487 1314,486 1294,478 1286,490 1324,510 1320,526 1306,534 1275,548 1260,572 1255,563 1263,536 1291,525 1259,523 1243,550 1205,580 1191,598 1189,622
+
+nacelle|The Mandalorian|Mandalorian;Le Mandalorien;Mandalorien;Star Wars The Mandalorian;Star Wars Mandalorian;Mando;The Mandalorian série;The Mandalorian Disney|135|614
+Le chasseur en armure et le berceau flottant
+Un contrat conduit un chasseur de primes à protéger un enfant doué pour la Force.
+Le petit passager voyage en nacelle, comme Grogu auprès de Din Djarin.
+Andor|Ahsoka|Le Livre de Boba Fett
+0,601 27,524 45,519 54,528 71,515 98,521 119,508 111,494 120,472 136,454 158,445 188,446 207,454 224,472 233,494 228,520 206,554 184,550 188,573 209,594 197,618 178,624 173,646 219,660 226,617 245,576 275,553 297,544 322,538 358,541 378,554 392,590 416,600 431,613 429,632 458,637 491,653 502,673 506,697 501,729 488,750 463,761 404,775 388,785 322,784 312,776 272,765 248,754 230,725 199,720 163,702 145,703 158,722 185,745 180,759 195,781 179,810 192,866 180,897 148,922 145,941 46,941 96,889 114,874 74,821 29,886 0,903
+
+lasso|Firefly|Fire Fly;Firefly 2002;Firefly série;Firefly la série;Firefly Serenity;Firefly de Joss Whedon;Firefly le vaisseau Serenity|945|340
+La vache en apesanteur et le cowboy
+L’équipage de Malcolm Reynolds accepte toutes sortes de cargaisons à bord du Serenity.
+Ce western spatial va jusqu’à embarquer un troupeau de bovins dans la soute.
+Killjoys|Cowboy Bebop|Dark Matter
+841,403 854,384 883,375 905,365 875,370 887,351 903,341 881,336 880,322 896,316 921,317 952,302 930,306 956,284 975,291 962,297 966,310 1003,313 1018,314 1016,322 996,327 966,335 948,347 965,355 955,378 939,399 929,421 919,415 925,393 939,366 922,375 903,394 866,396 846,411
+1048,359 1082,315 1114,307 1180,320 1196,297 1180,294 1207,289 1201,282 1230,293 1246,291 1249,306 1227,312 1227,342 1237,347 1233,356 1227,355 1212,373 1213,386 1195,406 1184,399 1201,381 1188,372 1176,397 1157,401 1164,392 1174,376 1143,369 1121,375 1105,403 1099,397 1115,359 1091,367 1067,392 1061,386 1082,357 1103,347 1109,313 1092,315 1078,343
+1020,312 1056,293 1078,269 1129,259 1163,257 1187,269 1170,289 1120,303 1063,301 1020,317
+1065,290 1081,271 1161,261 1182,271 1157,287 1118,300 1071,299
+
+metal|Battlestar Galactica|Galactica;Battle Star Galactica;Battlestar;BSG;Battlestar Galactica 2004;Battlestar Galactica 1978;Galactica la bataille de l’espace;Battlestar Galactica série;BSG 2004|560|124
+Le soldat mécanique à l’œil rouge
+Le commandant Adama conduit les derniers survivants des Douze Colonies vers la Terre.
+L’œil rouge du robot rappelle les Cylons, les machines qui se sont retournées contre les humains.
+Caprica|Stargate Universe|Space 2063
+448,170 455,151 466,135 481,93 499,84 522,79 544,61 571,59 581,76 603,48 577,40 587,29 613,34 645,51 634,67 611,55 597,80 607,92 619,97 639,122 652,123 690,111 711,90 743,86 717,95 733,98 702,105 729,112 698,114 682,128 649,142 636,140 608,113 594,106 569,128 556,144 581,154 602,184 626,204 641,239 620,235 599,217 591,201 552,170 542,168 508,219 483,216 509,146 531,127 540,89 501,99 481,139 484,159 478,171 473,153 460,155 454,178
+798,123 868,104 852,85 884,91 914,92 942,98 911,104 896,111 863,115
+898,151 1002,131 996,119 1021,125 1036,123 1055,129 1012,137
+
+fissure|The Expanse|Expanse;The Expanse série;The Expanse 2015;The Expanse Syfy;The Expanse Prime Video;The Expanse James S A Corey;The Expanse le Rocinante|1347|109
+L’astronaute et l’étrange croissance bleue
+La Terre, Mars et la Ceinture se disputent le système solaire. Le Rocinante est pris entre les trois.
+La substance bleue qui se propage dans la station évoque la protomolécule.
+Dark Matter|Foundation|Raised by Wolves
+1193,158 1210,132 1228,128 1267,146 1280,124 1299,109 1306,86 1328,73 1353,69 1363,80 1377,63 1397,59 1415,67 1422,91 1444,87 1420,67 1444,69 1448,55 1446,16 1472,46 1484,12 1501,0 1495,25 1477,58 1521,27 1508,74 1547,61 1512,102 1523,136 1493,124 1478,146 1461,182 1452,130 1441,106 1423,130 1401,140 1361,117 1333,135 1303,169 1276,190 1241,192 1214,215 1207,212 1216,179 1251,167 1214,145
+1415,173 1437,144 1432,163 1418,183
+1367,211 1375,174 1383,169 1389,181
+1314,221 1329,207 1339,207 1333,222 1317,231
+
+famille|Perdus dans l’espace|Lost in Space;Perdu dans l’espace;Les Robinson de l’espace;Les Robinsons de l’espace;Lost in Space Netflix;Lost in Space 2018;Lost in Space 1965;Perdus dans l’espace Netflix;LIS|793|515
+Le robot qui entraîne la famille d’astronautes
+La famille Robinson devait rejoindre une colonie sur Alpha du Centaure.
+Le robot qui veille sur la famille s’attache au jeune Will.
+Terra Nova|Les 100|Doctor Who
+465,548 483,508 505,504 524,513 504,469 513,447 514,414 533,393 558,390 573,379 621,387 654,402 667,445 742,488 772,498 795,494 776,477 784,455 799,450 826,464 827,486 850,520 861,536 882,521 878,493 895,478 916,488 917,516 939,514 969,494 979,464 966,443 972,421 996,415 1014,425 1018,444 1036,446 1067,486 1070,513 1050,493 1036,521 1011,550 1054,576 1037,602 1017,575 996,571 991,609 961,616 972,599 964,547 1005,499 988,483 951,516 920,535 922,552 947,568 945,584 931,575 907,565 898,607 881,612 888,555 866,542 838,542 850,570 870,592 861,615 854,593 809,573 797,535 784,514 731,507 700,517 686,503 600,516 584,547 601,555 598,576 551,563 559,545 579,543 545,519 524,572 487,569
+
+jazz|Cowboy Bebop|Cow Boy Bebop;Cowboy Be Bop;Cowboy Bebop série;Cowboy Bebop Netflix;Cowboy Bebop 1998;Cowboy Bebop 2021;Kauboi Bibappu;CB|701|666
+Le saxophoniste et le corgi sous son casque
+Spike et Jet sillonnent le système solaire en quête de primes.
+Le saxophone évoque le générique jazzy, et le corgi rappelle Ein, le chien surdoué de l’équipage.
+Space Dandy|Trigun|Outlaw Star
+473,941 483,899 542,864 578,827 617,813 634,752 542,807 520,756 536,727 643,703 594,690 612,651 564,652 576,631 510,645 544,594 605,608 650,580 615,570 608,548 633,517 667,506 696,536 740,534 762,560 793,631 800,600 853,634 830,640 847,707 838,722 818,731 783,718 782,677 755,694 770,712 765,770 733,833 705,878 669,918 657,914 632,941 565,941 627,854 570,890 546,887 511,941
+696,551 706,576 737,602 744,624 759,599 742,550
+778,846 805,795 793,789 810,766 854,777 878,764 866,734 878,702 902,685 939,681 966,696 983,721 994,749 983,777 948,800 970,833 964,840 929,826 885,843 846,841 817,858 810,846
+
+orbites|Fondation|Foundation;Fondation série;Foundation série;Fondation Asimov;Foundation Asimov;Fondation Apple TV;Foundation Apple TV;Fondation 2021;Le Cycle de Fondation|1377|761
+La mathématicienne et sa galaxie miniature
+Hari Seldon a prédit la chute de l’Empire galactique grâce à la psychohistoire.
+Cette carte galactique évoque les projections mathématiques de la psychohistoire.
+Dune Prophecy|L’Âge de cristal|Raised by Wolves
+997,882 1031,838 1047,828 1092,792 1154,795 1205,784 1208,767 1252,765 1285,788 1326,775 1319,746 1303,731 1274,754 1254,754 1254,720 1294,682 1260,674 1282,658 1238,669 1213,656 1203,623 1232,596 1257,601 1285,578 1316,573 1331,592 1348,600 1357,623 1334,641 1337,655 1365,645 1369,676 1405,699 1436,664 1457,659 1449,674 1476,668 1460,681 1426,698 1410,729 1456,719 1491,694 1510,690 1548,692 1522,707 1494,709 1478,735 1459,814 1449,819 1502,941 1045,941 1101,883 1083,855 1043,878 1003,912
+1359,580 1353,562 1366,553 1418,544 1485,511 1554,519 1572,535 1620,549 1646,562 1662,586 1657,610 1638,625 1610,676 1523,685 1473,659 1407,647 1376,624 1389,600
+1392,556 1447,553 1447,569 1420,588 1401,577
+1502,523 1530,537 1520,556 1492,558
+1589,567 1623,559 1644,581 1598,592

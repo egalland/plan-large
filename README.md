@@ -1,19 +1,20 @@
 # Plan Large
 
-**[Jouer aux jeux vidéo](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video) · [Jouer au cinéma](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema)**
+**[Séries](https://plan-large.emmanuel-galland117.chatgpt.site/#series) · [Jeux vidéo](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video) · [Cinéma](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema)**
 
-40 fresques  ·  200 jeux vidéo  ·  200 films  ·  40 000 points
+60 fresques  ·  600 titres à retrouver  ·  60 000 points
 
-[![La crue du vieux moulin, une traversée en pixel art](public/art/canopee.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/canopee)
+[![La nuit des lucioles, une fête foraine en pixel art au bord d’un lac](public/art/lucioles.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#series/lucioles)
 
-Le pont du moulin vient de céder. Un cabriolet a fait un tête-à-queue en plein virage. Dans la brume, la montagne se met à marcher. Chaque tableau raconte une histoire. À toi de retrouver les dix titres qui s’y cachent.
+Une faille s’ouvre sous les vélos de la fête foraine. À Brooklyn, un canapé orange se balance au-dessus des passants. Plus loin, deux nageuses viennent en aide aux rescapés d’un crash. Chaque scène de la collection Séries cache dix titres à identifier.
 
 ## Comment jouer
 
-1. Choisis « Cinéma » ou « Jeux vidéo ». Clique sur le titre pour parcourir les vingt tableaux de la catégorie. Survole le dessin ou touche une silhouette. Une lumière épouse le détail qui sert de piste.
-2. Clique et propose le titre du jeu ou du film. Les titres courts, les sigles, les traductions et les petites fautes de frappe sont pris en compte. Un sigle commun à deux licences est interprété selon la fresque.
-3. Besoin d’aide ? Ouvre l’indice ou affiche quatre propositions. Les déductions apparaissent avant ton choix.
-4. Retrouve tes découvertes grâce au contour vert ou au compteur sous l’image. « Le clin d’œil » explique chaque référence.
+1. Choisis un pseudo. Sur le site, accepte le cookie qui garde ton profil sur ce navigateur. Si ton profil est reconnu, tu reprends directement ta partie.
+2. Choisis « Cinéma », « Jeux vidéo » ou « Séries ». Le nom du tableau ouvre la galerie des vingt fresques de chaque catégorie.
+3. Survole le dessin ou touche une silhouette. Clique sur la zone qui s’éclaire et saisis le titre. Le jeu accepte les petites fautes, beaucoup de sigles et les titres originaux.
+4. Si tu bloques, demande un indice ou quatre propositions. Le coût de chaque aide s’affiche avant son utilisation.
+5. Les silhouettes trouvées gardent un fin contour vert. Clique dessus pour retrouver le titre et lire « Le clin d’œil ». Le compteur affiche tes découvertes sur la fresque.
 
 La molette ou le pincement permettent de zoomer. Glisse pour te déplacer. Au clavier, utilise `Tab`, `Entrée`, `Échap`, `+`, `−`, `0` et les flèches. L’icône du haut-parleur coupe les bruitages.
 
@@ -28,13 +29,15 @@ La molette ou le pincement permettent de zoomer. Glisse pour te déplacer. Au cl
 
 Les essais sont illimités. Le score de chaque titre s’arrête à zéro. Une aide déjà demandée peut être relue gratuitement. Dix bonnes réponses rapportent jusqu’à 1 000 points par tableau.
 
-Le classement général cumule les deux catégories, chacune plafonnée à 20 000 points. Les onglets « Cinéma » et « Jeux vidéo » permettent de comparer les scores d’une seule catégorie. Le rang dépend des points, puis du nombre de titres trouvés. Les joueurs à égalité partagent leur rang.
+Les trois catégories rapportent chacune jusqu’à 20 000 points. Le classement général additionne les scores des trois catégories. Les filtres permettent de comparer les joueurs dans une seule catégorie. Le rang dépend des points, puis du nombre de titres trouvés. Les joueurs à égalité partagent leur rang.
 
-**Partie libre** — La progression reste dans le navigateur. Chaque fresque peut être recommencée indépendamment. Le jeu retrouve la dernière fresque visitée dans chaque catégorie et reprend les sauvegardes cinéma des versions 2 et 3.
+## Pseudo et sauvegarde
 
-**Partie classée** — Le choix d’un pseudo démarre une partie séparée à zéro. Le serveur lit l’action, valide la réponse et calcule les points. Une réponse déjà validée ne rapporte rien une deuxième fois. La révision de la partie empêche deux onglets de facturer deux fois le même essai.
+Le pseudo est obligatoire dès la première partie, y compris pour un lien direct vers une fresque. Le profil apparaît au classement dès le premier titre trouvé. Seuls le pseudo, les points, le nombre de titres trouvés et le rang sont affichés. L’icône du profil permet de changer de pseudo ou de supprimer la partie et ses scores.
 
-Le pseudo, les points et le nombre de titres sont publics dès la première découverte. Le cookie de profil est nécessaire à ce mode et doit être accepté explicitement. Il expire au bout de 180 jours d’inactivité. Effacer ce cookie fait perdre l’accès au profil. Le menu du profil permet de changer de pseudo ou de supprimer la partie classée. Aucune adresse électronique n’est demandée.
+Le site demande ton accord pour un cookie de jeu qui expire après 180 jours d’inactivité. Effacer ce cookie fait perdre l’accès au profil. Aucune adresse électronique n’est demandée.
+
+Le serveur valide chaque action et calcule les points. Une réponse déjà validée ne rapporte rien une deuxième fois. Un compteur de révision protège la partie quand plusieurs onglets sont ouverts. Les anciens profils gardent leurs points. Les sauvegardes anonymes locales des éditions précédentes ne sont pas importées au classement.
 
 ## Lancer le jeu en local
 
@@ -44,7 +47,7 @@ Avec Node.js 22.13 ou une version plus récente, depuis la racine du dépôt, la
 node scripts/local.mjs
 ```
 
-Ouvre [le jeu local](http://127.0.0.1:8787). Aucun paquet tiers à installer. L’adaptateur local crée une base SQLite dans `.local/`. Cette base est indépendante du classement en ligne et exclue de Git. Les migrations sont appliquées automatiquement au démarrage. La deuxième ajoute deux compteurs à zéro pour les jeux vidéo. Les anciennes parties conservent leurs scores de cinéma.
+Ouvre [le jeu local](http://127.0.0.1:8787). Aucun paquet tiers à installer. L’adaptateur local crée une base SQLite dans `.local/`. Cette base est indépendante du classement en ligne et exclue de Git. Les migrations sont appliquées automatiquement au démarrage. L’ajout de la catégorie Séries conserve les totaux de cinéma et de jeux vidéo.
 
 ### Vérifier le jeu et produire le fichier autonome
 
@@ -54,11 +57,38 @@ npm test
 npm run offline
 ```
 
-La commande d’export crée `exports/Plan-Large.html`. Ce fichier réunit les 40 tableaux, leurs vignettes, les tracés, les polices et les sons. Ouvre-le directement dans un navigateur pour jouer hors ligne. Seules les images consultées sont décodées. Sur un nouvel appareil, cette édition s’ouvre sur les jeux vidéo. Le classement partagé reste sur le site.
+La commande d’export crée `exports/Plan-Large.html`. Ce fichier réunit les 60 tableaux, les vignettes, les tracés, les polices et les sons. Ouvre-le directement dans un navigateur. Sur un nouvel appareil, cette édition s’ouvre sur les séries. Elle demande un pseudo et garde la partie dans le navigateur si le stockage local est autorisé. Le classement partagé reste sur le site.
 
-Les tests vérifient les 1 041 tracés, les 400 titres et leurs variantes, les 1 200 mauvaises propositions et deux parties complètes. Ils couvrent aussi le zoom, le clavier, les liens directs, la reprise des anciennes parties, les classements et les accès concurrents.
+Les tests vérifient les 1 617 tracés, les 600 titres et leurs variantes, les 1 800 mauvaises propositions et deux parties complètes. Ils couvrent aussi le pseudo obligatoire, le zoom, le clavier, les liens directs, la reprise des anciennes parties, les classements et les accès concurrents.
+
+## Séries
+
+| N° | Ouvrir la fresque | Direction artistique |
+| ---: | --- | --- |
+| 01 | [La nuit des lucioles](https://plan-large.emmanuel-galland117.chatgpt.site/#series/lucioles) | Pixel art nocturne |
+| 02 | [Le canapé prend l’air](https://plan-large.emmanuel-galland117.chatgpt.site/#series/palier) | Affiche de comédie · Sérigraphie |
+| 03 | [Le vol de la dernière danse](https://plan-large.emmanuel-galland117.chatgpt.site/#series/alibi) | Plume anglaise et aquarelle |
+| 04 | [L’argent du fleuve](https://plan-large.emmanuel-galland117.chatgpt.site/#series/coffres) | Carte à gratter et pochoir |
+| 05 | [Ça défile !](https://plan-large.emmanuel-galland117.chatgpt.site/#series/parade) | Dessin de presse |
+| 06 | [Le bal prend l’eau](https://plan-large.emmanuel-galland117.chatgpt.site/#series/promo) | BD pop · Trames de sérigraphie |
+| 07 | [Les prétendants du gué](https://plan-large.emmanuel-galland117.chatgpt.site/#series/remparts) | Broderie de chronique normande |
+| 08 | [Embarquement immédiat](https://plan-large.emmanuel-galland117.chatgpt.site/#series/cosmique) | Peinture à la caséine |
+| 09 | [SOS au lagon](https://plan-large.emmanuel-galland117.chatgpt.site/#series/lagon) | Lithographie tropicale |
+| 10 | [Le bouquet de l’étang](https://plan-large.emmanuel-galland117.chatgpt.site/#series/salon) | Pastel impressionniste |
+| 11 | [Un sifflet dans le canyon](https://plan-large.emmanuel-galland117.chatgpt.site/#series/canyon) | Linogravure de l’Ouest |
+| 12 | [Panique à l’accueil](https://plan-large.emmanuel-galland117.chatgpt.site/#series/hopital) | Dessin de presse à l’aquarelle |
+| 13 | [Le dernier convoi](https://plan-large.emmanuel-galland117.chatgpt.site/#series/friche) | Gravure sur bois |
+| 14 | [Un dimanche à découvert](https://plan-large.emmanuel-galland117.chatgpt.site/#series/banlieue) | Couverture de magazine · Huile |
+| 15 | [La nuit en plein jour](https://plan-large.emmanuel-galland117.chatgpt.site/#series/ravin) | Théâtre de papier découpé |
+| 16 | [Le relais des géants](https://plan-large.emmanuel-galland117.chatgpt.site/#series/tournoi) | Animation sur celluloïd |
+| 17 | [Le pont de verre](https://plan-large.emmanuel-galland117.chatgpt.site/#series/vitre) | Papier découpé |
+| 18 | [Moteur sur le Vieux-Port](https://plan-large.emmanuel-galland117.chatgpt.site/#series/festival) | Affiche de voyage · Gouache |
+| 19 | [L’escale impossible](https://plan-large.emmanuel-galland117.chatgpt.site/#series/archipel) | Gravure marine aquarellée |
+| 20 | [Passeport pour minuit](https://plan-large.emmanuel-galland117.chatgpt.site/#series/frontiere) | Sérigraphie d’espionnage |
 
 ## Jeux vidéo
+
+[![La crue du vieux moulin, une traversée en pixel art](public/art/canopee.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video/canopee)
 
 | N° | Ouvrir la fresque | Direction artistique |
 | ---: | --- | --- |
@@ -114,9 +144,9 @@ Les tests vérifient les 1 041 tracés, les 400 titres et leurs variantes, les 1
 
 La version publiée s’appuie sur un Worker et une base D1. Cette édition du dépôt contient la même interface, les mêmes règles et le même gestionnaire de requêtes. Le serveur local les relie à SQLite, sans identifiant de déploiement.
 
-- `site/index.html` et `public/` contiennent l’interface, les 40 illustrations WebP en 1 672 × 941 pixels, les vignettes et les sons.
+- `site/index.html` et `public/` contiennent l’interface, les 60 illustrations WebP en format panoramique, les vignettes et les sons.
 - `lib/engine.js` gère les variantes de titres, les coordonnées, le zoom et les points. Le script d’assemblage en produit une copie dans `public/`.
 - `lib/game-server.mjs` traite les réponses, les pseudos et le classement. Les migrations SQL se trouvent dans `drizzle/`.
 - `catalogue/` contient les textes et sommets des contours. Le script `scripts/assembler.mjs` sépare les silhouettes du jeu des solutions côté serveur. **Ces fichiers et les tests dévoilent les réponses.**
 
-Les illustrations originales ont été créées avec ImageGen. Chaque zone a été délimitée sur le dessin final. Dans la série jeux vidéo, les personnages sont originaux. Leurs gestes, la mise en scène et les mécaniques de jeu permettent de reconnaître les licences. Les deux bruitages sont des créations Sound. Les licences SIL Open Font License des polices Bricolage Grotesque et Archivo Black figurent dans `public/type/`.
+Les illustrations originales ont été créées avec ImageGen. Chaque zone a été délimitée sur le dessin final. Le décor et les actions des personnages donnent des indices sur les films, les séries et les jeux. Les deux bruitages sont des créations Sound. Les licences SIL Open Font License des polices Bricolage Grotesque et Archivo Black figurent dans `public/type/`.

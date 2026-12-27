@@ -4,24 +4,54 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#111216">
-  <meta name="description" content="Explore 40 fresques illustrées, retrouve 200 films et 200 jeux vidéo. Joue en solo ou compare ton score au classement.">
-  <title>Plan Large — Cinéma et jeux vidéo</title>
+  <meta name="description" content="Explore 60 fresques et trouve 200 films, 200 jeux vidéo et 200 séries. Chaque titre te rapporte jusqu’à 100 points au classement.">
+  <title>Plan Large — Cinéma, jeux vidéo et séries</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=4.0">
-  <link rel="stylesheet" href="layout.css?v=4.0">
-  <link rel="stylesheet" href="cinema.css?v=4.0">
-  <link rel="stylesheet" href="categories.css?v=4.0">
-  <meta property="og:title" content="Plan Large — Cinéma et jeux vidéo">
-  <meta property="og:description" content="40 fresques de cinéma et de jeux vidéo. 400 titres à retrouver.">
+  <link rel="stylesheet" href="style.css?v=5.0">
+  <link rel="stylesheet" href="layout.css?v=5.0">
+  <link rel="stylesheet" href="cinema.css?v=5.0">
+  <link rel="stylesheet" href="categories.css?v=5.0">
+  <link rel="stylesheet" href="entree.css?v=5.0">
+  <meta property="og:title" content="Plan Large — Cinéma, jeux vidéo et séries">
+  <meta property="og:description" content="60 fresques, 600 titres à retrouver et un classement par pseudo.">
   <meta property="og:image" content="https://plan-large.emmanuel-galland117.chatgpt.site/art/noce.webp">
-  <script defer src="icons.js?v=4.0"></script>
-  <script defer src="films.js?v=4.0"></script>
-  <script defer src="engine.js?v=4.0"></script>
-  <script defer src="game.js?v=4.0"></script>
+  <script defer src="icons.js?v=5.0"></script>
+  <script defer src="films.js?v=5.0"></script>
+  <script defer src="engine.js?v=5.0"></script>
+  <script defer src="game.js?v=5.0"></script>
 </head>
-<body>
+<body class="at-entrance">
   <div id="ambience" aria-hidden="true"></div>
-  <main id="app">
+  <section id="entrance" aria-labelledby="entry-name">
+    <div id="entry-art" aria-hidden="true"></div>
+    <div class="ticket">
+      <h1 class="wordmark" id="entry-name"><svg class="logo" viewBox="0 0 64 54" aria-hidden="true">
+          <g transform="rotate(-9 32 27)">
+            <path fill="currentColor" d="M6 9Q6 5 10 5H55Q59 5 59 9V21Q51 27 59 33V45Q59 49 55 49H10Q6 49 6 45V33Q14 27 6 21Z"/>
+            <g stroke="#131419" stroke-width="3.3" stroke-linecap="round"><path d="M13 11h3m8 0h3m8 0h3m8 0h3M13 43h3m8 0h3m8 0h3m8 0h3"/></g>
+            <path d="M14 27Q32 5 51 27Q32 49 14 27Z" fill="#14151A"/>
+            <circle cx="32.5" cy="27" r="7.5" fill="#fffbed"/><circle cx="32.5" cy="27" r="4.3" fill="#131419"/><circle cx="35" cy="24.8" r="1.8" fill="#fffbed"/>
+          </g>
+        </svg>
+        <span>Plan<span>Large</span></span>
+      </h1>
+      <p class="bill"><span><i data-icon="album"></i>Cinéma</span><span><i data-icon="pad"></i>Jeux vidéo</span><span><i data-icon="tv"></i>Séries</span></p>
+      <div id="connecting" role="status">Ouverture du jeu…</div>
+      <button class="action accent wide" type="button" id="reconnect" hidden>Réessayer <i data-icon="replay"></i></button>
+      <form id="start" novalidate hidden>
+        <label for="alias">Ton pseudo</label>
+        <div class="alias-field"><i data-icon="user"></i>
+          <input id="alias" name="alias" type="text" autocomplete="nickname" autocorrect="off" spellcheck="false" maxlength="20" required minlength="3" placeholder="3 à 20 caractères" aria-describedby="startError privacy">
+        </div>
+        <label id="consent" class="cookie"><input type="checkbox" required id="cookie"><span>J’accepte le cookie qui garde mon profil sur ce navigateur.</span></label>
+        <p id="startError" role="alert"></p>
+        <button class="action accent wide" type="submit" id="play" disabled>Jouer <i data-icon="arrow"></i></button>
+        <p id="privacy">Ton pseudo et tes scores seront publics. Le cookie expire après 180 jours sans jouer.</p>
+      </form>
+    </div>
+    <div class="signature" aria-hidden="true"><span id="entry-edition"></span><strong id="entry-scene"></strong></div>
+  </section>
+  <main id="app" inert>
     <header class="mast">
       <div class="brand" aria-label="Plan Large">
         <svg class="logo" viewBox="0 0 64 54" aria-hidden="true">
@@ -36,6 +66,7 @@
         <div class="editions" role="group" aria-label="Catégorie">
           <button type="button" id="cat-cinema" data-act="category" data-id="cinema" aria-label="Cinéma" aria-pressed="true" title="Cinéma"><i data-icon="album"></i><span>Cinéma</span></button>
           <button type="button" id="cat-jeux-video" data-act="category" data-id="jeux-video" aria-label="Jeux vidéo" aria-pressed="false" title="Jeux vidéo"><i data-icon="pad"></i><span>Jeux vidéo</span></button>
+          <button type="button" id="cat-series" data-act="category" data-id="series" aria-label="Séries" aria-pressed="false" title="Séries"><i data-icon="tv"></i><span>Séries</span></button>
         </div>
       </div>
       <nav class="selector" aria-label="Fresques">
@@ -49,7 +80,7 @@
         <button class="standings" data-act="ranking" aria-label="Classement général" title="Classement général" aria-haspopup="dialog">
           <i data-icon="trophy"></i><strong id="points">0</strong><small>pts</small>
         </button>
-        <button class="who" data-act="profile" id="profile" title="Créer un pseudo" aria-label="Créer un pseudo" aria-haspopup="dialog"><i data-icon="user"></i><span id="nick">Pseudo</span></button>
+        <button class="who" data-act="profile" id="profile" title="Mon profil" aria-label="Mon profil" aria-haspopup="dialog"><i data-icon="user"></i><span id="nick">Pseudo</span></button>
         <button class="square help" data-act="help" title="Comment jouer ?" aria-label="Comment jouer ?" aria-haspopup="dialog"><i data-icon="help"></i></button>
       </div>
     </header>
@@ -111,6 +142,6 @@
     </div>
     <div id="modalBody"></div>
   </dialog>
-  <noscript>Active JavaScript pour jouer à Plan Large.</noscript>
+  <noscript><style>#entrance{display:none}</style>Active JavaScript pour jouer à Plan Large.</noscript>
 </body>
 </html>

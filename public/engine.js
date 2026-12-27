@@ -2,6 +2,15 @@
 (() => {
  'use strict';
  const clamp=(n,lo,hi)=>Math.max(lo,Math.min(n,hi));
+ function normalizeNickname(raw){
+  if(typeof raw!=='string')return null;
+  const nickname=raw.normalize('NFKC').trim().replace(/ +/g,' ');
+  if(!/^[a-zA-Z0-9À-ÖØ-öø-ÿŒœ][a-zA-Z0-9À-ÖØ-öø-ÿŒœ _-]{1,18}[a-zA-Z0-9À-ÖØ-öø-ÿŒœ]$/.test(nickname))return null;
+  const canonical=nickname.toLowerCase().replaceAll('œ','oe').replaceAll('æ','ae').replaceAll('ß','ss')
+    .normalize('NFD').replace(/[\p{M} _-]/gu,'');
+  if(canonical.length<3||!/[a-z]/.test(canonical)||/^(?:admin(?:istrateur)?|moderateur|planlarge|staff|support|moderation|systeme|equipeplanlarge)\d*$/.test(canonical))return null;
+  return {nickname,canonical};
+ }
  const roman={i:1,ii:2,iii:3,iv:4,v:5,vi:6,vii:7,viii:8,ix:9,x:10,xi:11,xii:12};
  const digits={deux:2,trois:3,quatre:4,cinq:5,six:6,sept:7,huit:8,neuf:9,dix:10,onze:11,douze:12,deuxieme:2,troisieme:3,quatrieme:4,cinquieme:5,'5eme':5,'5e':5};
  function clean(raw){
@@ -10,10 +19,11 @@
     .replace(/\s(?:de |par )?(?:steven )?spielberg$/,'')
     .replace(/(\b[a-z]{2,}) (i|ii|iii|iv|v|vi|vii|viii|ix|x|xi|xii)$/,(_,word,n)=>word+' '+roman[n]);
  }
- const label=raw=>clean(raw).replace(/^(?:(?:c est |je pense a )?(?:le film |le jeu video |le jeu |jeu video |la serie )|c est |je pense a )(?=.{2})/,'');
+ const label=raw=>clean(raw).replace(/^(?:(?:c est |je pense a )?(?:le film |le jeu video |le jeu |jeu video |la serie )|c est |je pense a )(?=.)/,'');
  function variants(raw){
    const all=label(raw);
    if(!all)return [];
+   if(all.length===1)return [all]; // Exact single-character titles, e.g. the French series H.
    const words=all.split(' ');
    const bare=all.replace(/^(?:la|le|les|l|un|une|des|du|the|an|a) /,'');
    const out=new Set([all.replaceAll(' ',''),bare.replaceAll(' ','')]);
@@ -94,8 +104,9 @@
    return result;
  }
  function conflict(film,guess){
-   const normalized=label(guess);
-   return !!film.reject?.some(title=>label(title)===normalized);
+   if(!film.reject)return false;
+   const normalized=label(guess).replaceAll(' ','');
+   return film.reject.some(title=>label(title).replaceAll(' ','')===normalized);
  }
  function accepts(film,guess){return !conflict(film,guess)&&similarity(film,variants(guess))>0}
  const PRICES=Object.freeze({answer:10,choice:10,hint:20,choices:40});
@@ -253,5 +264,5 @@
    return nearest;
  }
  const path=f=>f.paths.map(r=>'M'+r.join(' ')+'Z').join(' ');
- globalThis.PL={clean,variants,identify,accepts,tokens,distance,restore,fresh,decode,value,cost,score,total,solvedCount,summary,move,reveal,clamp,camera,zoom,inside,hit,locate,path};
+ globalThis.PL={normalizeNickname,clean,variants,identify,accepts,tokens,distance,restore,fresh,decode,value,cost,score,total,solvedCount,summary,move,reveal,clamp,camera,zoom,inside,hit,locate,path};
 })();

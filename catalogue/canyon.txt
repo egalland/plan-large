@@ -1,0 +1,86 @@
+Un sifflet dans le canyon|Linogravure de l’Ouest|Pour inaugurer le pont, la ville s’est remise à l’heure des pionniers. Le coup de sifflet du train vient de lancer tout le troupeau au galop.|#e4774b|54 52 1.65
+
+troupeau|Yellowstone|Yellowstone la série;Yellowstone 2018;Yellowstone Paramount;Yellowstone de Taylor Sheridan;Yellowstone avec Kevin Costner;Yellowstone les Dutton;Le ranch de Yellowstone;Yellowstone Dutton Ranch;La famille Dutton|230|245
+Le troupeau qui dévale le sentier devant un geyser
+John Dutton entend bien garder ses terres du Montana dans la famille.
+Le ranch des Dutton borde un parc national célèbre pour ses geysers.
+Longmire|1923|Outer Range
+46,203 58,161 71,181 91,171 104,86 123,111 119,59 139,7 167,7 176,72 187,121 191,175 209,146 210,193 206,208 160,214 119,204 84,213
+162,269 174,250 193,253 197,228 218,198 242,195 239,214 254,197 272,189 250,218 230,229 235,248 253,222 277,245 268,255 257,250 254,274 265,290 253,303 235,281 227,298 191,278
+266,299 275,266 302,265 286,258 311,258 306,241 320,255 348,250 359,263 352,277 364,276 376,269 388,286 392,300 403,278 421,285 430,267 439,287 487,290 519,270 511,295 491,307 490,326 467,312 459,345 444,358 436,339 391,336 385,354 374,345 390,318 378,310 369,335 341,322 318,333 328,290 298,300 285,315
+
+convoi|1883|Yellowstone 1883;1883 Yellowstone;Y 1883;Y1883;1883 A Yellowstone Origin Story;1883 une origine de Yellowstone;1883 de Taylor Sheridan;1883 la série;1883 Paramount;Mille huit cent quatre vingt trois|651|267
+La pionnière qui précède les chariots bâchés
+Les ancêtres des Dutton quittent le Texas pour l’Ouest.
+Elsa raconte le voyage de sa famille à travers les grandes plaines.
+1923|Yellowstone|La Petite Maison dans la prairie
+375,250 382,229 416,231 420,202 432,183 458,184 490,195 493,224 486,256 440,258 427,268 396,272 391,256 380,255
+500,247 508,222 536,219 542,194 564,183 596,192 600,212 596,236 556,238 529,249
+574,298 598,277 608,267 630,256 650,227 626,226 650,214 646,205 668,199 660,216 670,232 673,250 704,222 719,245 719,261 704,259 696,285 706,292 699,317 692,315 693,301 680,291 684,319 675,321 665,293 648,292 642,319 631,322 626,286 614,327 606,327 608,294 592,300
+
+wagon|Les Mystères de l’Ouest|Les mystères de l'ouest 1965;Mystères de l'ouest;Le mystère de l'Ouest;The Wild Wild West;Wild Wild West;The Wild Wild West 1965;Les Mystères de l'Ouest série;Les Mystères de l'Ouest avec Robert Conrad;James West et Artemus Gordon;West et Gordon;The Wild Wild West TV|1150|208
+Le wagon privé et son gant de boxe à ressort
+James West et Artemus Gordon travaillent pour le président Grant.
+Le train des deux agents fédéraux cache un arsenal de gadgets.
+Bonanza|Les Brigades du Tigre|Les Incorruptibles
+921,292 927,259 948,254 942,225 951,216 955,210 966,209 968,181 992,184 991,210 1001,202 1003,182 1021,191 1025,174 1031,189 1044,182 1065,191 1082,181 1081,167 1203,125 1203,254 1083,278
+1274,104 1310,107 1312,88 1328,78 1337,95 1334,106 1342,130 1361,113 1361,89 1380,88 1386,99 1418,92 1419,78 1430,76 1480,80 1511,79 1529,74 1547,82 1543,99 1527,102 1505,86 1435,88 1434,146 1456,157 1455,207 1419,219 1371,224 1280,235
+
+rail|Hell on Wheels|Hell on Wheels L'Enfer de l'Ouest;L'enfer de l'Ouest;Hell on Wheels 2011;Hell on Wheels AMC;Hell on wheels série;Hell on Wheels avec Anson Mount;Cullen Bohannon|1274|461
+Le poseur de rails qui s’apprête à planter le clou d’or
+Après la guerre de Sécession, Cullen Bohannon rejoint le chantier de l’Union Pacific.
+Le camp ouvrier se déplace avec la construction du chemin de fer transcontinental.
+Deadwood|Godless|Damnation
+897,551 917,501 910,473 934,462 950,476 968,492 1018,471 1013,441 1005,434 1028,428 1048,444 1064,476 1073,520 1060,521 1039,477 1024,523 1012,527 1019,492 962,520 948,539 933,512 917,541
+1088,532 1093,477 1086,445 1098,421 1093,398 1117,391 1128,405 1115,416 1136,449 1144,536 1154,555 1133,557 1125,529
+1193,536 1226,482 1241,443 1210,418 1208,407 1235,392 1246,372 1256,375 1275,359 1269,348 1289,339 1304,358 1299,374 1285,368 1262,385 1287,417 1307,405 1327,425 1314,442 1296,458 1274,501 1298,534 1302,504 1315,505 1311,545 1271,536 1236,545
+
+signature|Zorro|Zorro Disney;Zorro 1957;Zorro 1958;Zorro de Disney;Zorro avec Guy Williams;Les aventures de Zorro;Les aventures de Don Diego de la Vega;Zorro la série;Don Diego de la Vega;Zorro 1990;Zorro France 2;Zorro Guy Williams|191|495
+La fine lame masquée et les entailles sur la porte
+À Los Angeles, le sergent Garcia cherche le justicier sans se méfier de don Diego.
+Trois traits d’épée signent le passage du cavalier de Tornado.
+Rintintin|Le Cavalier solitaire|Les Aventures de Robin des Bois
+0,459 38,461 51,437 85,415 113,409 113,393 122,412 130,405 135,429 147,459 129,478 107,459 97,512 91,550 77,566 69,627 80,658 65,667 55,641 49,571 23,576 13,641 0,655
+81,683 104,621 84,616 123,566 153,540 157,516 125,524 125,495 147,469 167,446 193,439 205,451 197,473 214,489 244,515 300,565 237,530 211,514 194,543 231,569 240,591 259,649 242,654 221,601 169,580 129,634 94,692
+205,441 244,416 281,395 274,405 227,434
+206,478 242,452 292,425 242,468 289,458 240,508 264,472 224,472
+
+pick|Walker, Texas Ranger|Walker;Walker Texas Rangers;Walker Texas;Texas Ranger;Walker Texas Ranger 1993;Walker Texas Ranger avec Chuck Norris;Walker Texas Ranger Chuck Norris;Walker le Texas Ranger;Walker Ranger;WTR;Cordell Walker|435|535
+Le policier au coup de pied devant son pick-up rouge
+À Dallas, Cordell et Trivette font respecter la loi.
+Le ranger joué par Chuck Norris est aussi à l’aise au volant qu’au combat.
+Rick Hunter|Le Flic de Shanghai|L’Homme qui tombe à pic
+331,493 373,485 397,480 412,451 455,446 523,452 555,462 579,486 604,487 583,512 572,536 559,570 549,606 523,628 498,616 481,593 484,569 448,575 420,607 404,662 383,657 400,601 401,581 368,576 334,573
+713,605 728,573 742,580 760,548 781,526 769,505 739,524 746,507 774,502 807,501 832,522 842,552 855,581 844,595 813,558 801,559 826,601 811,620 807,646 782,638 804,605 787,587 748,606
+833,497 836,492 854,501 867,524 851,526
+
+docteur|Docteur Quinn, femme médecin|Docteur Quinn;Dr Quinn;Dr Quinn femme médecin;Docteur Quinn femme medecin;Dr. Quinn Medicine Woman;Doctor Quinn Medicine Woman;Dr Quinn Medicine Woman;Doctor Quinn;Docteur Queen femme médecin;Dr Quinn avec Jane Seymour;Dre Quinn;Michaela Quinn;Docteur Quinn femme médecin 1993|182|737
+La médecin qui ausculte un blessé sur un tonneau
+À Colorado Springs, le docteur Mike doit d’abord gagner la confiance des habitants.
+La trousse de Michaela l’a suivie de Boston jusqu’au Far West.
+La Petite Maison dans la prairie|Le Cœur a ses raisons|Les Routes du paradis
+0,828 32,793 81,769 104,729 135,690 163,681 142,667 137,637 169,619 193,614 222,629 227,657 216,682 186,685 208,729 240,749 296,724 272,716 284,686 263,677 277,653 314,613 357,604 371,630 352,654 401,664 426,700 424,720 446,744 439,778 415,814 438,863 423,903 389,871 357,886 338,876 291,859 282,888 289,941 0,941
+143,789 181,777 215,799 243,795 217,820 218,862 210,865 200,814 146,802
+
+ombre|Lucky Luke|Lucky Luke la série;Lucky Luke 1984;Lucky Luke 1991;Lucky Luke 1992;Lucky Luke dessin animé;Les nouvelles aventures de Lucky Luke;Lucky Luke les nouvelles aventures;Le cowboy qui tire plus vite que son ombre;Lucky Luke avec Terence Hill;Lucky Luke série animée;Luky Luke;L'homme qui tire plus vite que son ombre|671|584
+La tireuse plus rapide que sa propre ombre
+Les quatre frères Dalton donnent du fil à retordre à ce cow-boy solitaire.
+Le coup est parti ! Son ombre, elle, dégaine à peine.
+Les Dalton|Les Nouvelles Aventures de Zorro|Les Aventures de Tintin
+567,937 592,851 487,939 500,869 475,881 477,844 468,808 513,794 552,791 528,786 581,760 607,772 585,783 583,794 603,798 577,860 618,778 643,720 630,727 638,663 656,635 654,606 629,586 625,627 600,713 594,746 573,726 583,686 607,628 609,589 577,609 586,582 559,575 578,551 600,529 599,494 629,465 680,444 681,463 672,481 699,522 726,448 739,408 777,357 782,369 761,402 755,428 720,490 723,538 706,561 704,621 732,738 737,835 741,891 778,911 769,927 722,921 635,899 609,941
+663,689 681,710 703,790 729,906 603,873 636,805
+
+poker|Deadwood|Deadwood 2004;Deadwood HBO;Deadwood série;Deadwood la série;Deadwood de David Milch;Deadwood saison 1;Dead Wood;Deadwood avec Ian McShane;Deadwood Dakota|1444|729
+Le patron de saloon et ses pépites d’or
+Al Swearengen dirige le Gem Saloon, en plein territoire du Dakota.
+L’or a attiré les joueurs, les prospecteurs et le crime dans les Black Hills.
+Godless|Hell on Wheels|Justified
+1088,876 1144,848 1245,826 1300,818 1317,765 1304,743 1315,690 1338,630 1363,603 1412,577 1404,545 1428,511 1469,502 1502,512 1517,541 1512,572 1567,580 1614,612 1647,677 1672,700 1672,841 1640,852 1562,853 1514,864 1463,906 1388,904 1350,928 1294,926 1265,909 1222,904 1163,931 1111,923
+1515,907 1568,879 1631,871 1672,878 1672,912 1611,916 1582,923 1545,920
+
+carte|Bonanza|Bonanza 1959;Bonanza la série;Bonanza série western;Bonanza avec Lorne Greene;Les Cartwright;La famille Cartwright;Le ranch de la Ponderosa;La Ponderosa;Ponderosa Bonanza;Bonanza western|1001|719
+Le patriarche, ses trois fils et la carte qui brûle
+Ben Cartwright élève Adam, Hoss et Joe sur les rives du lac Tahoe.
+Au générique, la carte du ranch de la Ponderosa prend feu.
+La Grande Vallée|Le Virginien|Gunsmoke
+804,869 829,788 829,726 856,661 892,621 884,601 913,580 929,564 960,561 996,585 1017,563 1048,577 1071,605 1075,588 1062,571 1080,554 1084,542 1115,537 1129,565 1121,594 1154,590 1191,630 1206,626 1188,614 1203,594 1196,563 1248,555 1252,570 1274,579 1265,608 1313,637 1304,676 1298,693 1303,755 1197,762 1192,808 1132,803 1050,835 1047,904 974,894 945,902 889,883 857,874

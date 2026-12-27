@@ -1,4 +1,6 @@
 import {test} from 'node:test';
+import {DatabaseSync} from 'node:sqlite';
+import {readFileSync,readdirSync} from 'node:fs';
 import assert from 'node:assert/strict';
 import {gameAPI,normalizeNickname} from '../lib/game-server.mjs';
 import {openDB} from '../scripts/sqlite.mjs';
@@ -29,7 +31,7 @@ function session(db){
 }
 function database(t){const db=openDB();t.after(()=>db.close());return db}
 
-test('pseudo unique, accord explicite, cookie vérifié, aucune session créée en partie libre',async t=>{
+test('pseudo unique, accord explicite, cookie vérifié, aucune partie sans pseudo',async t=>{
  const db=database(t),a=session(db),b=session(db);
  assert.deepEqual((await a.call()).d,{profile:null});
  const signup={nickname:'Écran 42',action:'begin'};
@@ -39,7 +41,8 @@ test('pseudo unique, accord explicite, cookie vérifié, aucune session créée 
  assert.equal((await a.call(signup,'','https://test.local','text/plain')).status,415);
  for(const name of ['zz','007','administrateur','Plan Large','<img x>','a..b','🙃','a 1','nom'.repeat(10)])assert.equal(normalizeNickname(name),null);
  const free=await a.call({action:'free',scene:first.id,film:film.id,move:'answer',guess:film.title});
- assert.equal(free.d.result.delta,100);assert.equal(free.c,null);
+ assert.equal(free.status,401);assert.equal(free.c,null);
+ assert.equal((await a.ranking()).status,401);
  const reg=await a.create('Écran 42');assert.equal(reg.status,201);
  for(const attribute of ['Secure','SameSite=Lax','HttpOnly','Max-Age=15552000'])assert.ok(reg.c.includes(attribute));
  assert.equal((await b.create('ECrAn-42')).status,409);
@@ -106,7 +109,7 @@ test('un score plancher à zéro laisse le film et la fresque accessibles',async
  assert.equal((await a.ranking()).d.mine.found,1);
 });
 
-test('les 400 titres peuvent être résolus avec 40 000 points et les 1 200 mauvaises propositions sont refusées',async t=>{
+test('les 600 titres peuvent être résolus avec 60 000 points et les 1 800 mauvaises propositions sont refusées',async t=>{
  const a=session(database(t));await a.create('Projection');
  let n=0;
  for(const scene of films)for(const f of scene.films){
@@ -120,11 +123,11 @@ test('les 400 titres peuvent être résolus avec 40 000 points et les 1 200 mauv
   n++;
  }
  const data=(await a.ranking()).d;
- assert.equal(data.mine.points,40000);assert.equal(data.mine.found,n);assert.equal(n,400);
+ assert.equal(data.mine.points,60000);assert.equal(data.mine.found,n);assert.equal(n,600);
  const saved=(await a.call()).d.profile;
- assert.equal(E.total(saved.boards),40000);
- assert.deepEqual(saved.last,{cinema:'envol','jeux-video':'concert'});
- for(const key of ['cinema','jeux-video']){
+ assert.equal(E.total(saved.boards),60000);
+ assert.deepEqual(saved.last,{cinema:'envol','jeux-video':'concert',series:'frontiere'});
+ for(const key of ['cinema','jeux-video','series']){
   const board=(await a.ranking(0,key)).d;
   assert.equal(board.mine.found,200);assert.equal(board.mine.points,20000);
   assert.deepEqual(board.rows,[board.mine]);
@@ -177,17 +180,66 @@ test('l’ancienne partie cinéma reste intacte quand on rejoint la série jeux 
  const current=(await a.call()).d.profile;
  assert.equal(current.scene,'canopee');assert.deepEqual(current.boards[first.id],movie);
  assert.equal(current.answers[film.id].title,film.title);assert.equal(current.answers[firstGame.id].title,firstGame.title);
- assert.deepEqual(current.last,{cinema:'noce','jeux-video':'canopee'});
+ assert.deepEqual(current.last,{cinema:'noce','jeux-video':'canopee',series:'lucioles'});
 });
 
-test('la demande de restauration maximale tient même avec toutes les aides et les 400 titres',async t=>{
- const a=session(database(t)),boards={};
- for(const s of films){
-  const ids=s.films.map(f=>f.id);
-  boards[s.id]={done:ids,hints:ids,assisted:ids,misses:Object.fromEntries(ids.map(k=>[k,1000000])),removed:Object.fromEntries(ids.map(k=>[k,[0,1,2]]))};
+test('ni les anciennes commandes ni un score fourni par le navigateur ne donnent accès aux réponses',async t=>{
+ const db=database(t),a=session(db),s=films.find(s=>s.id==='lucioles'),f=s.films[0];
+ const forged={scene:s.id,film:f.id,move:'answer',guess:f.title,boards:{[s.id]:{done:s.films.map(f=>f.id)}},points:60000,nickname:'Fictif'};
+ for(const active of [false,true]){
+  if(active)assert.equal((await a.create('SérieLocale')).status,201);
+  for(const action of ['free','restoreFree','anonymous','reset']){
+   const res=await a.call({action,...forged});
+   assert.equal(res.status,active?400:401);
+   assert.equal(res.d.answers,undefined);assert.equal(res.c,null);
+  }
+  if(!active)for(const move of ['answer','choice','hint','choices']){
+   const r=await a.call({action:'play',revision:0,...forged,move});
+   assert.equal(r.status,401);assert(!r.d.result);assert(!r.d.answers);
+  }
  }
- const payload={action:'restoreFree',boards};
- assert.ok(Buffer.byteLength(JSON.stringify(payload))<64000);
- const res=await a.call(payload);assert.equal(res.status,200);assert.equal(Object.keys(res.d.answers).length,400);
+ const first=await a.call({action:'play',revision:0,...forged});
+ assert.equal(first.d.result.delta,100);
+ assert.deepEqual((await a.ranking()).d.mine,{nickname:'SérieLocale',place:1,found:1,points:100});
+ await db.prepare('UPDATE players SET updated=? WHERE nickname=?').bind(Date.now()-181*86400000,'SérieLocale').run();
  assert.equal((await a.call()).d.profile,null);
+ assert.equal((await a.ranking()).status,401);
+ assert.equal((await a.play()).status,401);
+});
+test('les anciennes colonnes et la sauvegarde restent intactes à la migration',t=>{
+ const db=new DatabaseSync(':memory:');t.after(()=>db.close());
+ const path=new URL('../drizzle/',import.meta.url);
+ const sql=readdirSync(path).filter(f=>f.endsWith('.sql')).sort().map(f=>readFileSync(new URL(f,path),'utf8'));
+ db.exec(sql[0]);db.exec(sql[1]);
+ const before=JSON.stringify({scene:'canopee',boards:{canopee:{done:['canopee-tir']}}});
+ db.prepare('INSERT INTO players (key,nickname,canonical,boards,points,found,game_points,game_found,revision,updated) VALUES (?,?,?,?,?,?,?,?,?,?)')
+  .run('test','Ancien profil','ancienprofil',before,100,1,100,1,7,Date.now());
+ const row=db.prepare('SELECT * FROM players').get();
+ db.exec(sql[2]);
+ assert.deepEqual({...db.prepare('SELECT * FROM players').get()},{...row,series_found:0,series_points:0});
+});
+test('trois classements indépendants et un score général, y compris pour un profil v4',async t=>{
+ const db=database(t),a=session(db),b=session(db);
+ await a.create('Historique');await b.create('Nouvelle');
+ const tv=films.find(s=>s.id==='lucioles'),game=films.find(s=>s.id==='canopee');
+ const oldMovie=E.fresh(),oldGame=E.fresh(),g=game.films[0].id;
+ oldMovie.done.push(film.id);oldMovie.misses[film.id]=1;
+ oldGame.done.push(g);oldGame.assisted.push(g);
+ const saved=JSON.stringify({scene:'canopee',boards:{noce:oldMovie,canopee:oldGame},last:{cinema:'noce','jeux-video':'canopee'}});
+ await db.prepare('UPDATE players SET boards=?,points=150,found=2,game_points=60,game_found=1 WHERE nickname=?').bind(saved,'Historique').run();
+ const read=async(p,cat)=>(await p.ranking(0,cat)).d.mine;
+ assert.equal(await read(a,'series'),null);
+ assert.equal((await read(a,'cinema')).points,90);
+ assert.equal((await read(a,'jeux-video')).points,60);
+ assert.equal((await a.play('hint','',tv.films[0],tv)).d.result.delta,-20);
+ assert.equal((await a.play('answer','Stranger Thigns',tv.films[0],tv)).d.result.delta,80);
+ assert.equal((await b.play('answer','Wednesday',tv.films[1],tv)).d.result.delta,100);
+ const restored=(await a.call()).d.profile;
+ assert.deepEqual(restored.boards.noce,oldMovie);assert.deepEqual(restored.boards.canopee,oldGame);
+ assert.deepEqual(restored.last,{cinema:'noce','jeux-video':'canopee',series:'lucioles'});
+ assert.deepEqual(await read(a,'all'),{nickname:'Historique',place:1,found:3,points:230});
+ assert.deepEqual(await read(a,'series'),{nickname:'Historique',place:2,found:1,points:80});
+ assert.equal((await read(a,'cinema')).points,90);assert.equal((await read(a,'jeux-video')).points,60);
+ assert.equal((await read(b,'series')).place,1);assert.equal((await read(b,'all')).place,2);
+ assert.equal(await read(b,'jeux-video'),null);assert.equal(await read(b,'cinema'),null);
 });

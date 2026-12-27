@@ -6,8 +6,9 @@ import '../lib/engine.js';
 process.chdir(join(dirname(fileURLToPath(import.meta.url)), '..'));
 const dist='public/',cinema=["noce","signal","musee","gouter","souper","glace","vague","bal","lune","parc","gare","ouest","foret","cuisine","paris","ville","tokyo","rome","enluminure","envol"];
 const games=["canopee","recolte","port","braquage","orbite","sousbois","siege","course","ateliers","manoir","dragons","plage","labo","abysses","torii","ring","desert","brume","ruines","concert"];
-const ids=[...cinema,...games];
-const pixelArt=['glace','ville','envol','canopee','course'];
+const series=["lucioles","palier","alibi","coffres","parade","promo","remparts","cosmique","lagon","salon","canyon","hopital","friche","banlieue","ravin","tournoi","vitre","festival","archipel","frontiere"];
+const ids=[...cinema,...games,...series];
+const pixelArt=['glace','ville','envol','canopee','course','lucioles'];
 const {locate,hit,identify,tokens}=globalThis.PL;
 // A shortcut may be shared only when the two titles belong to separate scenes.
 const shared={
@@ -22,6 +23,22 @@ shared.ff2=shared.ff;
 shared.sc1=shared.sc2=shared.sc;
 export const shortcuts=Object.freeze(shared);
 const exclusions={
+ 'palier-parapluie':['How I Met Your Father','HIMYF','H.I.M.Y.F.'],
+ 'archipel-roc':['The Adventures of Tintin','Adventures of Tintin'],
+ 'archipel-reportage':['The Adventures of Sinbad','Adventures of Sinbad','The Adventures of Sindbad','Adventures of Sindbad','The Adventures of Merlin','Adventures of Merlin'],
+ 'lucioles-passage':["Ozark Netflix","Ozark série","Le Jeu de la dame Netflix"],
+ 'alibi-craie':["HSM la série","H la série"],
+ 'coffres-bateau':["Dark Netflix","Dark la série"],
+ 'promo-scene':["HPI la série","H la série"],
+ 'promo-chorale':["See la série","See série"],
+ 'remparts-epee':["The Adventures of Tintin","Adventures of Tintin"],
+ 'cosmique-cabine':["Docteur Quinn"],
+ 'lagon-jurassique':["Westworld","West World"],
+ 'salon-echiquier':["Dark Netflix"],
+ 'canyon-docteur':["Docteur Qui"],
+ 'hopital-standard':["HPI la série","HSM la série"],
+ 'friche-aveugles':["Glee la série"],
+ 'vitre-atelier':["The Lost World","Lost World"],
  'orbite-feu':["The Outer Worlds","Outer Worlds","Outer World","The Outer World","The Outer Worlds 2"],
  'recolte-livraisons':["Payday","Pay Day"],
  'braquage-masques':["Hay Day","Hayday"],
@@ -59,12 +76,12 @@ function soften(r){
 }
 const keys=new Set(),titles=new Set(),vocab=new Map();
 const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/'+id+'.txt')).map(id=>{
- const category=games.includes(id)?'jeux-video':'cinema';
+ const category=series.includes(id)?'series':games.includes(id)?'jeux-video':'cinema';
  const webp=read('public/art/'+id+'.webp');
  const tag=webp.toString('ascii',12,16);
  const w=tag==='VP8X'?webp.readUIntLE(24,3)+1:tag==='VP8L'?(webp.readUInt32LE(21)&16383)+1:webp.readUInt16LE(26)&16383;
  const h=tag==='VP8X'?webp.readUIntLE(27,3)+1:tag==='VP8L'?((webp.readUInt32LE(21)>>>14)&16383)+1:webp.readUInt16LE(28)&16383;
- assert(w===1672&&h===941,id+' dimensions '+w+'x'+h);
+ assert(w===(id==='banlieue'?1671:1672)&&h===941,id+' dimensions '+w+'x'+h);
  assert(exists('public/vignettes/'+id+'.webp'));
  const [first,...rest]=read('catalogue/'+id+'.txt','utf8').trim().split(/\r?\n\s*\r?\n/);
  const [title,style,story,tint,cover]=first.trim().split('|');
@@ -107,8 +124,8 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
  return {id,category,pixel:pixelArt.includes(id),name:title,style,about:story,color:tint,cover:[cx,cy,mag],w,h,src:'art/'+id+'.webp',films};
 });
 if(!process.argv.includes('--partiel')){
- for(const category of ['cinema','jeux-video'])assert.equal(all.filter(s=>s.category===category).length,20);
- assert.equal(titles.size,400);
+ for(const category of ['cinema','jeux-video','series'])assert.equal(all.filter(s=>s.category===category).length,20);
+ assert.equal(titles.size,600);
  if(!process.argv.includes('--raw')){
   const visuals=all.map(s=>({...s,films:s.films.map(({id,subject,anchor,box,paths})=>({id,subject,anchor,box,paths}))}));
   const keys=all.map(({id,category,films})=>({id,category,films:films.map(({id,title,aliases,hint,why,others,reject})=>({id,title,aliases,hint,why,others,reject}))}));

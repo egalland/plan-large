@@ -12,7 +12,7 @@ mkdirSync(out,{recursive:true});
 const read=f=>readFileSync(dist+f,'utf8');
 const b64=f=>readFileSync(dist+f).toString('base64');
 const scenes=globalThis.PL_SCENES;
-const c=(read('style.css')+'\n'+read('layout.css')+'\n'+read('cinema.css')+'\n'+read('categories.css')).replace(/url\('type\/([-\w]+\.(woff2?))'\)/g,(_,name,format)=>"url('data:font/"+format+";base64,"+b64('type/'+name)+"')");
+const c=(read('style.css')+'\n'+read('layout.css')+'\n'+read('cinema.css')+'\n'+read('categories.css')+'\n'+read('entree.css')).replace(/url\('type\/([-\w]+\.(woff2?))'\)/g,(_,name,format)=>"url('data:font/"+format+";base64,"+b64('type/'+name)+"')");
 const licenses=['bricolage.txt','archivo-black-OFL.txt'].map(f=>'/*\n'+read('type/'+f).replaceAll('*/','* /')+'\n*/').join('\n');
 // Only decode the large drawing when it is opened. The shelf uses the same
 // thumbnails as the online edition, even on a phone without a connection.
@@ -39,7 +39,7 @@ function linkPictures(data){
  }
 }
 const loader='('+linkPictures.toString()+')('+JSON.stringify(data)+');\n';
-const game='globalThis.PL_OFFLINE=globalThis.PL_SCENES;globalThis.PL_START="jeux-video";\n'+
+const game='globalThis.PL_OFFLINE=globalThis.PL_SCENES;globalThis.PL_START="series";\n'+
   'globalThis.PL_SOUNDS='+JSON.stringify(Object.fromEntries(['juste','rate'].map(k=>[k,'data:audio/mpeg;base64,'+b64('sons/'+k+'.mp3')])))+';\n'+
   '(()=>{const key='+JSON.stringify(key)+';PL_SCENES.forEach((s,i)=>s.films.forEach((f,j)=>Object.assign(f,key[i].films[j])))})();';
 const scripts=[read('icons.js'),read('films.js'),loader,game,read('engine.js'),read('game.js')].join('\n;\n');
@@ -58,9 +58,9 @@ const actual=new Map();
 const mockURL={createObjectURL(blob){const url='blob:local/'+actual.size;actual.set(url,blob);return url}};
 const check={URL:mockURL,atob,Blob};
 runInNewContext(read('films.js')+'\n'+loader+'\n'+game,check);
-assert.equal(check.PL_OFFLINE.length,40);
-for(const type of ['cinema','jeux-video'])assert.equal(check.PL_OFFLINE.filter(s=>s.category===type).length,20);
-assert.equal(check.PL_OFFLINE.flatMap(s=>s.films).filter(f=>f.title&&f.hint&&f.others.length===3).length,400);
+assert.equal(check.PL_OFFLINE.length,60);
+for(const type of ['cinema','jeux-video','series'])assert.equal(check.PL_OFFLINE.filter(s=>s.category===type).length,20);
+assert.equal(check.PL_OFFLINE.flatMap(s=>s.films).filter(f=>f.title&&f.hint&&f.others.length===3).length,600);
 for(const [i,s] of check.PL_OFFLINE.entries())for(const [j,f] of s.films.entries())assert.equal(f.id,key[i].films[j].id);
 for(const k of ['juste','rate'])assert.equal(check.PL_SOUNDS[k].split(',')[1],b64('sons/'+k+'.mp3'));
 assert.equal(actual.size,0);
@@ -72,7 +72,7 @@ for(const [i,s] of scenes.entries()){
  assert.equal(embedded.preview,embedded.preview);
  assert.equal(actual.size,(i+1)*2);
 }
-assert.equal(actual.size,80);
+assert.equal(actual.size,120);
 writeFileSync(out+'Plan-Large.html',html);
 assert.equal((html.match(/data:audio\/mpeg;base64/g)||[]).length,2);
-console.log("HTML autonome vérifié, 40 dessins, 40 vignettes, 200 jeux, 200 films, 2 bruitages et 3 polices. Taille en octets",Buffer.byteLength(html));
+console.log("HTML autonome vérifié, 60 dessins, 60 vignettes, 200 séries, 200 jeux, 200 films, 2 bruitages et 3 polices. Taille en octets",Buffer.byteLength(html));

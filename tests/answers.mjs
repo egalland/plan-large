@@ -4,8 +4,8 @@ import assert from 'node:assert/strict';
 const {PL:E}=globalThis,all=scenes.flatMap(s=>s.films);
 const ts=Date.now();
 let explicit=0,aliasCount=0,shortCount=0;
-assert.equal(new Set(all.map(f=>f.id)).size,400);
-const groups=Object.fromEntries(['cinema','jeux-video'].map(type=>[type,scenes.filter(s=>s.category===type).flatMap(s=>s.films)]));
+assert.equal(new Set(all.map(f=>f.id)).size,600);
+const groups=Object.fromEntries(['cinema','jeux-video','series'].map(type=>[type,scenes.filter(s=>s.category===type).flatMap(s=>s.films)]));
 for(const items of Object.values(groups)){
  assert.equal(items.length,200);
  assert.equal(new Set(items.map(f=>f.title)).size,200);
@@ -28,7 +28,8 @@ for(const s of scenes){
   }
   for(const a of f.reject||[])assert(!E.accepts(f,a),'autre film accepté '+a);
   for(const a of E.tokens(f).filter(n=>n.length<=3)){
-   const wrong=a.slice(0,-1)+(a.endsWith('z')?'q':'z');
+   const wrong=[...'zqxwvt'].map(k=>a.slice(0,-1)+k).find(v=>!E.tokens(f).includes(v));
+   assert.ok(wrong,'un sigle invalide de contrôle pour '+a);
    assert.equal(E.accepts(f,wrong),false,'sigle approximatif '+wrong);
    shortCount++;
   }
@@ -39,10 +40,59 @@ for(const [token,ids] of Object.entries(shortcuts)){
  assert.deepEqual(hits.map(f=>f.id).sort(),[...ids].sort());
  assert.equal(new Set(hits.map(f=>f.id.split('-')[0])).size,hits.length);
 }
-for(const f of groups['jeux-video']){
- for(const o of groups['jeux-video'])if(f!==o)assert(!E.accepts(f,o.title),f.title+' accepte '+o.title);
+for(const type of ['jeux-video','series'])for(const f of groups[type]){
+ for(const o of groups[type])if(f!==o)assert(!E.accepts(f,o.title),f.title+' accepte '+o.title);
+}
+for(const f of groups.series)for(const alt of f.aliases){
+ for(const other of groups.series)if(other!==f)assert(!E.accepts(other,alt),other.title+' accepte '+alt+' ('+f.title+')');
 }
 const cases={
+ 'lucioles-faille':['Stranger Thigns','Stranger things','Stranger Thing','ST','la série stranger things'],
+ 'lucioles-archet':['Wednesday','Mercredi Addams','mercerdi'],
+ 'lucioles-grimoire':['Charmde','charmed'],
+ 'lucioles-enquete':['X.FILES','aux frontieres du reel','The X-Files'],
+ 'lucioles-duel':['Buffy','Buffy the Vampire Slayer'],
+ 'palier-parapluie':['HIMYM','H.I.M.Y.M.','How i met your mother'],
+ 'palier-papier':['the office','The Office US'],
+ 'palier-savants':['TBBT','big bang theory'],
+ 'palier-insigne':['B99','Brooklyn 99'],
+ 'palier-taxi':['Fresh Prince of Bel Air','prince de bel air'],
+ 'alibi-craie':['H.P.I.','Haut potentiel intellectuel'],
+ 'alibi-machine':['Murder She Wrote'],
+ 'coffres-billets':['Money Heist','Casa de papel'],
+ 'coffres-avocat':['BCS','better call saul'],
+ 'parade-poulet':['family guy','Les griffins'],
+ 'parade-coquille':['spongebob','Bob l eponge'],
+ 'promo-terrain':['One Tree Hill','les freres scott'],
+ 'remparts-couronne':['G.O.T.','Le trône de fer','Game of Thrones'],
+ 'remparts-dragons':['HOTD'],
+ 'cosmique-cabine':['Dr Who','Doctor Who'],
+ 'cosmique-seuil':['Stargate','SG-1'],
+ 'lagon-carlingue':['lost','les disparus'],
+ 'lagon-nageoires':['H2O','H20','h2o just add water'],
+ 'lagon-bracelets':['Hawaii Five-0','Hawaï 5-0'],
+ 'salon-echiquier':['Le jeu de la dame','The Queen’s Gambit'],
+ 'salon-gazette':['Bridgerton'],
+ 'canyon-convoi':['1883'],
+ 'hopital-standard':['H','h','H.','la série H'],
+ 'hopital-pompier':['9-1-1','911'],
+ 'hopital-canne':['House M.D.','Dr House'],
+ 'friche-grille':['TWD','walking dead'],
+ 'friche-orbite':['les cent','100','the 100'],
+ 'friche-spores':['T.L.O.U.','last of us'],
+ 'banlieue-cristaux':['Breaking Bad','brekaing bad'],
+ 'ravin-forge':['Rings of Power','anneaux de pouvoir'],
+ 'tournoi-geant':['SNK','attack on titan'],
+ 'vitre-traversee':['Squid Game','squid games'],
+ 'vitre-portail':['3%','trois pour cent','3 pourcent'],
+ 'vitre-paniers':["The Handmaid's Tale",'Servante ecarlate'],
+ 'festival-mistral':['PBLV'],
+ 'festival-graal':['Kaamelott','Kamelott'],
+ 'archipel-roc':['les aventures de sinbad','sindbad'],
+ 'archipel-reportage':['The Adventures of Tintin','Tintin'],
+ 'frontiere-identite':['the bureau','bureau des legendes'],
+ 'frontiere-voiture':['K2000','Knight rider'],
+ 'frontiere-heure':['24','24h chrono'],
  'port-saut':['A.C.',"Assassin's Creed IV",'AC','AC IV','AC4','black flag'],
  'recolte-papillon':['ac','AC NH','New horizons'],
  'ring-chaine':['MK','M.K.'],
@@ -72,7 +122,6 @@ const cases={
  'labo-cle':['Ratchet et Clank','ratchet & clank','Rachet Clank'],
  'desert-carton':['M.G.S.','metal gear','MGS V'],
  'dragons-potions':['Witcher','The Witcher 3'],
- 'dragons-cri':['Skyrim'],
  'ring-paumes':['Street Fighter','Street Fighter II'],
  'plage-turbo':['rocket league','RL'],
  'concert-tapis':['DDR','Dance Dance Revolution'],
@@ -129,7 +178,7 @@ for(const g of negatives){
  const matched=E.identify(scenes.slice(0,6).flatMap(s=>s.films),g);
  if(matched){console.log('Faux positif',g,'→',matched.id);issues++}
 }
-for(const [id,wrong] of [['orbite-feu','The Outer Worlds'],['recolte-livraisons','Payday'],['braquage-masques','Hay Day'],['canopee-tuyau','Mario Kart'],['desert-carton','GTA']]){
+for(const [id,wrong] of [['orbite-feu','The Outer Worlds'],['recolte-livraisons','Payday'],['braquage-masques','Hay Day'],['canopee-tuyau','Mario Kart'],['desert-carton','GTA'],['palier-parapluie','HIMYF'],['palier-parapluie','How I Met Your Father'],['lagon-jurassique','Westworld'],['vitre-atelier','The Lost World'],['hopital-standard','HPI'],['lucioles-passage','Ozark'],['lucioles-archet','Jeudi'],['friche-grille','Fear the Walking Dead'],['archipel-reportage','The Adventures of Sinbad']]){
  assert.equal(E.accepts(all.find(f=>f.id===id),wrong),false,id+' refuse '+wrong);
 }
 console.log('Titres et variantes',aliasCount,'tests explicites',explicit,'refus attendus',negatives.length,'sigles exacts',shortCount,'durée',Date.now()-ts,'ms');

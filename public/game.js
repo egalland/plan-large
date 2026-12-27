@@ -1,52 +1,62 @@
-/* Plan Large — cinéma et jeux vidéo, dix titres par fresque. */
+/* Plan Large — cinéma, jeux vidéo et séries, dix titres par fresque. */
 (() => {
  'use strict';
  const scenes=globalThis.PL_SCENES, E=globalThis.PL, $=id=>document.getElementById(id);
  const {icon}=window, NS='http://www.w3.org/2000/svg';
  const app=$('app'),stage=$('stage'),view=$('viewport'),world=$('world'),picture=$('picture'),shapes=$('shapes'),details=$('details'),panel=$('answer'),modal=$('modal'),body=$('modalBody');
- const KEY='plan-large.progress.v4',PRIOR='plan-large.progress.v3',OLD='plan-large.silhouettes.v2',coarse=matchMedia('(hover: none), (pointer: coarse)');
- let store=true,raw=null;
+ const offline=!!globalThis.PL_OFFLINE;
+ const KEY='plan-large.progress.v5',coarse=matchMedia('(hover: none), (pointer: coarse)');
+ let store=true;
  function pref(k,defaultValue=''){
   try{return localStorage.getItem('plan-large.'+k)??defaultValue}catch{store=false;return defaultValue}
  }
  function remember(k,v){try{localStorage.setItem('plan-large.'+k,v)}catch{store=false}}
- try{raw=localStorage.getItem(KEY)||localStorage.getItem(PRIOR)||localStorage.getItem(OLD)}catch{store=false}
- const free=E.restore(raw,scenes),likelyTouch=coarse.matches&&matchMedia('(max-width: 1050px)').matches;
- const offline=!!globalThis.PL_OFFLINE;
- let progress=free,player=null,ranked=false,answers={},locked=false,loadingPlayer=!offline,played=false;
+ // Legacy device saves remain on this device. The public API never imports them.
+ let raw=offline?(pref('progress.v5',null)??pref('progress.v4',null)??pref('progress.v3',null)??pref('silhouettes.v2',null)):null;
+ const likelyTouch=coarse.matches&&matchMedia('(max-width: 1050px)').matches;
+ let progress=E.restore(raw,scenes),player=null,answers={},locked=false;
  let toastTimer=0,sound=pref('son','on')!=='off';
  let scene,board,cam=null,chosen=null,hover=null,kbd=null,show=likelyTouch,litSetByHand=false,usingTouch=likelyTouch;
  let showHint=false,showChoices=false,order=[],incorrect=new Set(),inputValue='',fullImmersive=false,returnFocus=null,coverBuilt=false;
  const activePointers=new Map(),layers=new Map(),preloads=new Map();
  let pressed=null,gesture=null,dragged=false,ignoreClick=false,pendingFrame=0;
  const num=n=>String(n).padStart(2,'0');
- const series={
+ const categories={
   cinema:{label:'Cinéma',unit:'film',plural:'films',symbol:'album',items:scenes.filter(s=>s.category==='cinema')},
-  'jeux-video':{label:'Jeux vidéo',unit:'jeu',plural:'jeux',symbol:'pad',items:scenes.filter(s=>s.category==='jeux-video')}
+  'jeux-video':{label:'Jeux vidéo',unit:'jeu',plural:'jeux',symbol:'pad',items:scenes.filter(s=>s.category==='jeux-video')},
+  series:{label:'Séries',unit:'série',plural:'séries',symbol:'tv',items:scenes.filter(s=>s.category==='series')}
  };
  const whole={label:'Général',unit:'titre',plural:'titres',symbol:'trophy',items:scenes};
- const info=key=>series[key]||whole;
+ const info=key=>categories[key]||whole;
  let category='cinema';
- const edition=()=>series[category];
+ const edition=()=>categories[category];
  const unit=()=>edition().unit;
  const album=()=>edition().symbol;
+ const foundWord=()=>category==='series'?'trouvée':'trouvé';
+ const titleLabel=()=>category==='series'?'Titre de la série':'Titre du '+unit();
+ function nextCategory(){
+  const keys=Object.keys(categories),i=keys.indexOf(category);
+  return [...keys.slice(i+1),...keys.slice(0,i)].find(k=>{
+   const {found,max}=categoryScore(k);return found<max;
+  });
+ }
  const collectionTitle=()=>'Mes '+edition().plural;
  const howMany=(n,key=category)=>n+' '+(n>1?info(key).plural:info(key).unit);
  const inGroup=(items,id)=>items.find(s=>s.id===id);
  const categoryScore=(key=category,boards=progress.boards)=>E.summary(boards,scenes,key);
  function route(){
   const target=(window.location?.hash||'').slice(1).split('/');
-  if(!Object.hasOwn(series,target[0]))return null;
+  if(!Object.hasOwn(categories,target[0]))return null;
   return {key:target[0],id:target[1]};
  }
- const initialLink=route()||(!raw&&Object.hasOwn(series,globalThis.PL_START)?{key:globalThis.PL_START}:null);
+ const initialLink=route()||(!raw&&Object.hasOwn(categories,globalThis.PL_START)?{key:globalThis.PL_START}:null);
  function lastScene(key,id=null){
-  const list=series[key].items;
-  const preferred=ranked?pref('derniere-'+key,progress.last?.[key]):progress.last?.[key];
+  const list=categories[key].items;
+  const preferred=player&&!offline?pref('derniere-'+key,progress.last?.[key]):progress.last?.[key];
   return inGroup(list,id)||inGroup(list,preferred)||inGroup(list,progress.scene)||list[0];
  }
  function showCategory(key){
-  if(!Object.hasOwn(series,key)||key===category)return;
+  if(!Object.hasOwn(categories,key)||key===category)return;
   changeScene(lastScene(key));
  }
  function updateAddress(){
@@ -55,18 +65,19 @@
   if(window.location.hash!==hash)try{window.history.replaceState(null,'',hash)}catch{}
  }
  function tabs(key,action,all=false){
-  const options=all?['all','cinema','jeux-video']:['cinema','jeux-video'];
+  const options=all?['all',...Object.keys(categories)]:Object.keys(categories);
   return '<div class="editions switcher" role="group" aria-label="Catégorie">'+options.map(k=>
    '<button type="button" data-act="'+action+'" data-id="'+k+'" aria-pressed="'+(k===key)+'">'+icon(info(k).symbol)+'<span>'+info(k).label+'</span></button>').join('')+'</div>';
  }
  const points=n=>n.toLocaleString('fr-FR')+' pts';
  const txt=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  function save(){
+  if(!player)return;
   progress.scene=scene.id;
   progress.last[category]=scene.id;
   updateAddress();
-  if(ranked){remember('derniere',scene.id);remember('derniere-'+category,scene.id);return}
-  try{localStorage.setItem(KEY,JSON.stringify(free));store=true}catch{store=false}
+  if(!offline){remember('derniere',scene.id);remember('derniere-'+category,scene.id);return}
+  try{localStorage.setItem(KEY,JSON.stringify(progress));store=true}catch{store=false}
  }
  function toast(text){
   const node=$('toast');
@@ -75,8 +86,7 @@
   toastTimer=setTimeout(()=>{node.hidden=true},3500);
  }
  const answerFor=f=>answers[f.id]||{};
- const titleOf=f=>answerFor(f).title||(category==='cinema'?'Film trouvé':'Jeu trouvé');
- const seat=()=>ranked&&player?player.nickname:'';
+ const titleOf=f=>answerFor(f).title||(category==='series'?'Série trouvée':category==='cinema'?'Film trouvé':'Jeu trouvé');
  function soundState(){
   const b=$('sound');
   b.innerHTML=icon(sound?'sound':'mute');
@@ -139,52 +149,121 @@
     d=await response.json();
    }catch{throw Error('Connexion interrompue. Réessaie dans un instant.')}
    if(!response.ok){
-    if(d.profile){player=d.profile;if(ranked||data?.action==='begin'||data?.action==='register')activate(true,scene.id)}
-    if(response.status===401){player=null;if(ranked)activate(false,scene.id)}
+    if(d.profile){activate(d.profile);if(data?.action!=='begin'&&data?.action!=='register')toast(d.error)}
+    if(response.status===401)requestAlias(d.error||'Choisis un pseudo pour jouer.');
     throw Error(d.error||'Le jeu ne répond pas.');
    }
    return d;
  }
- let freeAnswers=offline?E.reveal(free.boards,scenes):{};
- async function freeContent(){
-  if(offline||!Object.values(free.boards).some(b=>b.done.length||b.assisted.length||b.hints.length))return;
-  const r=await api({action:'restoreFree',boards:free.boards});
-  freeAnswers={...r.answers,...freeAnswers};
-  if(!ranked){answers=freeAnswers;paint();shineUI()}
+ const entrance=$('entrance'),start=$('start'),alias=$('alias'),cookie=$('cookie'),startError=$('startError'),play=$('play');
+ const nameRule='Utilise 3 à 20 caractères, avec au moins une lettre. Essaie un autre pseudo si ce nom est réservé.';
+ function poster(){
+  const link=route()||initialLink;
+  const s=link?lastScene(link.key,link.id):inGroup(scenes,progress.scene)||scenes[0];
+  const cat=info(s.category);
+  document.body.dataset.category=s.category;
+  $('entry-art').style.setProperty('--poster','url("'+s.src+'")');
+  $('entry-edition').textContent=cat.label+'  ·  '+num(cat.items.indexOf(s)+1)+' / '+cat.items.length;
+  $('entry-scene').textContent=s.name;
+  document.title='Plan Large — '+cat.label;
  }
- function activate(useRanked,target=null,link=null){
-  ranked=!!(useRanked&&player);
-  progress=ranked?player:free;
-  answers=ranked?player.answers:freeAnswers;
-  remember('mode',ranked?'classe':'libre');
-  const id=target||(ranked?pref('derniere',player.scene):free.scene);
-  changeScene(link?lastScene(link.key,link.id):(inGroup(scenes,id)||scenes[0]));
+ function activate(profile,link=route()||initialLink){
+  if(!profile?.nickname)return requestAlias();
+  player=progress=profile;
+  answers=offline?E.reveal(progress.boards,scenes):profile.answers;
+  const id=offline?progress.scene:pref('derniere',progress.scene);
+  const target=link?lastScene(link.key,link.id):inGroup(scenes,id)||inGroup(scenes,progress.scene)||scenes[0];
+  entrance.hidden=true;app.inert=false;
+  document.body.classList.remove('at-entrance');
+  start.hidden=true;
+  alias.value='';cookie.checked=false;startError.textContent='';
+  changeScene(target);
+  $('entry-art').style.setProperty('--poster','none');
+ }
+ function checkEntry(){
+  const valid=E.normalizeNickname(alias.value);
+  const error=alias.value.trim().length>=3&&!valid;
+  alias.setAttribute('aria-invalid',String(!!error));
+  startError.textContent=error?nameRule:'';
+  play.disabled=!valid||(!offline&&!cookie.checked);
+ }
+ function requestAlias(message=''){
+  if(modal.open)modal.close();
+  if(player){
+   progress=E.restore(null,scenes);
+   player=null;answers={};raw=null;
+   scene=board=cam=hover=kbd=chosen=null;
+   cleanupPointers();layers.clear();details.replaceChildren();
+   panel.hidden=true;panel.replaceChildren();body.replaceChildren();
+   $('covers').replaceChildren();$('toast').hidden=true;$('nick').textContent='';
+   $('points').textContent='0';app.classList.remove('answering');
+  }
+  app.inert=true;entrance.hidden=false;document.body.classList.add('at-entrance');
+  poster();
+  $('connecting').hidden=true;$('reconnect').hidden=true;start.hidden=false;
+  $('consent').hidden=offline;cookie.required=!offline;cookie.checked=false;
+  if(offline)$('privacy').textContent=store?'Ton pseudo et tes scores restent sur cet appareil.':'Stockage bloqué. Ta partie sera perdue à la fermeture de cette page.';
+  checkEntry();
+  if(message)startError.textContent=message;
+  if(!likelyTouch)alias.focus({preventScroll:true});
+ }
+ function savedNickname(){
+  try{return E.normalizeNickname(JSON.parse(raw)?.nickname)?.nickname}catch{return null}
  }
  async function connect(){
-  if(offline){answers=freeAnswers;score();paint();return}
+  if(offline){
+   const nickname=savedNickname();
+   if(nickname)activate({...progress,nickname});
+   else requestAlias();
+   return;
+  }
+  $('reconnect').hidden=true;$('connecting').hidden=false;
+  $('connecting').textContent='Ouverture du jeu…';
   try{
-    player=(await api()).profile;
-    if(player&&pref('mode')!=='libre'&&!played)activate(true,null,route()||initialLink);
-    else score();
-  }catch{toast('Classement indisponible pour le moment.')}
-  finally{loadingPlayer=false}
-  try{await freeContent()}catch{if(!ranked)toast('Recharge la page pour retrouver tes titres.')}
+   const {profile}=await api();
+   if(profile)activate(profile);
+   else requestAlias();
+  }catch(e){
+   $('connecting').textContent=e.message;
+   $('reconnect').hidden=false;
+  }
  }
+ $('reconnect').addEventListener('click',connect);
+ start.addEventListener('input',checkEntry);
+ start.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(locked||player||start.hidden)return;
+  checkEntry();if(play.disabled)return;
+  const {nickname}=E.normalizeNickname(alias.value);
+  const cookieAccepted=cookie.checked;
+  locked=true;play.disabled=alias.disabled=cookie.disabled=true;start.setAttribute('aria-busy','true');
+  try{
+   if(offline)activate({...progress,nickname});
+   else{
+    await api({action:'begin',nickname,cookieAccepted});
+    const result=await api({action:'register',nickname,cookieAccepted});
+    activate(result.profile);
+   }
+  }catch(e){
+   if(!player){checkEntry();startError.textContent=e.message}
+  }finally{
+   locked=false;alias.disabled=cookie.disabled=false;start.removeAttribute('aria-busy');
+   if(!player&&!likelyTouch){alias.focus({preventScroll:true});alias.select()}
+  }
+ });
  async function attempt(move,guess){
-  if(!chosen||solved(chosen)||locked)return;
-  if(loadingPlayer){toast('Connexion en cours…');return}
-  const current=chosen,s=scene,p=progress,dest=answers,isRanked=ranked;
+  if(!player||!chosen||solved(chosen)||locked)return;
+  const current=chosen,s=scene,p=progress,dest=answers;
   const req={scene:s.id,film:current.id,move,guess};
-  played=true;locked=true;unlock();panel.setAttribute('aria-busy','true');
+  locked=true;unlock();panel.setAttribute('aria-busy','true');
   try{
    let update;
    if(offline){
     const target=globalThis.PL_OFFLINE.find(item=>item.id===s.id),result=E.move(board,target,req);
     update={result,board,answers:E.reveal({[s.id]:board},[target])};
-   }else if(isRanked)update=await api({...req,action:'play',revision:p.revision});
-   else update=await api({...req,action:'free',board:p.boards[s.id]});
+   }else update=await api({...req,action:'play',revision:p.revision});
    p.boards[s.id]=update.board;
-   if(isRanked)p.revision=update.revision;
+   if(!offline)p.revision=update.revision;
    Object.assign(dest,update.answers);
    if(p!==progress)return;
    if(scene===s)board=update.board;
@@ -208,6 +287,7 @@
    else if(r.type==='choices')toggleChoices();
    if(!solved(current))prices();
   }catch(error){
+   if(!player)return;
    if($('feedback')&&chosen===current)$('feedback').textContent=error.message;
    else toast(error.message);
   }finally{locked=false;panel.removeAttribute('aria-busy')}
@@ -261,16 +341,15 @@
   const total=E.total(progress.boards);
   $('points').textContent=total.toLocaleString('fr-FR');
   $('points').parentElement.setAttribute('aria-label',(offline?'Mon score':'Classement général')+' · '+points(total));
-  $('points').parentElement.title=(ranked?'Partie classée':'Partie libre')+' · '+points(total);
-  $('nick').textContent=seat()||(offline?'Libre':player?'Libre':'Pseudo');
-  $('profile').classList.toggle('ranked',ranked);
-  $('profile').setAttribute('aria-label',$('profile').title=ranked?'Mon profil · '+seat():offline?'Partie libre':player?'Reprendre le classement':'Créer un pseudo');
+  $('points').parentElement.title=(offline?'Mon score':'Classement général')+' · '+points(total);
+  $('nick').textContent=player.nickname;
+  $('profile').setAttribute('aria-label',$('profile').title='Mon profil · '+player.nickname);
   coverBuilt=false;shineUI();shelf();
  }
  function shineUI(){
   const btn=$('shine');
   $('shineText').textContent=done()?'Terminé':show?'Masquer':'Éclairer';
-  btn.title=done()?'Les dix '+edition().plural+' sont trouvés':show?'Masquer les zones restantes':'Éclairer les zones restantes';
+  btn.title=done()?'Les dix '+edition().plural+' sont '+foundWord()+'s':show?'Masquer les zones restantes':'Éclairer les zones restantes';
   btn.setAttribute('aria-label',btn.title);
   btn.setAttribute('aria-pressed',String(show&&!done()));
   btn.disabled=done();
@@ -279,10 +358,10 @@
   const el=$('instruction');
   el.classList.toggle('known',!!found);
   if(found)el.textContent='✓ '+titleOf(active)+' · '+points(E.value(board,active.id));
-  else if(done())el.textContent=count()===maximum()?howMany(maximum())+' trouvés !':'Fresque terminée · '+points(E.score(board));
+  else if(done())el.textContent=count()===maximum()?howMany(maximum())+' '+foundWord()+'s !':'Fresque terminée · '+points(E.score(board));
   else if(chosen)el.textContent='';
   else if(!count())el.textContent=usingTouch?'Touche une silhouette pour jouer.':'Clique sur un détail lumineux.';
-  else el.textContent=ranked?'Partie classée · '+count()+' / '+maximum():'';
+  else el.textContent=edition().label+' · '+count()+' / '+maximum();
  }
  function paint(){
   for(const f of scene.films){
@@ -291,7 +370,7 @@
     node.classList.toggle('selected',chosen===f);
     node.classList.toggle('found',solved(f));
     node.classList.toggle('lit',!!(show&&!solved(f)&&!chosen&&kbd!==f&&hover!==f));
-    node.setAttribute('aria-label',solved(f)?titleOf(f)+' • trouvé':f.subject);
+    node.setAttribute('aria-label',solved(f)?titleOf(f)+' • '+foundWord():f.subject);
     node.setAttribute('aria-pressed',String(chosen===f));
   }
   cursor();shineUI();
@@ -300,7 +379,7 @@
   view.style.cursor=(activePointers.size&&dragged)?'grabbing':hover?'pointer':cam?.z>1.001?'grab':'default';
  }
  function setHover(f){
-  if(hover===f)return;
+  if(!player||hover===f)return;
   hover=f;paint();
  }
  function outlines(){
@@ -381,7 +460,7 @@
   loader.hidden=false;loader.textContent='Ouverture de la fresque…';
   picture.alt=scene.about;
   picture.onload=()=>{
-   if(picture.getAttribute('src')!==src)return;
+   if(!player||picture.getAttribute('src')!==src)return;
    loader.hidden=true;
    const next=nextScene(1);
    if(!offline&&!navigator.connection?.saveData&&!preloads.has(next.id)){
@@ -394,15 +473,15 @@
   $('ambience').style.setProperty('--art','url("'+src+'")');
   if(picture.complete&&picture.naturalWidth)loader.hidden=true;
  }
- function changeScene(s,initial=false){
-  if(!s)return;
+ function changeScene(s){
+  if(!s||!player)return;
   if(modal.open)modal.close();
   panel.hidden=true;panel.replaceChildren();app.classList.remove('answering');
   chosen=hover=kbd=cam=null;
   cleanupPointers();
   scene=s;board=progress.boards[s.id];category=s.category;
   document.body.dataset.category=category;
-  for(const key of Object.keys(series))$('cat-'+key).setAttribute('aria-pressed',String(key===category));
+  for(const key of Object.keys(categories))$('cat-'+key).setAttribute('aria-pressed',String(key===category));
   document.title='Plan Large — '+edition().label+' · '+s.name;
   $('number').textContent=num(edition().items.indexOf(s)+1);$('name').textContent=s.name;
   $('name').parentElement.setAttribute('aria-label',s.name+' · Les '+edition().items.length+' fresques · '+edition().label);
@@ -412,11 +491,8 @@
   shapes.setAttribute('width',s.w);shapes.setAttribute('height',s.h);
   loadPicture();outlines();
   size(true);score();
-  if(initial)progress.last[category]=scene.id;
-  else{
-   save();say(s.name+'. '+howMany(board.done.length)+' sur dix.');
-   window.scrollTo({top:0,behavior:'instant'});
-  }
+  save();say(s.name+'. '+howMany(board.done.length)+' sur dix.');
+  window.scrollTo({top:0,behavior:'instant'});
  }
  let clickPoint=null,byKeys=false;
  function placePanel(){
@@ -441,7 +517,7 @@
   return '<div class="panel-head">'+vignette(chosen,clickPoint)+'<div class="panel-name"><div class="eyebrow'+(won?' won':'')+'">'+(won?icon('check'):'')+txt(label)+'</div><h2 id="panelTitle">'+name+'</h2></div><button class="square close" type="button" aria-label="Fermer" title="Fermer" data-act="close">'+icon('close')+'</button></div>';
  }
  function openFilm(f,keyboard=false,point=null){
-  if(!f)return;
+  if(!f||!player)return;
   if(f===chosen){
    $('title')?.focus({preventScroll:true});
    return;
@@ -461,9 +537,9 @@
   panel.hidden=false;panel.scrollTop=0;
   panel.classList.remove('matched','shake','lift');
   if(solved(f))return success(false);
-  panel.innerHTML=header('Quel '+unit()+' ?','')+
+  panel.innerHTML=header((category==='series'?'Quelle ':'Quel ')+unit()+' ?','')+
     '<form id="guess" novalidate autocomplete="off"><div class="entry">'+
-    '<label class="sr" for="title">Titre du '+unit()+'</label><input id="title" type="text" inputmode="text" autocapitalize="sentences" enterkeyhint="send" autocomplete="off" autocorrect="off" spellcheck="false" aria-describedby="feedback" placeholder="Titre du '+unit()+'…" maxlength="150">'+
+    '<label class="sr" for="title">'+titleLabel()+'</label><input id="title" type="text" inputmode="text" autocapitalize="sentences" enterkeyhint="send" autocomplete="off" autocorrect="off" spellcheck="false" aria-describedby="feedback" placeholder="'+titleLabel()+'…" maxlength="150">'+
     '<button class="submit" id="submit" aria-label="Valider" type="submit" disabled><span>Valider</span>'+icon('arrow')+'</button></div></form>'+
     '<div id="choices" hidden></div><p class="message" id="feedback" role="status" aria-live="polite"></p>'+
     '<div id="hint" hidden role="status"></div><div class="actions">'+act('hint','Indice','lamp','','aria-pressed="false" aria-controls="hint"')+act('choices','Voir 4 choix','list','','aria-pressed="false" aria-controls="choices"')+'</div>';
@@ -542,9 +618,9 @@
  function success(fresh){
   const final=count()===maximum(),won=E.value(board,chosen.id),film=answerFor(chosen);
   const overall=E.solvedCount(progress.boards)===maxAll;
-  const label=(fresh?'Bien vu !  +':'Déjà trouvé · ')+points(won);
+  const label=(fresh?'Bien vu !  +':'Déjà '+foundWord()+' · ')+points(won);
   let buttons=act('close','Continuer','arrow','dark wide');
-  if(done())buttons='<div class="complete-row">'+act('collection',collectionTitle(),album())+(overall?act('ranking','Mon score','trophy','dark'):final?act('other-category',category==='cinema'?'Jeux vidéo':'Cinéma',category==='cinema'?'pad':'album','dark'):act('continue','Fresque suivante','arrow','dark'))+'</div>';
+  if(done())buttons='<div class="complete-row">'+act('collection',collectionTitle(),album())+(overall?act('ranking','Mon score','trophy','dark'):final?act('other-category',info(nextCategory()).label,info(nextCategory()).symbol,'dark'):act('continue','Fresque suivante','arrow','dark'))+'</div>';
   const badge=done()?'<div class="done-score">'+icon('trophy')+(overall?maxAll+' / '+maxAll+' · '+points(E.total(progress.boards)):final?maximum()+' / '+maximum()+' · '+points(categoryScore().points):'10 / 10 · '+points(E.score(board)))+'</div>':'';
   panel.innerHTML=header(label,titleOf(chosen),true)+badge+
     (film.why?'<details class="why"><summary>Le clin d’œil</summary><p>'+txt(film.why)+'</p></details>':'')+buttons;
@@ -574,65 +650,63 @@
   const left=10-list.length;
   openDialog('collection',collectionTitle(),'<div class="headline"><span>'+txt(scene.name)+' · <strong>'+found.length+' / 10</strong></span><strong>'+points(E.score(board))+'</strong></div><ol class="list">'+list.join('')+'</ol>'+
    (left?'<p class="missing">'+howMany(left)+' à découvrir</p>':'')+
-   '<div class="chooser">'+(ranked?act('ranking','Classement','trophy','ghost'):act('reset','Recommencer','replay','ghost',!found.length&&!board.assisted.length&&!board.hints.length&&!Object.keys(board.misses).length?'disabled':''))+act('gallery','Fresques','grid','accent')+'</div>');
- }
- function confirmReset(){
-  if(ranked)return;
-  openDialog('reset','Recommencer ?','<p>Tu effaceras ton score et tes titres pour « '+txt(scene.name)+' » en partie libre.</p><div class="chooser">'+act('collection','Annuler','','ghost')+act('confirm','Recommencer','replay','accent')+'</div>');
+   '<div class="chooser">'+act('ranking',offline?'Mon score':'Classement','trophy','ghost')+act('gallery','Fresques','grid','accent')+'</div>');
  }
  function help(){
   const line=(i,t,p)=>'<div class="guide-line">'+icon(i)+'<div><strong>'+t+'</strong>'+p+'</div></div>';
   openDialog('help','Comment jouer ?',line('spark','10 '+edition().plural+' par fresque',usingTouch?'Touche une silhouette. Pince pour zoomer.':'Clique sur un détail lumineux et saisis le titre. Molette pour zoomer, glisser pour se déplacer.')+
   line('pen','Les petites fautes sont permises.','Les sigles, les titres courts et les titres originaux sont souvent acceptés.')+
   line('star','100 points par '+unit(),'−10 par erreur, −20 pour l’indice et −40 pour les quatre choix. Une aide se paie une seule fois. Essais illimités, minimum zéro.')+
-  line('check','Déjà trouvé','Un fin liseré vert marque les zones résolues. Touche le compteur pour revoir tes titres.')+
-  (offline?'':line('trophy','40 000 points en jeu','Choisis un pseudo pour rejoindre le classement. Chaque catégorie peut rapporter 20 000 points.'))+
-  '<p class="note">'+(store?'La partie libre est enregistrée sur cet appareil.':'Le stockage local est bloqué. La partie libre prendra fin quand tu fermeras la page.')+'</p>'+
+  line('check','Déjà '+foundWord(),'Un fin liseré vert marque les zones résolues. Touche le compteur pour revoir tes titres.')+
+  line('trophy','60 000 points en jeu',offline?'Ton score reste dans ce navigateur.':'Le classement général additionne tes points des trois catégories. Chacune peut rapporter 20 000 points.')+
   act('modal-close','Jouer','arrow','accent wide'));
  }
  const siteUrl='https://plan-large.emmanuel-galland117.chatgpt.site';
  const onlineButton=()=>'<a class="action accent wide" href="'+siteUrl+'#'+category+'/'+scene.id+'" rel="noopener" target="_blank">Jouer en ligne '+icon('arrow')+'</a>';
  function stats(boards,label,key='all',split=false){
   const result=categoryScore(key,boards);
-  const detail=split?'<div class="summary-pair">'+Object.keys(series).map(k=>{
+  const detail=split?'<div class="summary-pair">'+Object.keys(categories).map(k=>{
    const part=categoryScore(k,boards);
    return '<div>'+icon(info(k).symbol)+'<span>'+info(k).label+'<small>'+part.found+' / '+part.max+'</small></span><b>'+points(part.points)+'</b></div>';
   }).join('')+'</div>':'';
   return '<div class="points-box"><span>'+txt(label)+'<small>'+result.found+' / '+result.max+' '+info(key).plural+'</small></span><strong>'+points(result.points)+'</strong></div>'+detail;
  }
  function playerModal(rename=false){
-  if(offline)return openDialog('offline','Mon score',stats(free.boards,'Partie libre','all',true)+'<p>Le classement par pseudo est disponible dans la version en ligne.</p>'+onlineButton());
-  if(loadingPlayer){toast('Connexion en cours…');return}
-  if(player&&!rename){
-    openDialog('profile','Mon profil',stats(player.boards,player.nickname,'all',true)+
-     (ranked?act('ranking','Classement','trophy','accent wide'):act('ranked','Reprendre la partie classée','trophy','accent wide'))+
-     (ranked?act('free','Jouer en partie libre','replay','ghost wide'):'')+
-     '<div class="mini-actions">'+act('rename','Changer de pseudo','pen')+act('erase','Supprimer le profil')+'</div>'+
-     '<p class="note">Ton cookie de jeu est valable 180 jours après ta dernière action classée. Si tu l’effaces, tu perds l’accès à ce profil.</p>');
-    return;
+  if(!player)return;
+  if(!rename){
+   const note=offline?(store?'Ton pseudo et tes scores restent sur cet appareil. Le classement est disponible en ligne.':'Le stockage est bloqué. Tes résultats seront perdus en fermant cette page.'):
+    'Le cookie conserve ton profil pendant 180 jours après ta dernière action. Si tu l’effaces, tu perds l’accès à ce profil.';
+   openDialog('profile','Mon profil',stats(player.boards,player.nickname,'all',true)+
+    (offline?onlineButton():act('ranking','Classement','trophy','accent wide'))+
+    '<div class="mini-actions">'+act('rename','Changer de pseudo','pen')+act('erase','Supprimer le profil')+'</div>'+
+    '<p class="note">'+note+'</p>');
+   return;
   }
-  openDialog('create',rename?'Changer de pseudo':'Jouer au classement',
-   (rename?'':'<p>Ton pseudo, tes points et le nombre de titres trouvés seront publics.</p>')+
-   '<form id="enrol"><label for="nickname">Pseudo public</label>'+
-   '<input id="nickname" name="nickname" type="text" autocomplete="nickname" autocorrect="off" spellcheck="false" maxlength="20" required minlength="3" placeholder="3 à 20 caractères" value="'+(rename?txt(player.nickname):'')+'">'+
-   (rename?'':'<label class="cookie"><input type="checkbox" required id="cookie"><span>J’accepte le cookie nécessaire pour retrouver mon profil sur ce navigateur.</span></label>')+
-   '<p id="enrolError" role="alert"></p><button class="action accent wide" type="submit" id="join" disabled>'+(rename?'Enregistrer':icon('trophy')+'Créer mon pseudo')+'</button></form>'+
-   (rename?'':'<p class="note">Tu commences à zéro. Ta partie libre reste ici. Le cookie expire après 180 jours sans jouer. Tu peux supprimer ton profil à tout moment.</p>'));
+  openDialog('rename','Changer de pseudo',
+   '<form id="enrol"><label for="nickname">'+(offline?'Pseudo':'Pseudo public')+'</label>'+
+   '<input id="nickname" name="nickname" type="text" autocomplete="nickname" autocorrect="off" spellcheck="false" maxlength="20" required minlength="3" placeholder="3 à 20 caractères" value="'+txt(player.nickname)+'">'+
+   '<p id="enrolError" role="alert"></p><button class="action accent wide" type="submit" id="join" disabled>Enregistrer</button></form>');
   const name=$('nickname'),form=$('enrol'),button=$('join'),error=$('enrolError');
-  const validate=()=>{button.disabled=name.value.trim().length<3||(!rename&&!$('cookie').checked);error.textContent=''};
-  form.addEventListener('input',validate);validate();name.focus({preventScroll:true});
+  const validate=()=>{
+   const value=E.normalizeNickname(name.value);
+   button.disabled=!value||value.nickname===player.nickname;
+   error.textContent=!value&&name.value.trim().length>=3?nameRule:'';
+  };
+  form.addEventListener('input',validate);validate();name.focus({preventScroll:true});name.select();
   form.addEventListener('submit',async e=>{
-   e.preventDefault();if(button.disabled||locked||(!rename&&!$('cookie').checked))return;
-   const nickname=name.value.trim(),cookieAccepted=!rename&&$('cookie').checked;
-   locked=true;button.disabled=true;form.setAttribute('aria-busy','true');
+   e.preventDefault();if(locked||!player||button.disabled)return;
+   const nickname=E.normalizeNickname(name.value)?.nickname;if(!nickname)return;
+   locked=true;button.disabled=name.disabled=true;form.setAttribute('aria-busy','true');
    try{
-    if(!rename)await api({action:'begin',nickname,cookieAccepted});
-    const result=await api(rename?{action:'rename',revision:player.revision,nickname}:{action:'register',nickname,cookieAccepted});
-    player=result.profile;
-    if(rename){activate(ranked,scene.id);toast('Ton pseudo a été modifié.')}
-    else{activate(true,scene.id);toast('Partie classée · '+player.nickname)}
-   }catch(e){if(error.isConnected){validate();error.textContent=e.message}else toast(e.message)}
-   finally{locked=false;form.removeAttribute('aria-busy')}
+    if(offline){player.nickname=nickname;save()}
+    else{
+     const r=await api({action:'rename',revision:player.revision,nickname});
+     player.revision=r.profile.revision;player.nickname=r.profile.nickname;
+    }
+    score();modal.close();toast('Ton pseudo a été modifié.');
+   }catch(e){
+    if(player&&modal.open&&error.isConnected){validate();error.textContent=e.message}
+   }finally{locked=false;name.disabled=false;form.removeAttribute('aria-busy')}
   });
  }
  let rankingRequest=0,rankingKey='all';
@@ -649,24 +723,35 @@
    if(!modal.open||modal.dataset.view!=='ranking'||ticket!==rankingRequest)return;
    const row=a=>'<li class="rank-line'+(a.nickname===player?.nickname?' me':'')+'"><span>'+a.place+'</span><strong>'+txt(a.nickname)+'</strong><span>'+a.found+'/'+max+'</span><b>'+points(a.points)+'</b></li>';
    const mine=r.mine&&!r.rows.some(p=>p.nickname===r.mine.nickname);
-   const intro=ranked?(!r.mine?'<p class="note">Trouve ton premier '+info(key).unit+' pour entrer au classement.</p>':''):act('profile',player?'Mon profil':'Jouer au classement','user','accent wide');
+   const intro=r.mine?'':'<p class="note">Trouve '+(key==='series'?'ta première série':'ton premier '+info(key).unit)+' pour entrer au classement.</p>';
    const pages=(page||r.more)?'<div class="chooser">'+act('rpage','Précédent','left','ghost','data-page="'+(page-1)+'" '+(!page?'disabled':''))+act('rpage','Suivant','right','ghost','data-page="'+(page+1)+'" '+(!r.more?'disabled':''))+'</div>':'';
-   body.innerHTML=filters+(!ranked&&totals.found?stats(free.boards,'Partie libre',key):'')+(r.rows.length?'<ol class="ranks">'+r.rows.map(row).join('')+'</ol>':'<div class="empty-rank">'+icon('trophy')+'<strong>La première place est libre.</strong></div>')+
+   body.innerHTML=filters+(r.rows.length?'<ol class="ranks">'+r.rows.map(row).join('')+'</ol>':'<div class="empty-rank">'+icon('trophy')+'<strong>La première place est libre.</strong></div>')+
     (mine?'<ol class="ranks personal">'+row(r.mine)+'</ol>':'')+pages+intro+
     '<p class="note">'+info(key).items.length+' fresques · '+howMany(max,key)+' · '+(max*100).toLocaleString('fr-FR')+' points</p>';
   }catch(e){if(modal.dataset.view==='ranking'&&ticket===rankingRequest)body.innerHTML=filters+'<p>'+txt(e.message)+'</p>'+act('filter-ranking','Réessayer','replay','accent wide','data-id="'+key+'"')}
  }
  function erase(){
   if(!player)return;
-  openDialog('erase','Supprimer mon profil ?','<p>Le pseudo '+txt(player.nickname)+', sa partie classée et son score seront effacés définitivement. Ta partie libre sera conservée.</p><div class="chooser">'+act('profile','Annuler','','ghost')+act('destroy','Supprimer','','danger')+'</div>');
+  openDialog('erase','Supprimer mon profil ?','<p>Le pseudo '+txt(player.nickname)+', les titres trouvés et tous les points seront effacés définitivement.</p><div class="chooser">'+act('profile','Annuler','','ghost')+act('destroy','Supprimer','','danger')+'</div>');
  }
  async function destroy(){
   if(locked||!player||modal.dataset.view!=='erase')return;
   locked=true;
   try{
-   await api({action:'delete',confirm:true,revision:player.revision});
-   player=null;activate(false);toast('Profil supprimé.');
-  }catch(e){if(modal.open)modal.close();toast(e.message)}
+   if(offline){
+    // Leave a tombstone so deleted progress cannot return from older device saves.
+    if(store)localStorage.setItem(KEY,'{}');
+    for(const k of ['progress.v4','progress.v3','silhouettes.v2']){
+     try{localStorage.removeItem('plan-large.'+k)}catch{}
+    }
+   }else{
+    await api({action:'delete',confirm:true,revision:player.revision});
+    for(const k of ['derniere',...Object.keys(categories).map(id=>'derniere-'+id)]){
+     try{localStorage.removeItem('plan-large.'+k)}catch{}
+    }
+   }
+   requestAlias('Profil supprimé.');
+  }catch(e){if(modal.open)modal.close();if(player)toast(e.message)}
   finally{locked=false}
  }
  function position(e){
@@ -699,7 +784,7 @@
   if(e.button===0&&!e.target.closest('button'))e.preventDefault();
  });
  view.addEventListener('pointerdown',e=>{
-  if(e.button!==0||!cam||!$('loading').hidden)return;
+  if(!player||e.button!==0||!cam||!$('loading').hidden)return;
   device(e);
   const p=position(e);
   view.setPointerCapture?.(e.pointerId);
@@ -713,7 +798,7 @@
   if(e.pointerType!=='touch')e.preventDefault();
  });
  view.addEventListener('pointermove',e=>{
-  if(!cam||modal.open)return;
+  if(!player||!cam||modal.open)return;
   const p=position(e),last=activePointers.get(e.pointerId);
   if(!last){
    if(e.pointerType!=='touch'&&!activePointers.size){
@@ -758,7 +843,7 @@
  view.addEventListener('pointerleave',()=>{if(!activePointers.size)setHover(null)});
  view.addEventListener('contextmenu',e=>{if(usingTouch)e.preventDefault()});
  view.addEventListener('wheel',e=>{
-  if(!cam||modal.open||e.ctrlKey&&!e.deltaY)return;
+  if(!player||!cam||modal.open||e.ctrlKey&&!e.deltaY)return;
   e.preventDefault();
   const p=position(e);
   zoom(Math.exp(-E.clamp(e.deltaY*(e.deltaMode===1?18:e.deltaMode===2?cam.h:1),-270,270)*.0023),p.x,p.y);
@@ -782,18 +867,17 @@
  }
  document.addEventListener('fullscreenchange',fullState);
  document.addEventListener('click',e=>{
+  if(!player)return;
   const b=e.target.closest('[data-act]');if(!b||b.disabled)return;
   const id=b.dataset.id;
   if(locked&&!['close','modal-close','sound','fit','full','plus','minus'].includes(b.dataset.act))return;
   switch(b.dataset.act){
    case 'category':return showCategory(id);
-   case 'other-category':return showCategory(category==='cinema'?'jeux-video':'cinema');
+   case 'other-category':return showCategory(nextCategory());
    case 'filter-series':return gallery(id);
    case 'filter-ranking':return ranking(0,id);
    case 'profile':return playerModal();
    case 'rename':return playerModal(true);
-   case 'free':return activate(false);
-   case 'ranked':return activate(true);
    case 'erase':return erase();
    case 'destroy':return destroy();
    case 'ranking':return ranking();
@@ -811,8 +895,6 @@
    case 'gallery':return gallery();
    case 'help':return help();
    case 'collection':return collection();
-   case 'reset':return confirmReset();
-   case 'confirm':if(!ranked&&modal.dataset.view==='reset'){for(const f of scene.films)delete freeAnswers[f.id];progress.boards[scene.id]=E.fresh();return changeScene(scene)}return;
    case 'retry':return loadPicture();
    case 'modal-close':return modal.close();
    case 'close':return dismiss(true);
@@ -839,7 +921,7 @@
   returnFocus=null;
  });
  document.addEventListener('keydown',e=>{
-  if(modal.open||e.ctrlKey||e.altKey||e.metaKey||e.isComposing)return;
+  if(!player||modal.open||e.ctrlKey||e.altKey||e.metaKey||e.isComposing)return;
   if(e.key==='Escape'){
    if(chosen){e.preventDefault();dismiss(true)}
    else if(fullImmersive){fullImmersive=false;fullState()}
@@ -867,12 +949,11 @@
  window.addEventListener('resize',resize);
  window.visualViewport?.addEventListener('resize',()=>requestAnimationFrame(keepInputVisible));
  if(window.ResizeObserver)new ResizeObserver(resize).observe(stage);
- answers=freeAnswers;
- soundState();
+ soundState();app.inert=true;poster();
  window.addEventListener('hashchange',()=>{
+  if(!player){poster();return}
   const link=route();
   if(link)changeScene(lastScene(link.key,link.id));
  });
- changeScene(initialLink?lastScene(initialLink.key,initialLink.id):inGroup(scenes,progress.scene),true);
  connect();
 })();

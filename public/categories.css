@@ -1,5 +1,12 @@
-/* Une seule scène à l'écran. Les deux collections restent à portée de main. */
-:root{--cinema:#ffdb58;--pad:#79dedf}
+/* Une seule scène à l'écran. Les trois collections restent à portée de main. */
+:root{--cinema:#ffdb58;--pad:#79dedf;--tv:#c7acff}
+body[data-category="series"]{--yellow:var(--tv)}
+body[data-category="series"] :is(.standings,#number){
+ background:#c7acff11;border-color:#c7acff45
+}
+body[data-category="series"] :is(.standings small,.cover .style em){color:#e1d3ff}
+body[data-category="series"] #ambience:after{background:linear-gradient(180deg,#100d19ed,transparent 35%,transparent 65%,#110f1cde)}
+.editions [data-id="series"]{--select:var(--tv)}
 body[data-category="jeux-video"]{--yellow:var(--pad)}
 body[data-category="jeux-video"] :is(.standings,#number){
  background:#70e1e711;border-color:#76edfc40
@@ -38,20 +45,20 @@ body[data-category="jeux-video"] #details>g.glad{color:#75ffab}
  .mast{grid-template-columns:minmax(max-content,1fr) minmax(0,max-content) minmax(max-content,1fr);gap:8px}
  .mast .game-tools{min-width:0}
 }
-@container header (max-width:1190px){
+@container header (max-width:1320px){
  .brand .editions{font-size:.875rem;margin-left:4px}
  .brand .editions button{padding-inline:8px}
  .mast .scene-name{font-size:1.02rem;gap:7px;padding-inline:5px}
  .brand>span{font-size:1.17rem}
 }
-@container header (max-width:1032px){
+@container header (max-width:1190px){
  .brand>span{display:none}
  .brand .logo{display:block;width:1.7em;height:1.5em}
  .brand .editions{margin-left:1px}
  .mast .scene-name{font-size:1rem}
  .mast .game-tools{gap:4px}
 }
-@container header (max-width:920px){
+@container header (max-width:982px){
  .brand .editions button{padding-inline:9px}
  .brand .editions button svg{display:none}
  .mast .who span,.standings small{display:none}
@@ -60,13 +67,13 @@ body[data-category="jeux-video"] #details>g.glad{color:#75ffab}
  .mast .scene-name>svg{width:.96rem}
 }
 @media(min-width:676px),(orientation:landscape){
- @container header (max-width:656px){
+ @container header (max-width:753px){
   .brand .editions button span{display:none}
   .brand .editions button svg{display:block;width:1.3rem;height:1.3rem}
   .brand .editions button{padding:4px 10px}
   .mast .standings,.mast .who{padding-inline:7px}
  }
- @container header (max-width:620px){
+ @container header (max-width:651px){
   .brand .logo{display:none}
   .mast .selector .square{width:24px}
   .mast .scene-name{font-size:.87rem}
@@ -92,7 +99,7 @@ body[data-category="jeux-video"] #details>g.glad{color:#75ffab}
  body:not(.immersive) .mast .scene-name>svg{width:1.08rem;height:1.08rem}
  body.immersive .mast .brand{display:none}
 }
-@media(max-width:437px) and (orientation:portrait){
+@media(max-width:584px) and (orientation:portrait){
  .mast .brand .editions button svg{display:none}
  .mast .brand .editions button{padding-inline:9px}
  .mast .game-tools{gap:4px}
@@ -100,20 +107,27 @@ body[data-category="jeux-video"] #details>g.glad{color:#75ffab}
  .mast .game-tools .help{width:30px}
  .mast .game-tools svg{width:18px;height:18px}
 }
-@media(max-width:382px) and (orientation:portrait){
- .mast .brand .logo{width:24px}
- .mast .brand .editions button{padding-inline:8px}
+@media(max-width:474px) and (orientation:portrait){
+ .mast .brand .logo{display:none}
+ .mast .brand .editions button{padding-inline:7px}
+ .mast .brand .editions{font-size:.84rem}
  .mast .game-tools button{padding-inline:6px}
 }
-@media(max-width:361px) and (orientation:portrait){
- .mast .brand .logo{display:none}
+@media(max-width:413px) and (orientation:portrait){
+ .mast .brand .editions{font-size:.8rem;margin-left:0}
+ .mast .brand .editions button{padding-inline:6px}
+ .mast .game-tools .standings svg{display:none}
+ .mast .game-tools .standings{font-size:.85rem}
  body:not(.immersive) .mast .scene-name{font-size:.93rem;gap:5px;padding-inline:0;max-width:calc(100% - 64px)}
  body:not(.immersive) .mast .selector .square{width:32px}
 }
-@media(max-width:329px) and (orientation:portrait){
+@media(max-width:369px) and (orientation:portrait){
  body:not(.immersive) .mast .scene-name{font-size:.86rem}
  .mast .standings svg{display:none}
- .mast .brand .editions button{padding-inline:6px}
+ .mast .brand .editions button{padding-inline:3px}
+ .mast .brand .editions{font-size:.77rem;gap:0}
+ .mast .game-tools .standings{font-size:.81rem;padding-inline:4px}
+ .mast .game-tools{gap:2px}
 }
 .switcher{background:#101116c7;border-color:#ffffff21;margin:6px 0 18px;font-size:.96rem;border-radius:13px}
 .switcher button{padding:9px 16px}
@@ -121,16 +135,17 @@ dialog[data-view=ranking] .switcher{width:100%}
 dialog[data-view=ranking] .switcher button{flex:1}
 dialog[data-view=gallery] .switcher{margin:4px 0 16px}
 dialog[data-view=gallery] .headline{gap:7px}
-.summary-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.summary-pair{display:grid;grid-template-columns:1fr;margin:3px 0 16px}
 .summary-pair>div{
- display:grid;grid-template-columns:auto 1fr;align-items:center;gap:5px 9px;
- border:1px solid #ffffff14;border-radius:10px;padding:11px 12px;font-size:.97rem;color:var(--cinema)
+ display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;
+ border-bottom:1px solid #ffffff15;padding:12px 10px;font-size:1rem;color:var(--cinema)
 }
-.summary-pair>div+div{color:var(--pad)}
-.summary-pair>div span{color:var(--paper);font-weight:680}
-.summary-pair small{font-size:.82rem;color:#cfcfda;display:block;font-weight:500;margin-top:3px}
-.summary-pair b{grid-column:2;font-variant-numeric:tabular-nums}
-@media(min-width:700px){
+.summary-pair>div:nth-child(2){color:var(--pad)}
+.summary-pair>div:nth-child(3){color:var(--tv)}
+.summary-pair>div span{color:var(--paper);font-weight:680;display:flex;align-items:baseline;gap:8px}
+.summary-pair small{font-size:.84rem;color:#cfcfda;font-weight:500;white-space:nowrap}
+.summary-pair b{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(min-width:730px){
  dialog[data-view=gallery] .switcher{float:left}
  dialog[data-view=gallery] .headline{margin:0 0 16px auto;width:fit-content;min-height:54px}
  dialog[data-view=gallery] .headline>strong:last-child{padding-left:12px}
@@ -145,6 +160,38 @@ dialog[data-view=gallery] .headline{gap:7px}
 @media(max-width:355px){
  .switcher button{font-size:.83rem;padding-inline:4px}
  .summary-pair svg{display:none}
- .summary-pair>div{grid-template-columns:1fr}
- .summary-pair b{grid-column:1}
+ .summary-pair>div{grid-template-columns:1fr auto}
+}
+@media(max-width:469px){
+ dialog .switcher svg{display:none}
+ .summary-pair>div span{display:grid;gap:2px}
+}
+@media(max-width:421px){
+ dialog[data-view=ranking] .switcher{display:grid;grid-template-columns:1fr 1fr}
+ dialog[data-view=ranking] .switcher svg{display:block;width:1em}
+}
+@media(min-width:601px){
+ dialog[data-view=ranking] .switcher button{padding-inline:10px}
+}
+@container header (max-width:380px){
+ .mast .selector .square{width:22px}
+}
+@media(max-width:332px) and (orientation:portrait){
+ .mast .brand .editions button{padding-inline:2px}
+ .mast .game-tools .who{padding-inline:4px}
+}
+@media(max-width:319px){
+ body{min-width:0}
+ #tools{column-gap:4px}
+ #tools .view-controls{gap:2px}
+ #tools .view-controls>.square{width:30px;min-width:30px}
+ #tools .zoom #level{width:36px}
+ #tools #shine{min-width:33px;width:33px;padding-inline:0;justify-content:center}
+}
+@media(max-width:319px) and (orientation:portrait){
+ .mast .brand .editions button svg{display:block}
+ .mast .brand .editions button span{display:none}
+ .mast .brand .editions button{padding-inline:8px}
+ .mast .game-tools{gap:2px}
+ .mast .game-tools .who,.mast .game-tools .standings{padding-inline:4px}
 }

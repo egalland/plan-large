@@ -18,7 +18,7 @@
 .standings strong{font-variant-numeric:tabular-nums;font-weight:790}
 .standings small{color:#f3e8bb;font-size:.81rem;font-weight:550;margin-left:-3px}
 .who span{max-width:9ch;overflow:hidden;text-overflow:ellipsis}
-.who.ranked{color:var(--mint);background:#8fffc10a}
+.who{color:var(--mint);background:#8fffc10a}
 .scene-tools{gap:10px;justify-content:flex-start}
 .score{gap:7px;min-height:38px;flex-shrink:0;padding:7px 8px}
 #tools{grid-template-columns:1fr minmax(0,auto) 1fr}
@@ -126,7 +126,7 @@ a.action{display:flex;align-items:center;text-decoration:none;border-radius:12px
  #instruction{font-size:.85rem}
 }
 @media(max-width:920px){
- .who:not(.ranked) span,.standings small,.brand .library,#shineText{display:none}
+ .standings small,.brand .library,#shineText{display:none}
  .who,.standings{padding-inline:8px}
  .scene-tools{gap:5px}
  #tools #shine{width:38px;height:38px;min-height:36px;padding:0;justify-content:center;flex-shrink:0}
@@ -134,11 +134,11 @@ a.action{display:flex;align-items:center;text-decoration:none;border-radius:12px
  .mast .selector{min-width:0}
  #name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
  .mast .scene-name{min-width:0}
- .who.ranked span{max-width:4ch}
+ .who span{max-width:4ch}
 }
 @media(min-width:676px) and (max-width:920px),(max-width:675px) and (orientation:landscape){
  .mast{grid-template-columns:1fr minmax(0,47%) 1fr}
- .who.ranked span{display:none}
+ .who span{display:none}
  .brand>span{font-size:.95rem}
  .game-tools .square{width:31px;height:34px}
  .mast .scene-name{font-size:.9rem;gap:5px}
