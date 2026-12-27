@@ -1,0 +1,100 @@
+import {readFileSync as read, writeFileSync as write,existsSync as exists} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {join,dirname} from 'node:path';
+import assert from 'node:assert/strict';
+import '../lib/engine.js';
+process.chdir(join(dirname(fileURLToPath(import.meta.url)), '..'));
+const dist='public/',ids=["noce","signal","musee","gouter","souper","glace","vague","bal","lune","parc","gare","ouest","foret","cuisine","paris","ville","tokyo","rome","enluminure","envol"];
+const {locate,hit,identify,tokens}=globalThis.PL;
+const exclusions={
+ 'enluminure-dragon':['Eragon'],
+ 'ville-tornade':['Twisters','Twisters 2024'],
+ 'noce-duo':['The Untouchables','Untouchables','Les Incorruptibles'],
+ 'ville-landau':['Intouchables','The Intouchables','Intouchables 2011'],
+ 'musee-plante':['Le Professionnel','Professionnel','Le Professionel','Professionel','le professionnel 1981'],
+ 'gouter-ballons':['Haut','Le haut','La','Low'],
+ 'noce-vent':['Mary Poppins 2','Le Retour de Mary Poppins'],
+ 'signal-dino':['Jurassic World','Le Monde perdu'],
+ 'glace-velo':['La Ch’tite famille'],
+ 'souper-porte':['Doctor Sleep'],
+ 'glace-siege':['Les Bronzés','Les Bronzés 3'],
+ 'glace-bob':['Rocket','Rocketman']
+};
+// Round the hand-drawn paths at the corners, keeping pointed details.
+// Pixel art keeps its staircase edges. Both pointer and glow use these vertices.
+function soften(r){
+ const pairs=[];
+ for(let j=0;j<r.length;j+=2){
+  const n=r.length,x=r[j],y=r[j+1];
+  const ax=r[(j+n-2)%n]-x,ay=r[(j+n-1)%n]-y,bx=r[(j+2)%n]-x,by=r[(j+3)%n]-y;
+  const lenA=Math.hypot(ax,ay),lenB=Math.hypot(bx,by);
+  if(!lenA||!lenB){pairs.push(x,y);continue}
+  const angle=(ax*bx+ay*by)/(lenA*lenB);
+  const reach=Math.min(angle>.48?2.3:angle>-.42?6:10,Math.min(lenA,lenB)*.3);
+  if(angle<-.985||reach<1.6){pairs.push(x,y);continue}
+  for(const t of [0,.333,.667,1]){
+    const a=reach*(1-t)*(1-t)/lenA,b=reach*t*t/lenB;
+    pairs.push(Math.round((x+ax*a+bx*b)*10)/10,Math.round((y+ay*a+by*b)*10)/10);
+  }
+ }
+ return pairs;
+}
+const keys=new Set(),titles=new Set(),vocab=new Map();
+const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/'+id+'.txt')).map(id=>{
+ const webp=read('public/art/'+id+'.webp');
+ const tag=webp.toString('ascii',12,16);
+ const w=tag==='VP8X'?webp.readUIntLE(24,3)+1:webp.readUInt16LE(26)&16383;
+ const h=tag==='VP8X'?webp.readUIntLE(27,3)+1:webp.readUInt16LE(28)&16383;
+ assert(w===1672&&h===941,id+' dimensions '+w+'x'+h);
+ assert(exists('public/vignettes/'+id+'.webp'));
+ const [first,...rest]=read('catalogue/'+id+'.txt','utf8').trim().split(/\r?\n\s*\r?\n/);
+ const [title,style,story,tint,cover]=first.trim().split('|');
+ const films=rest.map((raw,i)=>{
+  const [label,alt,hint,why,choices,...shapes]=raw.trim().split(/\r?\n/).map(x=>x.trim());
+  const [slug,answer,aliases,px,py]=label.split('|');
+  const key=id+'-'+slug;
+  assert(slug&&answer&&aliases&&px&&py&&alt&&hint&&why&&choices&&shapes.length>0,key);
+  assert(!keys.has(key)&&!titles.has(answer),key);
+  keys.add(key);titles.add(answer);
+  const a=choices.split('|');
+  assert(a.length===3&&a.every(Boolean)&&new Set(a).size===3,key+' choix');
+  const paths=shapes.map(line=>{
+    const coords=line.split(/[\s,]+/).map(Number);
+    assert(coords.length%2===0&&coords.length>=6&&coords.every((n,i)=>Number.isInteger(n)&&n>=0&&n<=(i%2?h:w)),key+' vérifie '+line.slice(0,40)+' taille '+coords.length);
+    return ['glace','ville','envol'].includes(id)||process.argv.includes('--raw')?coords:soften(coords);
+  });
+  const val=paths.flat(),x=val.filter((_,i)=>!(i%2)),y=val.filter((_,i)=>i%2);
+  const box=[Math.floor(Math.min(...x)),Math.floor(Math.min(...y)),Math.ceil(Math.max(...x)),Math.ceil(Math.max(...y))];
+  const f={id:key,title:answer,aliases:[...new Set(aliases.split(';'))],subject:alt,hint,why,others:a,anchor:[+px,+py],box,paths};
+  if(exclusions[key])f.reject=exclusions[key];
+  assert(hit(f,...f.anchor),key+' ancre en dehors de la silhouette');
+  for(const entry of tokens(f)){
+    assert(!vocab.has(entry)||vocab.get(entry)===key,key+' alias en double '+entry+' '+vocab.get(entry));
+    vocab.set(entry,key);
+  }
+  return f;
+ });
+ assert.equal(films.length,10,'Dix films dans '+id);
+ for(const f of films){
+  assert(locate(films,...f.anchor)===f,f.id+' superposition');
+  for(const alias of [f.title,...f.aliases])assert(identify(films,alias)===f,f.id+' titre '+alias);
+  for(const a of f.others)assert(identify(films,a)!==f,f.id+' accepte '+a);
+ }
+ const [cx,cy,mag]=cover.split(' ').map(Number);
+ const total=films.reduce((t,f)=>t+f.paths.reduce((p,r)=>p+r.length/2,0),0);
+ console.log(title,w,h,total+' points',films.length+' films');
+ return {id,name:title,style,about:story,color:tint,cover:[cx,cy,mag],w,h,src:'art/'+id+'.webp',films};
+});
+if(!process.argv.includes('--partiel')){
+ assert.equal(all.length,20);
+ assert.equal(titles.size,200);
+ if(!process.argv.includes('--raw')){
+  const visuals=all.map(s=>({...s,films:s.films.map(({id,subject,anchor,box,paths})=>({id,subject,anchor,box,paths}))}));
+  const keys=all.map(({id,films})=>({id,films:films.map(({id,title,aliases,hint,why,others,reject})=>({id,title,aliases,hint,why,others,reject}))}));
+  write(dist+'engine.js',read('lib/engine.js'));
+  write(dist+'films.js','globalThis.PL_SCENES='+JSON.stringify(visuals)+';\n');
+  write('lib/titres.json',JSON.stringify(keys)+'\n');
+  write('tests/data.json',JSON.stringify(all));
+ }
+}
+export {all as scenes};

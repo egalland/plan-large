@@ -1,0 +1,93 @@
+Le souper des ombres|Gravure à l’encre|Au premier coup de tonnerre, la table décolle. Le vin se renverse, les oiseaux entrent et le parquet s’ouvre sous les invités.|#ff8065|52 27 2.45
+
+eclair|Frankenstein|Frankenstein 1931;Le monstre de Frankenstein;La créature de Frankenstein;Frankenstein de James Whale;Frankenstien|95|141
+Le serveur au cou boulonné frappé par la foudre
+Un savant rassemble des morceaux de corps. Un orage lui permet de tester sa théorie.
+Les boulons du serveur et l’éclair évoquent la créature que le docteur de James Whale ramène à la vie en 1931.
+Docteur Jekyll et M. Hyde|Le Golem|Re-Animator
+0,303 16,274 22,237 37,216 86,197 78,189 79,178 65,175 49,173 31,149 25,130 31,107 43,94 69,83 91,87 101,104 121,110 132,122 132,143 144,161 153,164 151,157 160,155 163,168 176,182 215,190 233,203 252,238 270,271 277,240 290,215 304,202 319,196 344,201 356,214 345,220 330,214 316,227 292,247 271,290 279,316 275,347 239,354 216,382 211,410 196,400 157,415 120,427 77,420 76,396 57,405 37,403 33,426 16,430 20,378 7,338 0,353
+150,150 153,122 124,101 66,75 43,67 33,45 10,34 34,40 46,59 83,68 148,99 160,93 187,70 193,34 167,32 185,0 197,0 183,25 204,31 197,69 225,61 178,104 161,120
+
+vol|Les Oiseaux|Oiseaux;The Birds;Les oiseaux d Hitchcock;Les oiseaux de Alfred Hitchcock;Les oiseaux de Hitchcock;The Birds Hitchcock|362|94
+La nuée noire devant le vitrail de gauche
+Dans une petite ville de la côte californienne, le ciel devient dangereux.
+Les corbeaux franchissent le vitrail comme les oiseaux qui sèment la panique à Bodega Bay dans le film d’Hitchcock.
+Psychose|The Crow|Les Corbeaux
+290,0 318,23 346,38 359,72 389,77 415,101 393,96 389,104 360,110 345,131 342,114 309,124 302,105 336,92 310,71 316,65 297,51 300,35
+239,59 277,75 302,62 319,72 303,73 291,97 262,123 269,93 246,84
+228,118 261,139 294,119 272,147 278,155 251,167 258,148 231,134
+244,207 280,164 312,139 337,133 357,143 336,145 337,184 320,194 311,182 280,197 285,183
+352,196 382,191 367,148 396,183 411,165 425,167 425,191 411,218 397,231 393,215 373,212
+404,42 459,86 505,76 476,97 449,109 448,99 422,87
+427,115 457,127 484,109 474,130 475,159 462,141 445,137
+
+priere|L’Exorciste|Exorciste;The Exorcist;L’Exorciste 1973;Exorcist;L exorcist;L'exorciste de Friedkin|770|139
+La femme en lévitation et la croix brandie
+Deux prêtres tentent de faire sortir un intrus du corps d’une jeune fille.
+Le prêtre reconnaît le signe de la possession quand la convive s’élève au-dessus de la table, comme Regan au-dessus de son lit.
+Poltergeist|Conjuring|La Malédiction
+566,61 586,61 572,35 587,52 580,25 594,45 593,24 596,42 603,34 599,54 613,77 654,96 673,94 689,108 715,119 731,120 699,101 656,88 633,47 638,24 666,10 688,18 682,50 698,59 732,27 747,31 740,50 780,33 799,47 792,55 815,75 820,91 799,103 795,130 826,130 859,151 903,173 934,181 931,201 900,196 936,210 1005,263 995,309 982,316 1006,321 1017,348 993,366 974,341 941,363 917,384 890,379 875,353 863,336 821,318 793,294 769,288 717,292 699,272 682,242 644,212 596,220 570,205 546,182 512,175 500,197 506,168 536,142 555,152 572,176 599,182 639,187 669,175 690,193 740,222 790,224 762,195 717,155 683,170 641,171 620,160 620,138 566,148 578,111 629,97 601,76
+843,41 875,32 866,9 879,6 884,28 910,22 914,34 885,42 896,84 901,95 898,132 891,133 882,90 875,45 845,56
+
+ailes|Dracula|Bram Stoker's Dracula;Dracula de Bram Stoker;Le comte Dracula;Dracula de Coppola;Dracula 1992;Dracula de Francis Ford Coppola|1264|159
+L’homme à la cape qui se change en chauves-souris
+Un comte de Transylvanie met le cap sur l’Angleterre.
+La cape du convive se défait en chauves-souris. Ce mode de déplacement est l’une des spécialités du comte imaginé par Bram Stoker.
+Entretien avec un vampire|Vampire, vous avez dit vampire ?|Une nuit en enfer
+1153,268 1184,226 1199,198 1174,212 1158,196 1168,169 1210,143 1243,136 1230,116 1245,116 1242,103 1264,91 1272,81 1293,86 1307,108 1296,127 1326,127 1340,149 1354,174 1334,188 1379,198 1399,165 1422,153 1444,159 1411,179 1441,183 1465,200 1462,221 1446,196 1401,196 1449,221 1445,238 1430,221 1426,266 1410,240 1395,231 1378,267 1348,282 1325,279 1308,301 1261,301 1252,267 1231,252 1195,261 1170,283
+1326,79 1347,69 1370,78 1359,79 1348,87 1341,79
+1327,128 1347,122 1365,126 1355,131 1347,141 1340,130
+1341,101 1359,98 1374,105 1364,104 1356,116 1349,106
+1367,96 1389,86 1414,96 1393,97 1389,105 1381,96
+1395,82 1419,74 1436,87 1420,87 1417,94 1408,84
+1417,70 1442,58 1462,67 1447,68 1441,79 1434,70
+1448,53 1467,40 1499,49 1486,53 1475,62 1465,51
+1492,8 1514,6 1536,15 1521,14 1511,25 1508,16
+1464,89 1482,79 1502,97 1486,89 1476,95 1476,89
+
+porte|Shining|The Shining;Le Shining;Shinning;Shining l'enfant lumière;L'enfant lumière;Shining de Kubrick;The Shining 1980|1538|316
+Le convive à la hache et le tricycle
+Un écrivain s’installe avec sa famille dans un hôtel fermé pour l’hiver.
+Le tricycle de Danny et la hache qui fend la porte se croisent ici dans la même salle. Tous deux viennent de l’hôtel Overlook.
+Misery|Massacre à la tronçonneuse|Fenêtre secrète
+1485,412 1481,369 1472,334 1465,324 1476,296 1506,284 1490,268 1498,250 1524,242 1542,249 1557,267 1547,289 1530,294 1570,285 1598,270 1609,269 1627,225 1623,221 1632,207 1660,217 1657,241 1636,229 1616,275 1620,282 1607,298 1590,348 1570,356 1550,335 1552,369 1589,414 1611,456 1621,498 1603,528 1596,476 1563,451 1541,448 1535,469 1512,509 1498,568 1473,577 1473,495 1494,455 1488,430
+1511,451 1520,449 1541,468 1588,459 1595,467 1547,477 1541,486 1595,495 1603,508 1588,508 1617,533 1637,532 1646,553 1635,573 1616,579 1607,558 1552,557 1539,578 1514,578 1497,564 1495,536 1516,508 1535,503 1539,475 1513,457
+
+vide|L’Homme invisible|Homme invisible;The Invisible Man;Invisible man;L homme invisible 1933;The Invisible Man 1933;L'homme invisible de James Whale|297|477
+Le smoking vide aux lunettes suspendues
+Le Dr Griffin a réussi à faire disparaître son corps. Il a oublié de prévoir le chemin du retour.
+Seuls ses vêtements et ses lunettes trahissent la présence du docteur. L’ouverture du col donne directement sur le décor.
+Hollow Man|La Mouche|L’Homme qui rétrécit
+70,446 88,427 110,431 149,452 177,422 199,418 216,429 209,456 240,480 220,425 234,397 269,391 298,401 304,423 337,433 363,461 377,433 396,425 425,436 448,480 453,514 440,536 415,517 379,519 374,494 337,544 317,564 310,598 251,570 227,549 193,563 163,578 136,547 140,522 130,493 162,459 135,456 94,435
+221,379 240,365 246,358 259,355 267,362 274,361 284,354 295,361 296,374 285,382 275,377 273,369 264,369 259,378 249,379 241,370 224,383
+
+sang|Carrie au bal du diable|Carrie;Carrie au bal;Carrie 1976;Carrie de Brian de Palma;Carrie la vengeance;Carrie White|99|665
+La reine de la fête arrosée de rouge
+Au bal de fin d’année, une lycéenne découvre ce que cache son élection.
+Le seau bascule sur la jeune reine couronnée. Dans le film de Brian De Palma, cette farce déclenche une terrible vengeance.
+Scream|Bal de l’horreur|Suspiria
+0,489 22,459 57,447 83,457 119,484 130,509 122,544 166,592 184,639 208,678 228,703 248,699 276,712 254,658 225,649 229,646 249,650 239,613 249,621 258,635 254,607 262,606 268,633 271,608 279,625 278,640 292,622 287,644 276,672 307,713 332,747 331,768 311,775 273,765 252,753 248,800 281,814 335,815 380,836 398,851 443,849 470,866 492,909 526,941 46,941 64,902 121,883 147,840 127,819 93,868 65,889 50,872 43,835 50,794 16,779 30,720 11,699 23,659 18,636 43,600 66,589 102,587 61,567 33,579 13,556
+9,619 20,589 23,614 40,594 36,623 67,587 58,615 25,642
+
+taille|Edward aux mains d’argent|Edward;Edward Scissorhands;Edouard;Édouard aux mains d’argent;Edward aux mains d’argent;Edward mains d'argent;Edouard aux mains d argent;Edward au main d argent;Edward aux mains de ciseaux;Edward ciseaux;Edward aux mains d argent de Tim Burton|426|589
+L’artiste qui cisaille un cygne de feuillage
+Un inventeur meurt avant d’avoir terminé les mains de sa créature.
+Le jardinier taille un cygne en quelques coups de lames. Dans le film de Tim Burton, le jeune homme devient ainsi la coqueluche de tout le quartier.
+Big Fish|Sweeney Todd|Beetlejuice
+314,636 324,595 339,546 366,526 401,522 428,536 447,565 461,605 440,614 445,633 471,623 514,600 606,546 531,603 610,597 514,625 505,648 551,681 577,692 594,673 610,646 625,646 629,675 615,697 620,731 594,762 631,764 673,804 696,915 674,941 560,941 561,912 508,899 477,853 438,838 389,828 357,807 337,749 321,715 308,673 355,641
+616,541 630,512 651,494 676,506 688,534 664,566 695,551 759,529 775,539 745,582 790,580 754,610 712,625 739,631 746,663 706,682 739,701 731,717 669,731 665,714 679,695 638,686 620,656 654,623 626,612 619,571 654,529 646,517
+
+crocs|Le Loup-garou de Londres|Loup garou de Londres;Loup garou;Le loup-garou;An American Werewolf in London;American Werewolf in London;Un loup garou américain à Londres;Loup garou américain;Le loup garou de John Landis|1287|368
+Le dîneur qui se couvre de fourrure
+Deux jeunes Américains s’écartent du chemin dans la lande anglaise. La pleine lune fera le reste.
+Le museau, les griffes et le costume encore humain évoquent la transformation qui a valu un Oscar au maquilleur Rick Baker.
+La Mouche|Wolfman|La Féline
+1206,333 1238,329 1280,308 1278,319 1338,314 1324,332 1388,356 1367,364 1428,381 1472,410 1485,442 1472,463 1442,479 1413,482 1395,466 1383,477 1366,482 1360,459 1342,476 1344,449 1323,465 1325,437 1350,426 1336,407 1320,427 1317,467 1330,486 1367,488 1434,521 1461,568 1402,549 1369,555 1314,578 1297,546 1273,538 1278,510 1247,480 1233,454 1194,461 1215,433 1184,460 1192,428 1170,443 1184,416 1209,406 1236,425 1251,433 1240,412 1222,412 1246,386 1230,361 1208,355
+
+cuillere|Get Out|Getout;Get Out de Jordan Peele;Fuis;Get out 2017|930|782
+La femme à la tasse et l’homme aspiré par le parquet
+Un jeune photographe rencontre sa belle-famille. Sa belle-mère lui propose une séance d’hypnose.
+Le tintement d’une cuillère contre de la porcelaine suffit à envoyer le photographe de Jordan Peele dans le gouffre.
+Us|Nope|Midsommar
+676,941 727,883 748,825 775,768 832,733 880,732 874,714 846,709 814,663 823,615 853,585 897,565 945,574 975,597 982,648 979,705 957,722 964,754 1009,765 1034,779 1054,821 1077,853 1073,878 1103,904 1128,941
+1112,726 1127,715 1155,723 1160,684 1189,642 1214,635 1247,651 1281,703 1314,657 1289,651 1262,634 1236,606 1230,585 1201,563 1228,563 1213,530 1234,550 1226,520 1240,545 1239,515 1248,547 1254,525 1258,563 1271,590 1318,601 1373,619 1366,598 1380,565 1403,555 1436,563 1456,589 1444,619 1429,628 1470,637 1527,666 1518,651 1544,655 1553,624 1559,648 1578,632 1566,654 1594,638 1574,660 1597,653 1578,667 1598,678 1571,675 1542,695 1520,715 1471,707 1445,694 1406,730 1361,787 1290,807 1259,897 1203,878 1254,791 1263,736 1225,695 1174,790 1155,792

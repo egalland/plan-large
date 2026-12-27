@@ -1,0 +1,88 @@
+L’éclipse du grand fleuve|Jungle naïve du Douanier Rousseau|Une ombre passe sur les marches du temple. Au premier craquement du pont, toute la jungle se jette dans le fleuve.|#a9d77c|43 46 1.65
+
+eclipse|Apocalypto|Apocalipto;Apocalypto de Mel Gibson;Apocalipto de Mel Gibson;Apocalypto 2006;Apocalypto Mel Gibson|230|136
+L’éclipse au-dessus des marches du temple
+Un jeune chasseur maya est fait prisonnier. Une éclipse lui sauve la vie.
+Le soleil disparaît en plein sacrifice au sommet de la pyramide.
+La Cité perdue de Z|1492, Christophe Colomb|La Forêt d’émeraude
+69,191 96,150 132,118 160,105 159,71 191,53 255,61 255,118 260,98 278,106 266,79 269,61 269,38 279,21 296,12 317,8 338,16 351,32 356,53 351,75 336,90 305,98 292,130 303,141 306,123 318,121 323,103 335,100 339,118 334,128 338,150 346,145 364,172 374,167 384,184 402,195 405,207 367,214 367,238 324,232 299,216 264,213 239,207 213,202 191,212 145,196 135,175 107,188
+
+gorille|King Kong|Kingkong;Kong;King Kong 1933;King Kong 1976;King Kong 2005;King Kong de Peter Jackson;King Kong de 1933;King Kong de 1976;King Kong de 2005;King Kong de Jackson;King Kong de Merian C Cooper|790|143
+Le gorille qui tente d’attraper le biplan
+Une équipe de cinéma ramène un singe géant à New York.
+Le biplan évoque le dernier combat du géant, tout en haut de l’Empire State Building.
+La Planète des singes|Rampage|Gorilles dans la brume
+584,219 602,182 628,167 652,157 683,128 715,115 727,85 744,69 783,57 812,60 822,75 842,85 849,100 836,94 827,104 837,119 850,111 854,122 870,111 885,121 906,110 930,82 957,64 947,38 956,23 965,22 970,42 984,14 1004,5 1013,13 995,38 1019,18 1031,17 1034,27 1013,47 1032,39 1046,42 1049,54 1025,54 1013,77 1003,91 987,95 963,143 940,163 909,178 878,178 854,211 850,235 833,216 831,198 795,198 755,218 744,236 690,250 678,224 658,220 615,240 591,235
+1054,54 1075,42 1110,32 1174,7 1196,7 1194,13 1176,22 1186,41 1200,40 1193,48 1176,54 1185,66 1177,66 1168,59 1169,72 1159,74 1156,59 1080,78 1089,68 1074,70 1068,56
+
+rails|Le Pont de la rivière Kwaï|Le pont de la rivière Kwai;Le pont sur la rivière Kwaï;Le pont de la rivière Kwai 1957;Le pont de la rivière Kwai de David Lean;Le pont de la riviere Kwaii;Le pont de Kwai;Le pont du Kwai;Le pont sur le Kwai;Pont rivière Kwai;The Bridge on the River Kwai;Bridge over the River Kwai;Bridge on River Kwai;River Kwai;LPDLRK;TBOTRK|410|289
+Le pont en bois qui cède au passage du train
+Un colonel britannique prisonnier dirige les travaux de ses geôliers.
+Le pont qu’un bataillon a construit avec fierté doit sauter au passage d’un train.
+Le Train|Les Canons de Navarone|La Grande Évasion
+75,328 166,311 168,253 194,243 343,243 358,254 351,278 380,277 377,256 414,246 435,250 444,267 512,266 516,240 537,240 536,265 548,255 560,277 556,305 576,311 601,341 600,345 655,360 653,383 611,378 612,528 592,528 585,459 579,397 544,426 577,474 570,481 538,447 521,450 534,523 524,524 508,465 476,522 460,517 490,448 478,417 452,380 419,365 436,418 425,422 386,353 351,402 362,540 314,542 308,426 275,497 262,496 307,403 244,408 235,400 245,500 228,499 214,412 178,408 174,399 204,394 153,350 153,408 139,402 134,348 107,409 87,410 86,345 74,343
+166,337 203,380 204,336
+231,337 235,380 267,337
+282,344 246,392 315,391
+296,338 313,367 317,338
+347,338 351,391 376,341
+465,359 503,407 524,368
+546,373 519,408 570,374
+
+cargo|Fitzcarraldo|Fitzcaraldo;Fitzcarraldo 1982;Fitzcarraldo de Werner Herzog;Fitzcarraldo Herzog;Fitz Carraldo;Fitzcarraldo avec Klaus Kinski|1508|169
+Le bateau à vapeur que des hommes hissent sur la colline
+Pour financer son opéra en Amazonie, un rêveur veut franchir une montagne en bateau.
+Les hommes de Fitzcarraldo tirent le navire sur des rondins entre deux rivières.
+Aguirre, la colère de Dieu|Mission|African Queen
+1072,337 1092,313 1104,285 1115,282 1129,261 1143,256 1150,274 1170,266 1188,236 1203,238 1206,253 1226,246 1247,218 1257,218 1264,234 1297,216 1303,219 1359,196 1411,168 1409,149 1461,130 1491,124 1498,67 1520,68 1512,120 1524,117 1532,72 1550,75 1543,107 1573,104 1617,111 1648,128 1644,145 1649,180 1630,207 1601,224 1672,207 1672,231 1604,239 1601,263 1575,257 1542,275 1519,266 1480,286 1461,283 1422,301 1417,325 1395,323 1366,302 1318,310 1292,320 1268,317 1249,318 1235,302 1174,315 1113,348
+1207,264 1233,257 1203,289 1191,292
+1263,247 1273,243 1249,272
+1299,255 1320,245 1336,239 1316,268 1300,281
+1118,298 1136,304 1145,311 1174,273 1154,283
+1320,217 1409,175 1404,199 1391,216 1368,228 1362,215 1357,217 1331,238 1309,245 1298,236
+
+liane|Tarzan|Tarzan l'homme singe;Tarzan roi de la jungle;Tarzan seigneur de la jungle;Tarzan lord of the jungle;Tarzan 1999;Tarzan 2016;Tarzan 1932;La légende de Tarzan;The Legend of Tarzan;Tarzan the Ape Man;Greystoke;Greystoke la légende de Tarzan;Greystoke la légende de Tarzan seigneur des singes;Tarzan de Disney;Tarzan Disney|758|408
+Le voyageur suspendu à une liane
+Élevé par les grands singes, il se déplace de branche en branche.
+L’explorateur s’élance comme le héros des romans d’Edgar Rice Burroughs.
+Indiana Jones et le Temple maudit|Jungle Cruise|Le Livre de la jungle
+616,524 631,503 679,469 711,458 727,445 717,438 695,425 680,437 629,473 616,471 617,458 644,439 662,404 679,394 709,393 692,373 665,376 674,357 704,360 724,369 746,389 733,355 728,333 718,311 679,308 641,299 604,279 576,244 568,198 570,158 573,131 582,111 590,111 580,148 578,194 588,242 609,270 648,290 688,299 709,300 721,293 733,298 735,315 750,339 761,344 771,359 796,377 802,361 826,354 845,364 846,377 839,381 828,401 821,405 838,433 852,443 878,472 900,473 901,479 889,483 901,503 899,505 891,497 895,509 887,502 881,492 879,504 873,495 870,483 831,457 802,429 763,439 768,459 752,479 733,476 700,492 665,500 647,514 623,531
+
+serpent|Anaconda|Anaconda le prédateur;Anaconda 1997;Anaconda de Luis Llosa;Anaconda avec Jennifer Lopez;Anaconda le film;Anaconda 1;Anaconda le predateur 1997;Anaconda le serpent géant|1209|473
+Le serpent enroulé autour de la barque
+Une équipe de documentaristes remonte l’Amazone avec un chasseur de serpents.
+Le reptile géant transforme les passagers en proies.
+Lake Placid|En eaux troubles|Crawl
+1000,521 1014,489 1035,466 1044,421 1080,377 1123,365 1166,354 1196,360 1212,372 1241,348 1282,332 1321,330 1359,344 1387,360 1406,371 1433,399 1421,410 1400,402 1392,434 1372,438 1361,412 1341,390 1314,383 1287,395 1272,419 1271,453 1342,490 1315,458 1305,437 1286,426 1294,414 1303,426 1321,446 1333,456 1343,433 1364,435 1373,463 1398,485 1404,452 1430,427 1461,419 1480,401 1496,394 1513,410 1514,428 1547,405 1556,420 1560,456 1553,490 1543,508 1554,532 1547,542 1526,530 1514,549 1446,555 1393,550 1302,561 1269,553 1246,533 1214,541 1151,563 1117,539 1096,491 1085,514 1080,549 1044,559 1020,554 1010,530
+
+des|Jumanji|Jumanji 1;Jumanji 1995;Jumanji de Joe Johnston;Jumanji avec Robin Williams;Le premier Jumanji;Jumanji original;Jumanji le jeu;Jumanji le premier;Jumanji de 1995|265|669
+Le rhinocéros qui jaillit d’un plateau de jeu
+Deux enfants libèrent un homme prisonnier d’un jeu depuis vingt-six ans.
+La partie ne s’arrête pas. Chaque lancer de dés déchaîne un nouveau péril.
+Zathura, une aventure spatiale|La Nuit au musée|L’Indien du placard
+0,512 14,500 248,547 267,578 287,576 288,567 311,581 340,598 350,574 365,582 364,616 371,645 395,608 396,632 388,659 405,650 424,621 421,662 408,696 400,722 382,729 359,724 343,711 347,761 334,775 384,808 431,838 454,832 498,838 498,874 318,908 335,941 0,941
+377,799 382,771 414,724 429,705 446,704 496,728 506,743 486,800 470,819 456,828 412,819 388,809
+511,795 529,773 561,748 578,746 602,766 629,805 636,824 623,843 588,860 548,866 535,857 524,835
+
+panthere|Le Livre de la jungle|Livre de la jungle;Le livre de la jungle 1967;Le livre de la jungle 2016;Le livre de la jungle Disney;Le livre de la jungle de Disney;The Jungle Book;Jungle Book;Mowgli;Mowgli et Baloo;Baloo et Mowgli;LLDLJ;TJB;Le livre de la jungle de Kipling;Le livre de la jungle de Rudyard Kipling;Rudyard Kipling's The Jungle Book|634|602
+Le garçon entre l’ours et la panthère noire
+Un ours et une panthère protègent un petit d’homme des griffes d’un tigre.
+Baloo voudrait le garder. Bagheera préfère le ramener au village.
+Tarzan|Frère des ours|L’Ours
+434,618 454,587 471,577 507,576 505,551 524,541 543,544 546,563 534,584 552,597 577,570 607,557 653,548 663,541 674,548 702,551 717,544 727,554 726,565 731,593 717,606 718,620 706,624 719,686 711,715 684,721 672,681 659,656 667,673 669,692 652,703 627,687 603,681 568,693 533,692 519,673 497,699 508,718 485,715 469,698 497,661 481,657 460,683 439,672 445,661 458,662 472,616 488,608 484,593 460,602 445,626
+722,682 720,656 734,627 747,610 749,595 766,585 786,584 802,594 810,607 798,605 781,593 764,594 753,611 786,608 817,616 835,625 842,619 853,628 876,629 872,638 878,656 871,666 858,677 846,667 848,690 851,704 842,718 818,683 791,673 808,702 805,720 789,716 758,675 748,698 742,686
+
+lame|Crocodile Dundee|Crocodile Dundee 1;Crocodile Dundee 1986;Crocodile Dundie;Crocodile Dundy;Crocodile Dandee;Crocodile Dundee avec Paul Hogan;Crocodile Dundee de Peter Faiman|919|724
+L’homme au chapeau face au crocodile
+Un chasseur australien découvre New York en compagnie d’une journaliste.
+Son énorme couteau suffit à décourager un agresseur qui le menace d’une petite lame.
+À la poursuite du diamant vert|Lake Placid|Les Aventuriers du bout du monde
+716,878 733,847 756,823 783,786 782,777 807,745 827,746 853,706 879,680 900,672 922,675 911,664 910,654 931,652 936,636 960,634 976,641 982,659 1003,667 999,675 981,678 972,706 960,705 992,741 1165,684 1149,707 1120,731 1063,749 988,763 965,775 922,776 977,795 999,824 1018,870 974,878 956,837 944,839 937,828 882,823 848,808 793,845 753,876
+1076,794 1081,764 1085,779 1097,770 1096,782 1114,785 1126,775 1120,790 1142,790 1155,781 1151,796 1171,799 1181,777 1172,751 1158,757 1160,741 1149,748 1153,729 1136,735 1146,716 1162,705 1179,708 1200,730 1243,750 1263,752 1279,774 1309,794 1355,827 1394,838 1387,854 1364,865 1181,868 1148,848 1126,826 1085,809
+
+gemme|À la poursuite du diamant vert|La poursuite du diamant vert;A la recherche du diamant vert;Le diamant vert;Poursuite diamant vert;À la poursuite du diamant vert 1984;À la poursuite du diamant vert de Robert Zemeckis;Romancing the Stone;Romancing Stone;ALPDDV|1444|687
+La femme en rouge brandissant une émeraude
+Une romancière part en Colombie pour sauver sa sœur kidnappée.
+Une carte au trésor entraîne Joan Wilder et Jack Colton sur la piste d’une émeraude.
+Le Diamant du Nil|Le Secret de la cité perdue|La Momie
+1231,597 1247,581 1289,578 1307,596 1286,621 1290,631 1326,655 1359,667 1391,659 1385,650 1371,648 1374,629 1388,603 1406,595 1432,608 1445,618 1461,628 1462,659 1445,660 1463,667 1493,711 1530,724 1552,750 1550,785 1532,818 1573,820 1589,811 1611,818 1621,839 1605,835 1613,859 1607,869 1590,869 1597,855 1580,844 1541,849 1508,861 1497,876 1459,870 1448,859 1443,829 1451,806 1427,813 1413,849 1424,875 1416,874 1410,865 1409,878 1402,878 1399,864 1386,876 1381,870 1397,853 1399,833 1370,829 1351,815 1356,791 1370,778 1413,751 1395,729 1375,698 1339,702 1319,694 1313,677 1281,641 1267,638 1247,618 1253,617

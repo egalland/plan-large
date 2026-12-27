@@ -1,0 +1,77 @@
+Le goûter des géants|Pâte à modeler|Un haricot pousse sous la nappe et fend la table en deux. Les invités s’entraident pour échapper au torrent de thé brûlant.|#f9b555|52 36 2.25
+
+tresse|Raiponce|Tangled;Rapunzel;Raiponce 2010;Raiponse;Princesse Raiponce|425|213
+La longue tresse qui sert de corde aux invités
+Depuis une tour sans escalier, une jeune femme regarde chaque année des lanternes monter vers le ciel.
+Un très long escalier de cheveux relie la fenêtre au sol. Ici, c’est la grand-mère qui prête sa tresse aux invités.
+Rebelle|La Princesse et la Grenouille|La Belle au bois dormant
+115,103 130,80 156,69 145,40 169,28 205,21 230,39 233,69 211,89 184,94 221,104 256,140 302,180 346,192 365,188 339,174 343,150 365,141 365,115 384,105 422,122 389,119 383,135 411,138 424,155 422,175 442,170 450,151 465,153 479,171 469,200 486,210 497,200 493,180 514,166 548,174 565,143 582,147 564,162 580,155 600,177 583,172 567,197 548,210 573,217 586,205 601,220 619,209 636,214 641,231 627,230 622,221 597,246 568,272 601,282 608,306 595,306 587,290 561,290 536,298 509,269 501,239 473,244 442,251 458,277 475,264 482,278 459,305 435,273 414,256 397,226 400,211 376,219 351,210 321,217 284,208 252,181 223,150 190,124 166,114
+
+haricot|Jack le chasseur de géants|Jack et le haricot magique;Jack and the Beanstalk;Jack the Giant Slayer;Jacques et le haricot magique;Le haricot magique;Jack le tueur de géants;Jack et les géants;Jack chasseur de géant;Jack et la plante magique;Jack et le haricot géant|795|166
+Le garçon et la vache perchés dans la tige géante
+Quelques graines achetées contre une vache ouvrent un chemin vers un royaume dans les nuages.
+Le garçon grimpe à l’assaut du ciel. La vache qui aurait dû être échangée contre les graines est restée du voyage.
+Le Bon Gros Géant|Le Monde de Narnia|Les Voyages de Gulliver
+663,281 682,265 687,231 731,188 735,157 742,123 755,98 770,94 758,110 747,150 772,138 779,117 803,108 826,116 835,136 823,156 808,177 839,166 870,154 886,138 889,145 910,137 894,153 912,159 895,158 903,173 878,167 842,184 806,193 783,223 800,235 788,253 776,280 746,276 756,249 727,245 694,271 699,297 694,307 668,299
+951,111 971,99 965,76 976,67 993,82 1011,74 1028,88 1049,70 1066,78 1050,101 1071,105 1077,87 1099,88 1107,109 1121,146 1122,179 1142,189 1159,221 1158,235 1145,238 1136,220 1126,216 1122,232 1116,226 1114,200 1084,192 1062,180 1042,214 1025,208 1025,190 1041,164 1015,165 1007,181 997,175 998,156 979,154 966,164 954,155 961,131
+
+ballons|Là-haut|La Haut;Lahaut;Up;Là-haut de Pixar;Up Pixar;La haut Pixar;Là-haut 2009|1344|148
+La maison qui monte au bout des ficelles
+Pour rejoindre les chutes du Paradis, un veuf décide d’emporter toute sa maison.
+La petite maison prend son envol grâce à des centaines de ballons, comme celle de Carl au départ de sa grande aventure.
+La Maison volante|Le Château ambulant|Le Voyage d’Arlo
+1261,189 1266,137 1261,133 1301,94 1334,100 1340,79 1355,75 1351,96 1388,91 1375,53 1356,59 1348,37 1351,27 1337,11 1341,0 1560,0 1549,36 1530,48 1525,72 1493,76 1475,91 1452,87 1455,74 1397,103 1423,163 1418,172 1409,167 1393,206 1362,216 1319,209
+
+pain|Hansel et Gretel|Hansel & Gretel;Hansel Gretel;Hänsel und Gretel;Hansel and Gretel;Hansel et Gretel chasseurs de sorcières;Hansel and Gretel Witch Hunters;Hansel Gretel Witch Hunters;Gretel et Hansel;Gretel and Hansel;Hansel et Gretel witch hunters|1520|223
+Les enfants qui dévorent le toit en biscuit
+Un frère et une sœur perdus dans les bois trouvent un abri qui se mange.
+La maison est en pain d’épices. Son occupante a prévu un drôle de menu pour les enfants qui viennent grignoter son toit.
+Charlie et la Chocolaterie|La Forêt enchantée|Le Petit Poucet
+1355,375 1414,285 1437,262 1428,235 1432,215 1459,218 1452,181 1468,160 1495,153 1532,178 1540,212 1540,185 1570,167 1609,171 1644,218 1628,229 1653,235 1672,243 1672,516 1630,515 1628,447 1604,442 1588,428 1565,403 1556,376 1537,377 1513,386 1487,403 1460,401 1436,405 1425,424 1395,419 1389,453 1375,454 1392,385 1367,390
+
+rose|La Belle et la Bête|Belle et la bête;Beauty and the Beast;Beauty & the beast;La belle la bete;Belle Bete;La belle et la bete 1991;La belle et la bete 2017;La belle et la bete de Cocteau|340|307
+Le couple qui préserve la rose sous la cloche
+Les pétales sont comptés. Quand le dernier tombera, le sortilège deviendra définitif.
+Malgré la catastrophe, le couple sauve la rose enchantée dont dépend l’avenir des habitants du château.
+Le Bossu de Notre-Dame|Peau d’âne|Le Fantôme de l’Opéra
+76,457 79,420 112,400 113,359 155,319 193,304 223,311 247,273 241,248 265,253 281,236 312,234 327,224 341,243 372,249 403,283 410,307 451,308 476,327 501,352 515,375 541,404 538,438 558,436 585,469 600,482 573,493 524,474 483,494 444,478 412,498 366,497 329,499 293,516 279,502 201,502 181,454 129,453 105,466 87,468
+
+montre|Alice au pays des merveilles|Alice;Alice in Wonderland;Alice aux pays des merveille;Alice aux pays des merveilles;Alice le pays des merveilles;Alice au pays des merveille;Alice in wonderland 1951;Alice au pays des merveilles de Tim Burton|976|390
+Le lapin qui bondit hors de la théière avec sa montre
+Il est en retard. La fillette qui se lance derrière lui va changer plusieurs fois de taille.
+Le Lapin blanc entraîne la fillette dans un terrier. Le thé renversé et les cartes rappellent les autres rencontres qu’elle y fera.
+Pierre Lapin|Le Magicien d’Oz|Les Cinq Légendes
+859,459 884,439 932,415 916,406 886,410 891,397 923,392 932,383 968,386 972,370 1003,356 977,337 925,322 917,308 953,310 988,329 1007,335 1027,351 1032,373 1055,362 1064,371 1057,384 1019,404 999,443 977,452 960,471 923,490 898,510 890,503 903,480 943,453 891,458 864,472
+1032,305 1036,294 1048,292 1058,302 1054,313 1076,310 1094,323 1102,343 1097,361 1084,372 1069,375 1048,365 1040,345 1045,321
+908,352 936,338 964,337 992,350 954,363 920,359
+
+souris|Cendrillon|Cinderella;Cendrillon 1950;Cendrillon 2015;Cendrillon Disney;Cendrillon et la chaussure de verre|1528|474
+Le carrosse-citrouille et ses deux cochers minuscules
+À minuit, la magie expire. Un soulier de verre restera sur les marches.
+Deux souris tirent une citrouille transformée en carrosse. Le soulier de verre attend déjà sur la nappe.
+La Princesse au petit pois|La Belle au bois dormant|Le Chat botté
+1170,501 1175,490 1204,483 1203,472 1182,455 1194,442 1211,443 1223,431 1245,434 1257,451 1248,463 1269,483 1291,477 1261,450 1275,439 1294,440 1313,428 1332,435 1335,451 1325,463 1344,474 1364,473 1397,475 1400,432 1422,426 1424,452 1439,411 1451,432 1470,411 1491,408 1514,393 1543,380 1559,397 1554,411 1585,438 1593,470 1604,449 1624,457 1604,500 1590,512 1614,527 1632,554 1615,557 1604,578 1586,591 1556,586 1537,565 1533,549 1491,544 1458,539 1438,544 1412,533 1373,522 1357,520 1374,543 1364,549 1335,520 1311,526 1319,537 1294,539 1283,517 1265,509 1281,533 1273,538 1243,522 1228,536 1213,534 1216,523 1204,504 1175,505
+1432,580 1447,570 1465,570 1502,546 1511,548 1503,570 1496,597 1488,596 1490,578 1461,590 1437,586
+
+nez|Pinocchio|Pinochio;Pinnochio;Pinoccio;Pinocchio 1940;Pinocchio de Guillermo del Toro;Guillermo del Toro's Pinocchio|139|610
+Le pantin qui embroche les beignets avec son nez
+Pour devenir un vrai petit garçon, ce fils de menuisier devra apprendre à dire la vérité.
+Chaque mensonge allonge le nez du pantin. Ce goûter donne une bonne idée du nombre de mensonges qu’il a déjà racontés.
+Le Petit Nicolas|Le Petit Prince|Geppetto
+0,452 47,468 66,497 110,468 155,461 183,474 223,540 233,583 301,566 296,536 313,512 339,504 369,518 383,551 407,544 401,515 427,492 460,493 484,517 498,490 531,490 547,503 606,493 624,502 609,516 554,532 555,565 537,576 513,576 499,562 477,590 444,596 423,585 410,570 390,574 384,605 361,630 329,619 310,598 238,607 245,658 268,673 302,658 310,631 320,639 316,656 351,644 358,653 337,668 368,667 369,675 344,679 368,695 356,699 337,688 351,710 339,711 313,686 272,717 251,759 263,824 281,826 284,844 316,845 330,858 354,859 383,941 284,941 282,897 232,888 204,941 136,938 101,883 117,810 79,755 0,815 0,764 60,741 81,716 155,698 101,704 54,670 38,693 0,659
+
+balais|Fantasia|Fantasia 1940;Fantasia Disney;Fantasia de Disney;Fantasia de Walt Disney;Fantasia et l'apprenti sorcier;L'apprenti sorcier;Apprenti sorcier;The Sorcerer’s Apprentice;The sorcerers apprentice fantasia|549|808
+Les trois balais qui transportent des seaux
+La magie devait dispenser l’apprenti d’une corvée d’eau. Les serviteurs continuent bien après la fin du travail.
+Dans le passage de l’apprenti sorcier, la multiplication des balais transforme une simple corvée en inondation.
+Hocus Pocus|Merlin l’Enchanteur|Mary Poppins
+289,813 345,785 374,765 384,741 363,732 366,710 413,696 438,623 492,592 498,604 471,634 474,660 461,701 489,710 507,744 499,758 475,722 450,708 404,748 479,771 451,845 390,824 377,866 343,849 318,841
+467,864 515,799 539,737 557,670 596,606 618,598 580,653 597,667 579,709 616,724 637,759 655,765 644,832 590,822 584,766 615,761 609,734 572,720 553,783 583,824 589,856 571,882 522,879
+635,842 678,778 677,719 662,682 669,618 718,565 735,573 700,642 715,664 699,694 734,723 766,734 761,790 715,795 739,832 705,861 669,855
+
+pomme|Blanche-Neige et les Sept Nains|Blanche neige;Blanche-Neige et les 7 nains;Les sept nains;Blanche neige et 7 nains;Blanche neige les 7 nains;Snow White;Blanche-neige et les nains;Blanche neige et ses sept nains;Snow White and the Seven Dwarfs;Snow White and the 7 dwarves;Blanche-neige et les sept nains Disney|1376|671
+Les sept porteurs, la jeune femme endormie et la pomme
+La reine a interrogé son miroir. Sa rivale n’aurait jamais dû croquer dans ce fruit.
+Les sept compagnons courent à l’abri en portant la jeune femme endormie. Une bouchée manque à la pomme empoisonnée.
+La Belle au bois dormant|Le Roi et l’Oiseau|Les Sept Mercenaires
+717,870 732,842 768,847 772,809 801,795 806,760 769,746 780,708 805,685 846,665 891,672 915,692 924,641 959,623 998,625 1020,648 1028,618 1064,600 1100,602 1126,606 1144,648 1164,667 1193,659 1217,673 1239,660 1197,645 1191,628 1211,616 1273,576 1315,575 1336,602 1350,639 1388,627 1434,645 1462,623 1504,618 1549,654 1573,663 1618,654 1650,677 1664,718 1652,763 1621,779 1632,799 1618,831 1648,853 1651,875 1610,900 1589,878 1561,826 1518,846 1501,873 1537,876 1543,896 1496,932 1453,876 1429,839 1371,887 1322,885 1300,906 1271,900 1278,862 1320,830 1280,828 1233,836 1213,856 1200,847 1205,817 1146,824 1179,846 1168,874 1134,899 1099,878 1095,847 1050,852 1024,882 1005,875 984,841 957,856 965,879 991,876 994,896 952,933 910,919 890,865 786,897 727,914

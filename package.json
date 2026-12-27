@@ -1,0 +1,19 @@
+{
+  "name": "plan-large",
+  "version": "3.0.0",
+  "description": "Un jeu de cinéma en vingt fresques, à jouer en français.",
+  "type": "module",
+  "private": true,
+  "author": "egalland",
+  "homepage": "https://plan-large.emmanuel-galland117.chatgpt.site",
+  "repository": "github:egalland/plan-large",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node scripts/local.mjs",
+    "build": "node scripts/assembler.mjs",
+    "test": "node tests/answers.mjs && node tests/geometry.mjs && node tests/parcours.mjs && node --test tests/score.mjs",
+    "offline": "node scripts/assembler.mjs && node scripts/export.mjs"
+  }
+}

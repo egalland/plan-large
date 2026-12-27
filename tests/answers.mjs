@@ -1,0 +1,107 @@
+import '../lib/engine.js';
+import {scenes} from '../scripts/assembler.mjs';
+import assert from 'node:assert/strict';
+const {PL:E}=globalThis,all=scenes.flatMap(s=>s.films);
+const ts=Date.now();
+let explicit=0,aliasCount=0,shortCount=0;
+assert.equal(new Set(all.map(f=>f.id)).size,200);
+assert.equal(new Set(all.map(f=>f.title)).size,200);
+for(const s of scenes){
+ assert.equal(s.films.length,10);
+ for(const f of s.films){
+  for(const a of [f.title,...f.aliases]){
+   const matched=E.identify(all,a);
+   assert.equal(matched?.id,f.id,'alias dans la liste complète '+a+' → '+matched?.id+' au lieu de '+f.id);
+   assert(E.accepts(f,a.toUpperCase()));
+   assert.equal(E.identify(s.films,a)?.id,f.id);
+   assert.equal(E.identify(s.films,' '+a.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/ +/g,'   ')+' ! ')?.id,f.id,a);
+   aliasCount++;
+  }
+  for(const a of f.others){
+    assert(!E.accepts(f,a),'alternative confondue '+a);
+  }
+  for(const a of f.reject||[])assert(!E.accepts(f,a),'autre film accepté '+a);
+  for(const a of E.tokens(f).filter(n=>n.length<=3)){
+   const wrong=a.slice(0,-1)+(a.endsWith('z')?'q':'z');
+   assert.equal(E.accepts(f,wrong),false,'sigle approximatif '+wrong);
+   shortCount++;
+  }
+ }
+}
+const cases={
+ 'envol-cavale':['Catch me if you can','arrete moi si tu peu','AMSTP'],
+ 'enluminure-anneau':['S.D.A.','LOTR','Le retour du roi'],
+ 'enluminure-lettre':['HP','Harry Poter','L école des sorciers'],
+ 'enluminure-rapieres':['les 3 mousquetaires','D’Artagnan'],
+ 'noce-marie':['Le sens de la fete','sens de la fête','Le sens de la fate','C’est la vie','le sens de la fet'],
+ 'noce-vent':['Mary popins','Marie Popins','Marry Popins','mary poppins','mary-poppins','mary poppnis'],
+ 'noce-chef':['Ratattouille','Ratatoiulle','RATATOUILLE !','ratatouile','ratatoulle'],
+ 'noce-tour':['Le diner des cons','Le dîner de con','Diner de cons','lddc'],
+ 'noce-photo':['Amelie','amélie poulain','amelie poulin','Le fabuleu destin d amelie poullain','AMÉLIE POULAIN','amelie poulian'],
+ 'noce-duo':['Intouchable','Intouchables','Les intouchables'],
+ 'noce-taxi':['taxi','TAXI 1','Taxi I','TAXI !','TaxI.','Txai'],
+ 'noce-sifflet':['Gendarme de St Trop','le gendarme de st tropez','Les gendarmes','cruchot'],
+ 'signal-velo':['ET','E.T.','E T','E.T','é.t.','et','Extraterrestre','extra terrestre','L’Extra Terrestre','E.T l\'extra terrestre','ET l’Extraterrestre','E T extraterrestre','ET de Spielberg','E T de Steven Spielberg','E.T. the extra-terrestrial','E.T. L’Extra-Terrestre','extraterrstre'],
+ 'signal-automate':['I A','i.a.','IA','AI','A.I.','A-I','intelligence artificielle','Inteligence artificiel','A.I. Intelligence Artificielle','IA de Spielberg','IA DE STEVEN SPIELBERG','IA intelligence artificielle de Spielberg','artificial intelligence','intelligence artificiele','ia 2001','A I Artificial Intelligence'],
+ 'signal-orgue':['Rencontre du 3ème type','rencontres du 3e type','rencontre du 3ieme type','rencontre du 3 type','Close encounters','CE3K','R3T'],
+ 'signal-horloge':['BTTF','b.t.t.f.','R.V.L.F.','Retour ver le futur','retour vers le future','Back to the Future','Retour vers le Futur I'],
+ 'signal-jaune':['5e élément','cinquieme element','le 5 élément','Le 5ème élément','Le 5eme element','Le 5ieme element','the fifth element'],
+ 'signal-dino':['Jurassik Park','Jurassic parc','JP','J.P.','jurasic park'],
+ 'signal-agents':['MIB','M.I.B.','m i b','men in black','man in black'],
+ 'signal-requin':['Jaws','les dents de la mere','les dent de la mer'],
+ 'signal-aspirateur':['S.O.S. Fantomes','Ghost busters','Ghostbuster','Sos fantome'],
+ 'musee-fil':['Mission impossible','mission imposible','M.I.','MI','mi 1'],
+ 'musee-monument':['Mission Cléopâtre','mission cleopatre','Mission Cleopâtre','Asterix Obelix Mission Cleopatre','Astérix & Obélix Mission Cléopâtre','Astérix et Obélix : Mission Cléopâtre','Asterix mission cleopatre','mission cleopatra','mission cleopatre!','mission cléoptare','Mission Cleopatre','mission clopatre','mission cleoptr','AOMC','asterix obelix mission cleopatr'],
+ 'musee-toile':['da vinci code','le da vinci code','DaVinci Code','davincci code','code da vinci'],
+ 'musee-fouet':['Indiana Jones','Indy','Indiana Jones 1','Indiana Jones et les aventuriers de l arche perdue','l arche perdue','Les Aventuriers de l’Arche Perdue'],
+ 'musee-plante':['Leon','Léon','Leon le pro','Léon le professionnel','The Professional','leon the professional'],
+ 'gouter-ballons':['Là-Haut','Lahaut','Up','là haut','la haut'],
+ 'gouter-pomme':['Blanche Neige','Blanche neige et les 7 nains','blanche neige et les sept nains','Blanche-neige et les 7 nain','snow white'],
+ 'gouter-nez':['pinnochio','pinocio','Pinochio'],
+ 'souper-priere':['L exorciste','exorciste','the exorcist'],
+ 'souper-porte':['The Shining','Shinning','le shining'],
+ 'souper-taille':['Edward','Edouard aux mains d argent','Edward scissorhands'],
+ 'souper-sang':['Carrie','Carrie au bal du diable'],
+ 'glace-bob':['Rasta rocket','Rasta Roquette','Cool Runnings','Rasta roket'],
+ 'glace-siege':['Les bronzes font du ski','Les bronzés 2','les bronzes II','Les bronzes au ski'],
+ 'glace-velo':['bienvenue chez les chtis','Bienvenue chez les ch’tis','les ch tis','Ch’ti','Chtis'],
+ 'glace-interview':['Un jour sans fin','Jour de la marmotte','Le jour de la marmotte','Groundhog day'],
+ 'glace-boule':['Lebowski','Big Lebowsky','The Big Lebowski'],
+};
+let issues=0;
+for(const [id,guesses] of Object.entries(cases)){
+ const scene=scenes.find(s=>id.startsWith(s.id+'-'));
+ for(const guess of guesses){
+   const f=E.identify(scene.films,guess);
+   if(f?.id!==id){console.log('Échec',guess,'→',f?.id||'aucun','attendu',id);issues++}
+   explicit++;
+ }
+}
+const negatives=['','!!!',' ',null,undefined,'le','film','la','films','a','e','iaa','i','aii','a1','I B','EA','ep','ee','A.B.','b','e.t.2','A.I. 2','Q.I.','IA 2','A.I.0','MTB','M.I.B. II','Men in black 2','Jurassic world','Jurassic Park 2','Jurassic Park III','Le Monde Perdu','Jaws 2','Super 8','Batman','Le Roi Lion','Léon 2','Le Professionnel','Professionnel','Cléopâtre','Mission','Impossible','Cleopatra','Astérix aux jeux olympiques','Astérix et les Vikings','Obelix contre Cesar','Futur','Titanic','Les bronzés','Taxi 2','Taxi II','Taxi 5','Taxi Driver','TAX','TxiA','Le Retour de Mary Poppins','La momie 2','Mme Doubtfire','Les Visiteurs 2','Get It','Bouh','La Belle et le clochard','Independence Day 2','Star Wars','La Nuit au musée 3','Indiana Jones 2','Fantasia 2000','Pinocchio 2','aaaa'.repeat(60),'<script>void(0)</script>','???','Last Action Hero','Indy 4','out','Le Dîner','Dîner','Robot','Jumanji','SOS 2','Asterix et Obelix contre Cesar','Cendrillon 2','Chérie, j’ai rétréci les gosses'];
+for(const g of negatives){
+ const matched=E.identify(scenes.slice(0,6).flatMap(s=>s.films),g);
+ if(matched){console.log('Faux positif',g,'→',matched.id);issues++}
+}
+console.log('Titres et variantes',aliasCount,'tests explicites',explicit,'refus attendus',negatives.length,'sigles exacts',shortCount,'durée',Date.now()-ts,'ms');
+assert.equal(issues,0);
+for(const input of [null,'','false','["a"]','{broken','{}']){
+ const data=E.restore(input,scenes);
+ assert.equal(data.scene,scenes[0].id);
+ for(const s of scenes)assert.deepEqual(data.boards[s.id],E.fresh());
+}
+const save=E.restore(JSON.stringify({scene:'signal',boards:{signal:{done:['signal-velo','signal-velo','signal-quelquechose',null],hints:23,assisted:['signal-velo']}}}),scenes);
+assert.deepEqual(save.boards.signal,{done:['signal-velo'],hints:[],assisted:['signal-velo'],misses:{},removed:{}});
+for(const s of scenes)for(const [w,h] of [[1200,675],[375,211],[2200,800],[380,720]]){
+ let c=E.camera(s.w,s.h,w,h,1);
+ for(const z of [.1,1.08,1.55,3,5,21]){
+  c=E.zoom(c,z,45,65,21,-4);
+  assert(c.z>=1&&c.z<=5);
+  for(const f of s.films){
+   const [x,y]=f.anchor;
+   const a=x*c.k+c.x,b=y*c.k+c.y;
+   assert.equal(E.locate(s.films,(a-c.x)/c.k,(b-c.y)/c.k,7/c.k)?.id,f.id);
+  }
+ }
+ const reset=E.zoom(c,1/c.z);assert.equal(reset.z,1);
+}
+console.log('Sauvegardes et caméra validées.');

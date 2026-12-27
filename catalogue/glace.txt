@@ -1,0 +1,84 @@
+Panique sur la glace|Pixel art alpin|Pour le réveillon, le village a installé une patinoire sur la place. Un bob sort de la piste en pleine finale du gala.|#bca1ff|53 56 2.45
+
+tente|Camping|Camping 1;Camping le film;Camping de Fabien Onteniente;Camping Patrick Chirac;Les flots bleus;Le camping|139|222
+Le vacancier en maillot qui plante sa tente dans la neige
+Ce campeur en slip de bain n’abandonne jamais son emplacement aux Flots Bleus.
+Même en plein hiver, le vacancier garde la tenue de plage et les habitudes de Patrick Chirac.
+Les Bronzés|Le Petit Baigneur|Les Tuche
+0,228 18,210 54,193 76,197 102,210 113,211 120,205 116,193 122,183 141,192 144,205 161,208 178,218 186,233 185,246 185,263 179,268 168,255 157,275 150,273 151,251 167,237 150,235 138,252 128,264 140,269 120,273 113,269 90,265 51,271 0,268
+
+siege|Les Bronzés font du ski|Les bronzés 2;Bronsés font du ski;Bronzés au ski;Les bronzés au ski;Bronzes ski;Les bronzes au sport d'hiver;Les bronzés ski;Bronzes font ski;Les bronzes font du skis|408|148
+Le skieur suspendu au télésiège
+Bloqué au-dessus des pistes, Jean-Claude s’invente une chanson pour passer le temps.
+Le dernier télésiège oublie Jean-Claude Dusse. L’écho des montagnes lui tient compagnie pour la nuit.
+La Première Étoile|Le Grand Saut|Les Randonneurs
+329,57 337,52 339,81 392,71 394,43 397,41 405,70 454,63 461,64 459,36 466,44 467,74 411,88 409,123 417,107 435,106 437,119 431,138 425,141 433,150 462,166 479,174 472,184 459,178 438,172 423,165 412,181 436,193 441,210 451,214 459,211 464,218 422,283 414,282 438,236 426,237 420,212 401,200 384,224 386,231 363,228 360,220 370,213 378,180 371,159 377,134 393,129 396,91 341,98
+331,56 337,7 373,0 383,0 345,11 341,40 451,23 443,0 452,0 457,26 465,38 453,31 341,48 337,53
+
+car|Little Miss Sunshine|Miss Sunshine;Little miss sun shine;LMS;Little sunshine;Petite miss sunshine;Little miss;Little miss suhnshine|774|254
+Les voyageurs qui poussent le minibus jaune
+Une famille traverse les États-Unis pour que la petite Olive participe à un concours de beauté.
+L’embrayage du minibus des Hoover les lâche en route. Il faut prendre de l’élan et sauter dans le véhicule en marche.
+Une famille à louer|Les Miller, une famille en herbe|Camping-car
+552,319 566,303 587,277 598,261 613,254 615,244 625,235 638,237 636,247 643,251 654,240 664,243 678,212 709,201 797,201 873,213 890,223 899,246 902,305 893,311 891,321 870,318 866,308 795,311 788,327 768,326 753,316 699,310 685,322 691,331 669,328 671,302 650,331 621,325 631,315 639,296 600,327 582,324 603,295 594,295 563,326
+
+velo|Bienvenue chez les Ch’tis|Ch'tis;Les chtis;Chti;Ch’ti;Bienvenue chez les ch'tis;Bienvenue chez les ch'tis 1;Bienvenue chez les ch'timis;Ch'timis;Les ch tis;Bienvenue chez les chtis;Bienvenue chez les ch'ti;Bienvenue chez les ch’tis de Dany Boon;Bienvenue chez les ch ti;Bienvenue chez les Ch'tis !;Bienvenue chez les ch'tis 2008;Bienvenu chez les ch'tis;Bienvenue chez les ch'tis du nord;Bienvenue chez les chtimi;Bienvenue chez les chti mi;Bienvenue chez les Chtimis;Welcome to the Sticks|1049|267
+Les deux postiers à vélo
+Pour ce directeur muté dans le Nord, la tournée du courrier va de maison en maison et de verre en verre.
+Le directeur de la poste de Bergues accompagne un facteur à vélo. La tournée se termine beaucoup moins droit qu’elle n’a commencé.
+La Ch’tite Famille|Rien à déclarer|Jour de fête
+916,310 930,289 920,281 928,264 941,263 947,248 954,246 948,239 959,230 974,234 975,249 969,255 989,269 1007,273 1004,283 1011,288 1004,305 983,303 982,324 965,340 950,330 953,307 937,323 922,320
+1023,333 1030,311 1045,298 1029,276 1032,262 1026,246 1036,233 1052,238 1054,248 1076,258 1082,269 1107,272 1116,292 1108,312 1094,311 1091,343 1074,359 1059,349 1054,332 1034,350 1020,345
+
+porte|Dirty Dancing|Dirty dancing 1987;Dirty dance;Dirty dancin;Danse lascive;DD;Dirty Dancing 1;Time of my life|1237|397
+Le duo qui tente un porté sur la patinoire
+Dans un club de vacances, celle que tout le monde appelle Bébé remplace une danseuse.
+Le duo réussit sur la glace le porté que Bébé et Johnny répètent dans l’eau avant le spectacle de fin de saison.
+Flashdance|Grease|Footloose
+1124,266 1131,256 1152,246 1202,251 1238,244 1282,249 1262,233 1205,236 1191,237 1205,226 1255,226 1276,227 1252,217 1258,195 1277,184 1298,185 1303,204 1299,216 1333,205 1390,182 1403,184 1391,199 1377,194 1329,222 1313,231 1308,258 1357,271 1393,266 1409,275 1387,309 1351,311 1305,291 1298,317 1303,320 1282,372 1250,417 1256,438 1282,478 1319,529 1300,540 1235,462 1224,456 1195,496 1181,534 1189,550 1142,552 1145,538 1163,527 1170,489 1203,431 1203,392 1198,339 1202,277 1162,265 1134,270
+1214,287 1241,305 1291,291 1282,333 1259,358 1268,333 1254,317 1238,313 1224,329 1229,352 1218,331
+
+disco|La Fièvre du samedi soir|Saturday Night Fever;Fièvre du samedi soir;Fievre samedi soir;Saturday fever;SNF;La fièvre du samedi;La fievre du samedi soir 1977|292|431
+Le danseur en costume blanc sous la boule à facettes
+Un vendeur de peinture de Brooklyn se transforme en roi de la piste le week-end.
+Le costume blanc, l’index levé et la boule à facettes font basculer le gala sur la piste de danse de Tony Manero.
+Grease|Staying Alive|Fame
+217,259 245,265 265,287 275,317 266,349 248,363 217,373 184,361 162,337 161,310 169,286 188,268
+178,457 186,446 200,447 242,424 256,404 274,393 253,391 245,375 254,359 278,351 292,373 294,392 312,328 310,320 320,316 326,298 335,282 337,306 328,313 330,326 317,382 325,417 325,441 370,473 372,487 358,539 342,538 344,554 306,546 311,527 320,514 347,485 310,473 282,511 260,553 243,546 217,570 207,566 211,546 226,535 216,525 262,496 283,453 246,469 232,457 259,431 207,461 193,461 186,457
+
+bob|Rasta Rockett|Rasta Rocket;Rasta rockette;Rasta rockett;Rastaroquette;Rasta Roquette;Rasta Rocquet;Rasta Rocketts;Cool Runnings;Cool running;Les apprentis champions;Rasta roket;Rasta Rockett 1993|912|472
+Les quatre coéquipiers dans le bob vert et jaune
+Quatre Jamaïcains se lancent un défi pour les Jeux d’hiver de Calgary.
+Le vert, le jaune et le noir du bob annoncent la Jamaïque. Ces quatre débutants n’ont encore jamais concouru sur la glace.
+Eddie the Eagle|Les Rois du patin|La Gagne
+542,486 559,470 586,460 596,468 590,479 607,499 651,467 637,441 610,447 601,437 629,420 642,418 647,438 661,453 685,434 708,426 726,411 745,414 759,433 778,435 778,414 786,396 811,392 824,401 834,422 863,441 889,440 899,416 921,406 943,416 950,436 964,451 975,433 1002,426 1025,435 1034,462 1071,476 1087,498 1106,512 1104,529 1132,563 1165,619 1195,632 1203,647 1118,654 1192,670 1190,684 1037,665 994,641 873,592 777,542 693,483 663,481 630,512 606,518 581,493 564,490 549,497
+
+chien|Beethoven|Beethoven 1;Beethoven le chien;Le chien Beethoven;Beethoven 1992;Beethoven le film|1448|532
+Le saint-bernard qui remorque un enfant
+Chez les Newton, ce gros chien porte le nom d’un compositeur et fait enrager le père de famille.
+La petite Emily joue quelques notes au piano pour trouver un nom au nouveau venu. Ce saint-bernard débordant d’énergie lui répond aussitôt.
+Belle et Sébastien|Marley et moi|Lassie
+1267,588 1290,560 1319,540 1334,506 1295,458 1315,444 1346,455 1365,480 1391,468 1430,482 1474,471 1504,481 1517,505 1516,538 1499,543 1497,563 1486,563 1486,598 1446,645 1429,645 1428,623 1450,589 1414,583 1390,625 1378,653 1340,649 1343,630 1373,595 1377,552 1364,591 1350,592 1338,561 1302,578 1280,595
+1487,575 1506,572 1518,547 1537,543 1539,510 1547,492 1588,492 1595,479 1606,490 1582,506 1584,523 1610,528 1609,504 1637,505 1651,519 1626,519 1624,544 1656,546 1671,567 1648,589 1613,587 1580,597 1530,597 1505,592 1501,585 1487,585
+
+boule|The Big Lebowski|Big Lebowski;Le Big Lebowski;Lebowski;The Dude;Le Duc;The big Lebowsky;Big Lebowsky;The Big Lebowski des frères Coen|695|668
+Le joueur en peignoir et la boule de bowling
+Une affaire de tapis entraîne un amateur de bowling dans une histoire d’enlèvement.
+Le peignoir et le bowling vont bien au Duc. Sur la glace, il espère au moins récupérer sa boule, à défaut de son tapis.
+Kingpin|Fargo|Burn After Reading
+440,804 449,775 473,772 501,731 534,722 500,707 493,707 500,683 548,662 631,658 611,648 591,626 560,631 557,645 550,637 533,640 536,621 561,618 597,607 630,600 665,600 703,629 710,608 737,598 764,612 769,625 756,632 764,648 749,668 790,684 833,699 878,697 871,705 884,724 860,716 875,736 845,729 824,719 776,713 758,731 711,713 724,766 741,785 773,795 773,815 703,823 708,805 682,735 661,741 645,764 622,760 626,735 586,757 564,742 514,755 483,784 461,808
+999,744 1008,726 1031,715 1050,723 1062,739 1062,755 1053,770 1036,779 1015,777 999,764
+1466,708 1469,677 1487,674 1484,704 1496,723 1492,760 1468,760 1463,728
+1496,710 1504,687 1503,665 1519,664 1520,687 1528,707 1523,748 1500,747
+1530,725 1538,705 1537,687 1554,683 1553,706 1562,724 1557,766 1535,765
+1572,724 1583,700 1580,684 1595,684 1595,702 1603,726 1599,770 1578,771
+1614,714 1624,698 1623,673 1638,671 1636,698 1646,720 1641,754 1621,757
+
+interview|Un jour sans fin|Jour sans fin;Groundhog Day;Jour de la marmotte;Le jour de la marmotte;Le jour de la marmotte;Jour de la marmotte;La journée de la marmotte;Le jour sans fin;Un jour sans fin 1993;Ground Hog Day|384|732
+Le reporter qui tend son micro à la marmotte
+Chaque matin, le même réveil annonce au présentateur météo qu’il est encore le 2 février.
+Le reporter est venu couvrir la fête de la marmotte. À six heures, la journée recommencera à Punxsutawney.
+La vie est belle|Un jour de pluie à New York|Palm Springs
+222,914 238,863 248,834 270,807 276,783 301,749 343,726 364,691 382,681 419,678 450,695 453,711 442,732 454,752 438,757 433,782 413,792 409,814 432,824 461,808 484,813 500,787 520,786 527,802 518,815 500,817 480,843 442,843 413,870 386,902 383,941 342,941
+510,870 523,834 538,816 528,786 539,770 568,768 592,778 594,796 609,819 616,850 615,872 579,870 562,879 552,874 542,866 520,876
+615,861 620,827 616,822 623,804 641,804 644,797 664,796 670,809 680,810 690,823 684,842 687,865 675,886 643,887 622,885

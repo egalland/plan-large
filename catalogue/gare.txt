@@ -1,0 +1,78 @@
+Midi sous la verrière|Impressionnisme à Saint-Lazare|À midi, une locomotive surgit dans un nuage de neige. Le souffle du train emporte chapeaux, billets et voyageurs.|#f9c776|49 54 1.9
+
+cle|Le Mécano de la « General »|Le mécano de la General;Le Mécano de la Générale;Le mécanicien de la General;Le mécanicien de la générale;Mécano de la General;Mecano de la generale;The General;La General;La Générale;Le mécano de Buster Keaton;Le mécano de la General de Buster Keaton;Le mécano;The General 1926|351|191
+La mécanicienne suspendue à la locomotive
+Buster Keaton file à la poursuite de sa locomotive volée.
+La mécanicienne se cramponne à la bielle comme le héros de cette comédie muette.
+La Bête humaine|Le Train|Les Temps modernes
+204,231 225,227 241,234 250,255 266,258 262,239 276,224 290,217 311,224 318,195 300,170 293,148 274,119 254,98 239,89 243,77 255,77 268,88 289,111 309,130 330,139 350,152 344,130 354,115 377,103 409,113 422,134 436,143 449,166 433,156 420,147 413,171 399,182 410,198 406,217 390,245 380,248 391,261 402,256 404,276 415,296 406,331 385,335 378,322 369,347 341,364 319,356 306,368 299,393 274,408 259,420 239,422 220,415 199,404 202,390 219,386 233,389 249,354 276,321 310,301 297,294 245,275 232,288 217,289 206,278 201,253
+426,93 429,82 440,75 456,72 473,77 482,91 477,103 481,114 475,126 465,122 446,115 433,105
+311,258 325,239 334,240 320,268 303,276 277,265 282,253
+
+glace|Snowpiercer, le Transperceneige|Snowpiercer;Le Transperceneige;Transperceneige;Le Transperce Neige;Transperce-neige;Snow Piercer;Snowpiercer le transperce neige;Snowpiercer 2013;Snowpiercer de Bong Joon Ho|558|265
+Le train cuirassé couvert de givre
+Les derniers humains tournent sans fin autour d’une planète gelée.
+De la queue du train à la locomotive, changer de wagon revient à changer de classe sociale.
+Le Jour d’après|Dernier Train pour Busan|Transsiberian
+401,251 423,230 461,211 458,183 500,182 527,187 556,191 573,197 585,205 588,221 597,235 601,253 609,284 624,298 630,326 648,384 653,402 640,410 618,392 612,403 592,393 578,399 556,388 545,396 531,377 525,385 508,375 504,355 494,369 484,358 478,306 453,320 440,351 416,339 421,283 410,253
+
+reve|Inception|Inception 2010;Inception de Nolan;Inception de Christopher Nolan;Insception;Inception de Christopher Nolan 2010;Origine;L'origine|875|177
+Les immeubles qui se replient dans le ciel
+Un voleur s’introduit dans les rêves pour y semer une idée.
+Les toits de Paris se courbent au gré d’une apprentie architecte de rêves.
+Dark City|Matrix|Doctor Strange
+548,146 581,139 618,142 633,133 661,132 677,147 697,149 724,142 753,150 758,169 794,176 793,189 817,187 832,174 855,173 866,159 868,145 849,134 824,128 788,124 754,135 749,128 752,118 799,107 840,104 870,110 896,117 923,134 949,163 956,184 953,215 941,234 921,255 890,273 851,285 813,290 764,293 733,277 668,247 613,231 580,190
+
+midi|Le train sifflera trois fois|Le train sifflera 3 fois;Le train siflera trois fois;Le train siffle trois fois;Le train sifflera 3x;High Noon;LTS3F;LTSTF;Le train sifflera trois fois 1952|1251|312
+La shérif au sifflet et l’horloge de midi
+Un hors-la-loi revient en ville par le train de midi pour se venger du shérif.
+L’étoile, le sifflet et les deux aiguilles à midi annoncent le duel de Will Kane.
+Il était une fois dans l’Ouest|Rio Bravo|3 h 10 pour Yuma
+1233,46 1246,33 1245,18 1268,13 1285,0 1326,0 1344,17 1354,15 1355,32 1372,66 1378,93 1374,126 1351,162 1324,176 1299,177 1263,167 1241,151 1225,122 1219,89 1224,64
+1160,266 1173,242 1191,231 1204,216 1223,214 1236,227 1255,222 1268,225 1263,241 1245,262 1256,282 1285,277 1335,264 1367,255 1397,248 1399,254 1385,258 1386,271 1374,272 1360,281 1345,305 1291,321 1296,360 1323,387 1343,441 1361,477 1361,493 1320,509 1302,546 1272,499 1254,557 1200,608 1188,532 1150,531 1115,510 1095,480 1137,441 1190,393 1202,352 1186,364 1170,341 1174,310 1181,298 1157,304 1142,287 1159,281
+
+vitre|Dernier Train pour Busan|Le dernier train pour Busan;Dernier train pour Busan;Dernier train vers Busan;Le dernier train de Busan;Train pour Busan;Train to Busan;Busan;Train Busan;Busanhaeng;Busan haeng;Last Train to Busan;Dernier train pour Pusan;Train de Busan;TTB;DTPB|1593|307
+Les voyageurs qui griffent la vitre
+Un père et sa fille traversent la Corée du Sud en pleine épidémie.
+Les morts-vivants ont déjà gagné le wagon voisin.
+World War Z|28 Jours plus tard|Le Dernier Voyage du Demeter
+1470,402 1471,371 1472,337 1482,315 1485,300 1500,284 1516,273 1536,281 1545,306 1544,345 1542,374 1542,402 1520,408 1496,412 1479,411 1471,406
+1555,381 1554,336 1557,294 1558,276 1563,265 1573,255 1583,253 1598,262 1604,265 1605,241 1615,232 1627,242 1635,220 1657,213 1672,222 1672,381 1649,384 1621,390 1596,392 1560,395
+
+camera|L’Arrivée d’un train en gare de La Ciotat|L'Arrivée d'un train à La Ciotat;L'Arrivée du train en gare de La Ciotat;L'arrivée d'un train en gare;L'arrivée du train en gare;L'arrivée du train;L'arrivée d'un train;Le train en gare de La Ciotat;Le train de La Ciotat;La Ciotat;Le train des frères Lumière;Arrivée du train à la Ciotat;L'arrivée en gare de la Ciotat;Arrival of a Train;The Arrival of a Train at La Ciotat;Arrival of a Train at La Ciotat;The Arrival of a Train at La Ciotat Station;The Arrival of a Train;L'arrivée du train à la gare de la Ciotat|307|515
+Les deux opérateurs et la caméra à manivelle
+Une vue des frères Lumière tournée sur un quai de Provence.
+Les opérateurs en canotier filment l’entrée du train en gare.
+Hugo Cabret|L’Homme à la caméra|Le Voyage dans la Lune
+0,537 61,472 85,450 115,437 95,434 96,420 109,412 110,389 134,376 163,375 177,388 193,389 186,409 189,418 197,431 186,450 203,443 225,436 259,435 264,418 277,409 290,401 303,398 321,414 332,401 352,394 369,400 377,416 375,442 362,457 378,479 399,470 413,472 413,523 378,516 373,560 347,569 336,581 368,682 354,696 328,615 323,730 301,747 305,620 291,624 250,804 270,804 272,817 247,830 244,858 225,885 215,882 222,836 201,909 223,929 216,941 118,941 119,906 132,852 120,824 83,858 59,847 67,781 29,830 0,825 0,642 31,590 9,584 0,589
+198,676 213,627 224,595 250,600 258,615 245,658 226,727 211,694
+
+clochette|Le Pôle express|Polar Express;Le Polar Express;The Polar Express;Le pole express;Pôle Express;Le train du père Noël;Le Pôle express 2004;Le Pôle Express de Zemeckis;Le Polar express de Zemeckis;Pole express de Robert Zemeckis|462|652
+L’enfant au billet d’or et au grelot
+Un train de nuit conduit des enfants chez le père Noël.
+Seuls ceux qui y croient encore entendent ce grelot d’argent.
+Le Drôle de Noël de Scrooge|Le Grinch|Les Cinq Légendes
+222,918 244,889 275,832 275,794 305,752 362,732 355,712 369,689 399,666 423,656 408,642 392,647 377,655 369,640 386,624 405,585 449,564 484,564 507,583 512,619 521,599 541,587 558,547 545,532 543,513 550,499 566,491 590,501 599,514 596,535 577,546 577,579 556,604 551,639 530,660 559,669 571,727 513,748 509,785 541,774 552,750 566,772 585,748 597,772 579,787 578,815 610,826 596,840 626,880 621,892 579,886 570,936 541,941 342,941 336,915 303,939 277,938 270,915
+
+danse|Slumdog Millionaire|Slumdog;Slum dog millionaire;Slumdog millionnaire;Slumdog milionaire;Slumdog Millionaire de Danny Boyle;Le Pouilleux millionnaire;Slumdog Millionaire 2008|751|455
+Les danseurs sous une pluie de billets
+Jamal passe à la télévision pour retrouver Latika.
+Le générique de fin fait danser Jamal et Latika sur le quai d’une gare.
+Devdas|The Lunchbox|Lagaan
+612,479 630,459 657,456 684,434 720,398 727,396 720,380 716,359 723,349 744,340 764,357 769,374 762,383 775,377 793,351 804,320 837,309 824,323 840,321 824,330 813,339 803,369 783,403 785,442 793,506 781,563 763,570 738,557 719,565 688,582 661,594 656,585 677,559 700,504 681,524 662,515 664,494 627,490
+802,482 824,470 857,433 865,412 889,403 880,389 884,374 903,363 929,375 948,388 976,383 964,402 946,411 978,422 997,405 1016,391 1046,378 1038,390 1054,387 1026,399 999,422 986,437 954,447 971,465 937,464 923,476 964,484 994,470 1010,490 1042,484 1078,507 1091,536 1060,589 1029,601 978,600 962,589 960,563 980,542 939,517 923,501 886,510 852,529 849,547 811,551 813,524
+
+mallette|Bullet Train|Bullet Train 2022;Bullettrain;Train à grande vitesse;Bullet Train avec Brad Pitt;Bullet Train de David Leitch;Le train à grande vitesse 2022|906|580
+La voyageuse au bob blanc et à la mallette
+Un tueur à gages doit récupérer une mallette dans le Shinkansen.
+Le bob et la mallette au smiley ont changé de propriétaire sur ce quai.
+Le Transporteur|John Wick|Snatch
+644,941 636,916 660,883 675,864 624,842 620,813 640,752 656,739 692,740 667,714 664,694 705,667 731,647 736,628 767,612 719,601 660,635 598,658 613,633 591,615 625,607 674,601 700,582 725,567 744,565 773,586 821,561 844,568 868,550 856,532 884,515 915,505 933,519 944,531 972,543 958,553 951,566 959,591 958,605 1004,603 1032,605 1076,593 1114,569 1132,563 1112,578 1146,575 1129,584 1144,598 1119,593 1096,610 1021,631 969,654 929,655 903,680 885,711 952,690 977,696 995,714 1011,745 989,791 953,824 984,878 995,903 1034,921 1025,936 1004,932 946,941 935,908 920,867 892,830 849,877 838,893 810,886 765,905 734,890 694,903 670,941
+
+loupe|Le Crime de l’Orient-Express|Crime de l'orient express;Le crime dans l'Orient Express;Meurtre dans l'Orient Express;L'Orient-Express;Orient Express;Murder on the Orient Express;Murder in the Orient Express;Murder on Orient Express;Le meurtre de l'Orient express;Le crime de l'Orient express 1974;Le crime de l'Orient express 2017;Murder on the Orient Express 2017;MOTOE;LCDLOE|1380|574
+L’inspecteur à la loupe et le poignard
+Dans un train bloqué par la neige, Hercule Poirot compte douze coups de couteau.
+La moustache de l’enquêteur dépasse presque de sa loupe.
+Mort sur le Nil|Le Mystère de la chambre jaune|À couteaux tirés
+1199,789 1226,761 1257,708 1244,679 1259,647 1281,627 1289,594 1315,569 1308,557 1310,530 1335,505 1361,499 1389,495 1420,508 1459,487 1504,473 1546,483 1575,468 1596,487 1607,528 1649,533 1672,548 1672,614 1582,612 1585,624 1548,634 1512,632 1495,648 1498,786 1466,800 1446,834 1402,831 1392,808 1360,786 1330,788 1299,809 1245,810 1213,808
+1282,837 1292,828 1337,839 1349,829 1359,835 1355,845 1417,858 1498,886 1458,883 1360,866 1343,873 1330,863 1330,859 1290,851
