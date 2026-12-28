@@ -1,84 +1,91 @@
-Dernier virage|Pixel art de borne d’arcade|Après le tête-à-queue du cabriolet, les pilotes n’ont plus qu’un virage pour l’éviter. Et voilà qu’un taxi entre en piste.|#ffb74f|49 59 2.35
+Le virage de la banane|Pixel art d’arcade|Un kart part en toupie à la sortie des stands. La passagère du cabriolet a déjà repéré le raccourci.|#ffb74f|62 54 2.45
 
-banane|Mario Kart|Mariokart;Super Mario Kart;Mario Kart 64;Mario Kart Super Circuit;Mario Kart Double Dash;Double Dash;Mario Kart DS;Mario Kart Wii;Mario Kart 7;Mario Kart 8;Mario Kart 8 Deluxe;Mario Kart Deluxe;Mario Kart Tour;Mario Kart World;Mario Kart 9;Mario Kart Switch;MK8;MK8D;MK64;MKWii;MKW;Mario Kart Super Nintendo;MK;MKDS;MK8 Deluxe;MK World;MK Double Dash;MKDD;MK7|213|716
-Le kart qui glisse sur une banane
+banane|Mario Kart|Mariokart;Super Mario Kart;Mario Kart 64;Mario Kart Super Circuit;Mario Kart Double Dash;Double Dash;Mario Kart DS;Mario Kart Wii;Mario Kart 7;Mario Kart 8;Mario Kart 8 Deluxe;Mario Kart Deluxe;Mario Kart Tour;Mario Kart World;Mario Kart 9;Mario Kart Switch;MK8;MK8D;MK64;MKWii;MKW;Mario Kart Super Nintendo;MK;MKDS;MK8 Deluxe;MK World;MK Double Dash;MKDD;MK7|1324|698
+Le kart qui dérape sur une peau de banane
 Ici, même en tête, on n’est jamais à l’abri d’une carapace bleue.
-Une peau de banane déposée sur la trajectoire suffit à faire déraper le pilote suivant.
+Le pilote avait une chance de finir premier. Il a suffi d’une banane bien placée pour le faire partir en tête-à-queue.
 Crash Team Racing|Diddy Kong Racing|Team Sonic Racing
-0,809 11,804 26,804 26,778 40,767 50,754 90,752 96,744 126,744 116,736 92,736 87,726 87,709 94,709 100,695 125,693 133,689 150,690 143,674 143,649 152,630 164,620 182,612 214,610 236,621 250,639 251,647 257,650 257,684 250,693 261,693 272,702 275,714 282,714 283,709 318,710 337,716 343,726 356,727 356,744 343,746 341,762 379,762 391,771 400,784 399,823 388,846 376,855 362,867 318,866 306,853 286,857 278,893 263,915 254,923 209,918 196,898 195,891 165,894 129,884 112,884 31,865 0,856
-385,852 392,854 410,846 427,825 437,825 438,845 447,859 465,864 479,864 492,857 504,858 501,868 477,880 440,879 425,858 417,866 403,871 386,871 372,863
+1221,746 1226,725 1238,716 1293,715 1291,694 1268,686 1255,672 1255,651 1268,633 1286,623 1309,621 1330,635 1340,659 1339,679 1362,674 1372,669 1399,662 1411,665 1415,688 1424,692 1441,693 1483,721 1494,707 1504,705 1520,711 1530,733 1525,750 1514,758 1493,761 1431,764 1422,781 1397,788 1371,783 1366,771 1280,760 1271,771 1238,764
+1409,817 1428,803 1471,798 1488,789 1437,785 1430,778 1446,773 1491,780 1513,769 1533,752 1535,743 1551,741 1555,748 1547,760 1554,788 1562,801 1603,800 1624,817 1620,823 1601,815 1571,818 1544,807 1538,788 1532,807 1546,818 1578,827 1579,837 1548,834 1525,827 1510,813 1507,802 1495,811 1454,816 1411,819
+1468,664 1479,648 1494,641 1521,641 1529,620 1521,606 1503,603 1503,597 1524,598 1543,614 1549,643 1570,637 1582,615 1592,620 1587,643 1573,655 1554,665 1563,678 1556,694 1536,709 1523,705 1541,685 1544,671 1517,675 1503,666 1510,651 1488,652 1475,669
 
-nitro|Need for Speed|NFS;NFS Underground;Underground;Underground 2;NFS Underground 2;NFS Most Wanted;Most Wanted;Hot Pursuit;NFS Hot Pursuit;Need for Speed Hot Pursuit;Need for Speed Most Wanted;Need for Speed Underground;Need for Speed Underground 2;Need for Speed Carbon;NFS Carbon;NFS Heat;Need for Speed Heat;NFS Unbound;Need for Speed Unbound;NFS Rivals;NFS Payback;NFS Shift;NFS ProStreet;Need for Speed Rivals;Need for Speed Payback;NFSU;NFSU2;NFSMW;NFS Hot Pursuit 2;The Need for Speed|708|607
-La sportive personnalisée poursuivie par la police
+nitro|Need for Speed|NFS;NFS Underground;Underground;Underground 2;NFS Underground 2;NFS Most Wanted;Most Wanted;Hot Pursuit;NFS Hot Pursuit;Need for Speed Hot Pursuit;Need for Speed Most Wanted;Need for Speed Underground;Need for Speed Underground 2;Need for Speed Carbon;NFS Carbon;NFS Heat;Need for Speed Heat;NFS Unbound;Need for Speed Unbound;NFS Rivals;NFS Payback;NFS Shift;NFS ProStreet;Need for Speed Rivals;Need for Speed Payback;NFSU;NFSU2;NFSMW;NFS Hot Pursuit 2;The Need for Speed|729|534
+Le coupé violet aux flammes bleues poursuivi par la police
 Les volets Underground et Most Wanted ont fait des courses de rue leur terrain de jeu.
-Néons sous le châssis, injection de nitro et gyrophares dans le rétroviseur.
+Néons sous le châssis, peinture sur mesure, nitro à l’échappement et gyrophares dans le rétroviseur.
 Midnight Club|The Crew|Test Drive Unlimited
-500,680 509,678 509,643 523,621 537,606 564,593 607,585 616,570 631,570 669,544 685,538 697,537 780,537 787,528 882,534 904,534 915,533 919,537 919,554 912,559 898,558 897,551 887,551 889,575 896,581 898,598 914,603 914,644 905,649 897,668 889,673 863,674 841,683 788,703 772,710 739,711 729,717 633,717 535,708 506,695 499,693
-403,576 410,572 411,558 442,543 439,525 451,525 475,507 493,505 492,489 513,487 583,489 590,495 585,508 610,530 624,533 629,542 628,565 613,569 607,582 577,584 549,594 524,613 483,612 439,607 413,611 407,604
-901,580 928,574 970,562 908,597 901,596
-917,608 970,589 1007,577 917,636
+529,546 560,534 566,516 579,516 592,496 584,488 572,488 569,466 641,464 668,470 669,482 699,466 746,477 784,487 795,506 817,501 825,508 843,511 856,523 860,553 851,570 830,570 817,577 725,580 710,585 689,583 671,579 634,570 611,575 577,565 593,550 580,545 563,556 545,557
+457,432 459,425 473,420 499,399 505,386 546,387 591,392 599,406 612,410 625,433 651,445 656,459 580,462 569,455 566,474 541,476 517,473 483,449 467,445
+637,432 654,423 674,407 684,397 699,396 748,396 756,412 781,421 786,434 813,446 819,462 814,483 800,488 771,476 721,465 690,459 659,461 659,444 637,435
 
-stand|Gran Turismo|Gran Tourismo;Grand Turismo;Gran Turismo 1;Gran Turismo 2;Gran Turismo 3;Gran Turismo 4;Gran Turismo 5;Gran Turismo 6;Gran Turismo 7;Gran Turismo Sport;GT;GT1;GT2;GT3;GT4;GT5;GT6;GT7;GT Sport;Gran Turismo 3 A Spec;Gran Turismo 5 Prologue;GT Academy|273|470
-L’arrêt des stands et les pneus de course
+stand|Gran Turismo|Gran Tourismo;Grand Turismo;Gran Turismo 1;Gran Turismo 2;Gran Turismo 3;Gran Turismo 4;Gran Turismo 5;Gran Turismo 6;Gran Turismo 7;Gran Turismo Sport;GT;GT1;GT2;GT3;GT4;GT5;GT6;GT7;GT Sport;Gran Turismo 3 A Spec;Gran Turismo 5 Prologue;GT Academy|318|495
+L’équipe en bleu qui change les pneus d’une voiture d’endurance
 Sur PlayStation, on commence souvent par passer le permis, une médaille à la fois.
-Les gommes et les arrêts au stand comptent autant que la trajectoire dans les courses d’endurance.
+Choisir les bons pneus et s’arrêter au bon moment peut décider du résultat d’une course d’endurance.
 Assetto Corsa|Project CARS|F1 23
-65,479 68,462 82,438 102,423 116,423 123,407 136,406 147,413 149,427 143,437 137,438 136,445 158,440 158,408 176,379 191,374 191,361 203,356 217,363 219,376 215,388 224,396 228,403 258,405 276,411 309,428 378,432 383,439 397,439 396,429 390,423 389,404 401,398 412,399 420,415 434,419 450,440 453,468 448,482 454,491 455,505 442,504 432,488 426,506 368,506 363,502 280,501 270,512 242,513 231,504 204,504 191,519 160,521 119,520 73,520 71,515 45,516 42,508 48,496 77,496
+0,441 22,419 22,399 33,381 80,366 102,366 101,349 111,339 129,339 147,352 150,368 192,370 226,357 234,361 217,368 226,376 219,379 209,376 185,384 150,396 123,402 90,434 113,465 127,449 153,450 165,432 191,430 207,442 225,423 257,411 281,409 304,412 331,425 342,440 376,441 402,451 422,475 423,444 435,433 451,433 463,447 483,452 505,466 521,484 524,514 505,544 516,567 517,582 495,586 490,575 478,566 467,584 440,588 424,579 411,548 361,546 309,545 308,563 360,576 362,597 242,597 243,580 272,580 275,565 277,554 246,550 229,543 221,504 191,507 181,515 140,533 168,560 179,579 169,594 133,593 95,601 86,588 77,546 66,488 59,473 42,471 42,437
+151,398 212,397 216,391 289,393 289,405 383,409 382,417 324,416 307,411 284,407 194,409 187,406 143,406
+0,631 21,620 96,619 119,627 120,683 103,690 17,692 0,685
+121,614 144,605 189,604 224,608 232,616 230,656 209,664 132,664 121,659
 
-festival|Forza Horizon|Forza;Forza Horizon 1;Forza Horizon 2;Forza Horizon 3;Forza Horizon 4;Forza Horizon 5;Forza Horizon 6;FH;FH1;FH2;FH3;FH4;FH5;FH6;Forza 5;Horizon 5;Horizon 4;Forza Horizon Rally Adventure|516|199
-Le saut du tout-terrain devant les montgolfières
+festival|Forza Horizon|Forza;Forza Horizon 1;Forza Horizon 2;Forza Horizon 3;Forza Horizon 4;Forza Horizon 5;Forza Horizon 6;FH;FH1;FH2;FH3;FH4;FH5;FH6;Forza 5;Horizon 5;Horizon 4;Forza Horizon Rally Adventure|1520|206
+Le tout-terrain en plein saut devant les montgolfières
 Un festival automobile transforme chaque nouvelle région en terrain de jeu à ciel ouvert.
-Au milieu des fanions du festival, les tremplins invitent à battre des records de distance.
+Les montgolfières annoncent le festival. Les tremplins permettent de battre des records de distance en plein air.
 The Crew Motorfest|DiRT|MotorStorm
-446,206 453,198 464,195 456,189 461,171 487,171 496,162 501,151 525,152 556,164 563,173 553,171 560,188 584,200 581,214 571,215 578,224 577,239 570,247 549,248 543,241 542,226 524,225 510,234 496,230 492,218 478,216 470,230 452,230 446,223
-415,0 486,0 501,12 510,33 510,61 498,83 476,99 459,122 456,133 456,144 438,145 435,120 412,101 390,85 385,62 380,56 380,37 384,21 399,8
-541,80 551,68 561,64 586,67 600,81 598,99 582,116 578,135 568,135 562,118 549,106 542,94
+1380,225 1394,199 1420,190 1442,164 1462,165 1488,154 1497,146 1518,145 1526,137 1579,151 1584,167 1579,171 1627,187 1648,202 1649,229 1639,234 1643,256 1637,277 1626,288 1601,287 1585,267 1582,249 1548,251 1532,271 1512,277 1489,274 1484,263 1460,265 1451,257 1443,279 1432,292 1399,291 1388,275 1390,243 1381,236
+1423,65 1424,39 1436,24 1456,14 1485,11 1506,21 1524,40 1525,62 1516,80 1483,119 1476,139 1464,140 1464,130 1456,113 1430,85
+1381,120 1387,103 1406,97 1424,99 1438,115 1435,133 1417,150 1410,162 1401,163 1399,150
+1547,84 1558,69 1580,63 1597,70 1606,87 1600,105 1584,124 1579,136 1570,134 1566,122 1552,104
 
-boucle|Trackmania|Track Mania;Trackmania Nations;Trackmania Nations Forever;TMNF;TM;Trackmania United;Trackmania United Forever;TMUF;Trackmania Turbo;Trackmania Sunrise;Trackmania 2;Trackmania 2020;Trackmania Stadium;TM 2020;Trackmania 2 Stadium;Trackmania Canyon|1089|221
-La monoplace au sommet du looping
+boucle|Trackmania|Track Mania;Trackmania Nations;Trackmania Nations Forever;TMNF;TM;Trackmania United;Trackmania United Forever;TMUF;Trackmania Turbo;Trackmania Sunrise;Trackmania 2;Trackmania 2020;Trackmania Stadium;TM 2020;Trackmania 2 Stadium;Trackmania Canyon|1010|56
+La monoplace à l’envers au sommet du looping
 On recommence des dizaines de fois le même tracé pour décrocher la médaille auteur.
-Les constructeurs de circuits raffolent des loopings. Il faut garder assez de vitesse pour rester collé à la piste.
+Les constructeurs de circuits raffolent des loopings. Un peu trop de frein avant la montée et la voiture décroche.
 Stunt Car Racer|Hot Wheels Unleashed|Ridge Racer
-767,164 776,123 791,98 815,71 845,49 885,27 914,15 954,6 979,5 1024,14 1051,24 1076,42 1101,71 1119,104 1131,152 1137,195 1132,239 1167,313 1153,311 1126,265 1125,309 1109,308 1107,262 1081,309 1048,312 1002,308 970,299 940,293 921,290 932,300 959,306 956,312 906,308 873,299 845,286 812,252 793,256 783,295 770,295 775,259 769,243
-838,100 850,83 876,68 900,62 926,62 927,75 943,82 947,73 980,85 983,98 998,101 1004,94 1017,114 1032,137 1037,162 1036,211 1024,248 1004,270 987,278 972,285 937,282 901,268 871,249 847,219 829,190 825,154 829,124
+677,262 680,204 697,149 724,99 769,52 855,0 1274,0 1307,31 1343,73 1351,108 1353,184 1341,231 1294,278 1250,298 1234,271 1248,219 1245,181 1227,141 1197,110 1153,85 1130,77 1127,91 1107,92 1098,74 1044,71 1031,90 1004,89 994,68 977,62 974,78 946,76 941,63 899,79 851,111 813,143 783,179 768,223 767,267 777,304 800,338 827,361 862,381 923,399 845,395 785,380 733,349 704,321 688,291
 
-choc|Burnout|Burn Out;Burnout 1;Burnout 2;Burnout 3;Burnout 3 Takedown;Takedown;Burnout Takedown;Burnout Revenge;Burnout Paradise;Paradise City;Burnout Paradise Remastered;Burnout Legends;Burnout Dominator;Burnout 2 Point of Impact|1324|414
-Le bolide qui percute le mur de pneus
+choc|Burnout|Burn Out;Burnout 1;Burnout 2;Burnout 3;Burnout 3 Takedown;Takedown;Burnout Takedown;Burnout Revenge;Burnout Paradise;Paradise City;Burnout Paradise Remastered;Burnout Legends;Burnout Dominator;Burnout 2 Point of Impact|1413|494
+La voiture orange projetée dans le mur de pneus
 Envoyer un rival dans le décor rapporte du boost. C’est le principe du Takedown.
-Le mode Crash récompense les carambolages les plus coûteux.
+Pousser un rival dans le décor donne du boost. Le jeu appelle ça un Takedown.
 FlatOut|Wreckfest|Destruction Derby
-1238,386 1245,379 1253,368 1282,371 1299,363 1322,365 1368,374 1397,381 1417,404 1421,397 1413,371 1433,387 1439,354 1445,384 1473,366 1454,393 1489,387 1465,402 1489,406 1508,416 1511,426 1503,440 1502,454 1488,457 1441,454 1438,462 1405,464 1394,475 1376,468 1361,463 1350,469 1310,469 1311,441 1269,429 1256,431 1243,425 1242,410 1249,399 1238,399
-1502,381 1510,364 1523,358 1540,378 1539,385 1524,397 1514,398
-1531,433 1543,422 1553,414 1562,418 1569,426 1566,439 1558,448 1544,451 1530,445
+1162,429 1256,433 1264,426 1278,432 1291,445 1321,456 1344,444 1409,431 1450,427 1464,434 1482,452 1500,462 1501,442 1511,459 1521,433 1529,460 1559,430 1576,436 1557,459 1591,453 1584,467 1546,481 1593,474 1630,479 1634,514 1672,517 1672,594 1653,592 1638,601 1611,602 1599,583 1501,570 1473,561 1455,574 1423,566 1381,558 1359,545 1322,552 1304,544 1290,526 1234,527 1188,519 1175,514 1164,497 1167,461 1180,449 1160,450
+1514,376 1528,353 1555,355 1581,367 1593,383 1585,408 1570,414 1541,407 1519,393
+1584,439 1594,420 1618,403 1636,410 1644,431 1627,451 1608,457 1592,450
 
-cabriolet|Out Run|OutRun;Outrun 1;OutRun 2;Outrun 2006;OutRun 2006 Coast 2 Coast;Out Run Arcade;OutRunners;OutRun 2 SP;Turbo Outrun;Sega Outrun|1111|773
-Le cabriolet rouge et sa passagère
+cabriolet|Out Run|OutRun;Outrun 1;OutRun 2;Outrun 2006;OutRun 2006 Coast 2 Coast;Out Run Arcade;OutRunners;OutRun 2 SP;Turbo Outrun;Sega Outrun|441|826
+La décapotable rouge et la passagère qui montre le chemin
 Dans cette borne de Sega, chaque embranchement change la destination du voyage.
-À deux dans une décapotable rouge, on file entre les palmiers avant la fin du compte à rebours.
+Un ciel rose, deux voyageurs en décapotable et des embranchements qui changent la destination du voyage.
 Lotus Turbo Challenge|Daytona USA|Cruis’n USA
-787,796 796,793 799,759 803,741 814,730 830,722 896,721 899,706 918,705 932,709 954,675 974,662 1014,659 1016,644 1012,627 1028,625 1027,615 1044,617 1086,602 1095,613 1103,614 1094,632 1088,641 1176,641 1182,628 1190,627 1198,613 1225,602 1266,600 1272,608 1307,607 1296,619 1305,622 1337,619 1326,638 1297,649 1325,655 1368,673 1415,668 1394,687 1399,704 1375,706 1321,681 1267,701 1271,715 1321,724 1349,737 1360,763 1363,795 1374,794 1375,824 1364,828 1358,851 1342,860 1337,885 1320,905 1302,918 1256,919 1228,903 1221,890 1130,903 1069,900 1005,892 971,936 938,938 917,917 913,880 857,864 857,879 824,878 809,865 806,828 788,822
-1094,650 1176,649 1171,680 1113,699 1108,684 1089,675
+15,887 28,828 49,774 77,754 166,727 210,718 184,715 182,683 194,675 268,677 291,652 310,650 328,630 348,622 375,619 402,601 435,610 451,619 595,629 640,624 655,638 707,646 745,665 757,682 789,662 801,658 841,642 845,646 821,662 836,664 832,679 795,679 777,700 818,750 825,748 826,723 849,719 897,727 902,750 893,767 861,766 889,795 896,828 886,928 854,941 127,941 60,906
+345,643 368,635 360,652 375,691 347,695 311,714
+469,641 536,643 529,653 552,666 512,671 472,666
+669,651 717,659 730,705 664,705 674,684
+742,670 754,687 746,694
+687,743 748,723 780,714 789,752
 
-taxi|Crazy Taxi|Crazy Taxi 1;Crazy Taxi 2;Crazy Taxi 3;Crazy Taxi 3 High Roller;Crazy Taxi Fare Wars;Crazy Taxi City Rush;Crazy Taxi Sega;CT|1502|556
-Le taxi jaune en équilibre sur deux roues
+taxi|Crazy Taxi|Crazy Taxi 1;Crazy Taxi 2;Crazy Taxi 3;Crazy Taxi 3 High Roller;Crazy Taxi Fare Wars;Crazy Taxi City Rush;Crazy Taxi Sega;CT|967|509
+Le taxi sur deux roues sous une flèche verte
 Plus les passagers ont peur, plus ils laissent de pourboires.
-Le taxi suit une grande flèche verte vers sa destination en ignorant joyeusement le code de la route.
+La flèche indique la destination. Le chauffeur gagne des pourboires en prenant des risques avec ses passagers.
 Driver|The Simpsons Road Rage|Taxi Chaos
-1393,584 1408,579 1413,546 1429,523 1448,506 1486,496 1486,479 1522,473 1526,477 1529,487 1563,483 1593,517 1596,507 1604,509 1606,518 1623,523 1635,556 1633,568 1630,586 1631,605 1612,616 1604,614 1599,594 1531,620 1524,646 1516,652 1495,651 1484,641 1481,625 1465,629 1461,656 1437,658 1421,641 1417,627 1399,624 1395,610
-1119,636 1152,592 1184,562 1220,547 1156,542 1242,520 1355,494 1339,520 1339,560 1307,556 1277,551 1243,583 1233,595 1200,606 1182,620
+857,604 864,573 878,536 875,518 892,477 893,460 909,456 917,463 946,430 961,424 992,428 999,435 1055,450 1067,458 1083,460 1087,453 1096,460 1107,451 1116,459 1127,450 1133,466 1151,474 1142,489 1145,506 1127,521 1125,527 1141,538 1152,545 1177,538 1179,544 1165,547 1181,552 1179,556 1161,556 1163,567 1158,570 1140,553 1108,537 1097,534 1105,545 1091,554 1098,569 1077,614 1083,630 1065,633 1051,661 1036,671 1007,663 1017,632 995,629 988,644 963,635 955,606 905,591 891,615
+969,374 1000,378 1005,343 1049,349 1040,386 1072,392 1012,437
 
-turbines|F-Zero|F Zero;FZero;F Zero X;F Zero GX;F Zero AX;F Zero 99;F Zero Maximum Velocity;F Zero GP Legend;FZ;FZGX;FZX|696|318
-Le bolide bleu à deux réacteurs
+turbines|F-Zero|F Zero;FZero;F Zero X;F Zero GX;F Zero AX;F Zero 99;F Zero Maximum Velocity;F Zero GP Legend;FZ;FZGX;FZX|989|285
+Le bolide bleu suspendu entre ses deux réacteurs
 À Mute City, le pilote du Blue Falcon dépense son énergie pour accélérer.
-Les propulseurs du bolide bleu rappellent les machines de course futuristes de Nintendo.
+À Mute City, les machines de course rasent la piste. Chaque accélération puise dans leur réserve d’énergie.
 Futuridium|Star Wars Racer|Rollcage
-548,316 557,310 556,298 582,291 628,291 635,280 652,272 678,264 707,268 733,276 746,286 765,308 774,322 796,326 831,342 832,349 810,363 794,374 771,378 766,387 734,392 738,380 717,381 693,394 664,394 648,386 613,389 633,378 567,392 599,369 637,350 620,349 606,362 583,367 560,362 496,364 536,351 503,337 531,338 517,325 552,327
+822,258 838,237 862,232 881,233 896,208 947,208 977,214 991,221 1011,248 1027,245 1057,249 1087,262 1108,280 1114,302 1110,312 1126,333 1096,320 1073,328 1048,320 1037,310 1027,319 974,317 947,309 955,330 925,316 888,316 859,302 827,277
+816,239 811,205 833,194 882,190 855,195 834,204 838,218 873,229 852,229 833,219 824,214 828,226 837,234 824,247 820,263 805,254 796,226 802,209 804,227
 
-fleche|WipEout|Wipe Out;Wipeout 1;Wipeout 2;Wipeout 2097;Wipeout XL;Wipeout 3;Wip3out;Wipeout Pure;Wipeout Pulse;Wipeout Fusion;Wipeout HD;Wipeout HD Fury;Wipeout 2048;Wipeout Omega Collection;Wipeout Omega|1030|390
-Le planeur de course effilé à double pointe
+fleche|WipEout|Wipe Out;Wipeout 1;Wipeout 2;Wipeout 2097;Wipeout XL;Wipeout 3;Wip3out;Wipeout Pure;Wipeout Pulse;Wipeout Fusion;Wipeout HD;Wipeout HD Fury;Wipeout 2048;Wipeout Omega Collection;Wipeout Omega|1108|186
+Le planeur blanc à la double pointe rouge
 L’écurie FEISAR dispute des courses antigravité au son de la techno.
-Ce vaisseau effilé et sa traînée lumineuse évoquent les pistes suspendues de la série PlayStation.
+La coque effilée et les traînées de lumière évoquent les courses antigravité au rythme de la techno.
 BallisticNG|Redout|Extreme-G
-869,394 923,387 954,370 978,365 1000,363 1006,354 1018,352 1026,356 1038,350 1066,350 1070,352 1076,370 1111,365 1116,373 1103,385 1127,387 1180,371 1163,386 1128,394 1114,397 1090,404 1072,405 1060,414 1042,419 1039,409 1026,409 934,438 948,417 888,438 918,403 871,402
-871,387 868,377 879,366 913,351 894,372 891,380 904,381 891,388
-915,382 906,375 927,360 1009,333 960,354 929,375 940,376 921,384
+1005,157 1048,154 1036,148 1052,145 1072,150 1096,145 1112,149 1132,175 1150,182 1198,198 1244,225 1240,231 1158,205 1163,210 1148,209 1209,241 1207,245 1114,214 1074,198 1052,190 1026,173 1006,164
+894,170 901,154 921,145 958,138 1005,139 1035,143 1028,153 1009,156 967,153 919,158 912,168 962,197 1001,219 987,214 945,195 909,183

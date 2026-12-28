@@ -1,87 +1,102 @@
-Casse à marée haute|Polar à l’encre de Chine|Un feu passe au rouge au pire moment. Au marché, même les poissons prennent part à la poursuite.|#f1604c|49 54 2.4
+Arrêt aux halles|Bande dessinée en quadrichromie|Le feu passe au rouge. Les braqueurs voient leur voiture partir sans eux et, à la criée, on règle ses comptes à coups de poisson.|#ff713b|47 49 2.45
 
-vol|Grand Theft Auto|GTA;Grand Theft Auto V;Grand Theft Auto 1;Grand Theft Auto 2;Grand Theft Auto 3;Grand Theft Auto 4;Grand Theft Auto 5;Grand Theft Auto 6;GTA 1;GTA 2;GTA 3;GTA IV;GTA V;GTA VI;GTA 4;GTA 5;GTA 6;San Andreas;GTA San Andreas;GTA SA;GTA Vice City;Vice City;GTA VC;Grand Theft Auto Vice City;Grand Theft Auto San Andreas;GTA Online;Grand Theft Auto Online;GTA Vice City Stories;GTA Liberty City Stories;Grand Theft Auto Liberty City Stories;GTA Chinatown Wars|645|577
-La sportive volée sous le nez de la police
+vol|Grand Theft Auto|GTA;Grand Theft Auto V;Grand Theft Auto 1;Grand Theft Auto 2;Grand Theft Auto 3;Grand Theft Auto 4;Grand Theft Auto 5;Grand Theft Auto 6;GTA 1;GTA 2;GTA 3;GTA IV;GTA V;GTA VI;GTA 4;GTA 5;GTA 6;San Andreas;GTA San Andreas;GTA SA;GTA Vice City;Vice City;GTA VC;Grand Theft Auto Vice City;Grand Theft Auto San Andreas;GTA Online;Grand Theft Auto Online;GTA Vice City Stories;GTA Liberty City Stories;Grand Theft Auto Liberty City Stories;GTA Chinatown Wars|538|528
+Le conducteur éjecté de son cabriolet sous le nez de la police
 Plus on accumule d’étoiles, plus il devient difficile de semer la police.
-Éjecter le conducteur pour repartir avec sa voiture, c’est le délit qui donne son nom à la série.
+Arracher un automobiliste à son siège pour partir avec sa voiture, c’est le délit qui donne son nom à la série.
 Saints Row|Mafia|Driver
-333,669 369,628 407,594 457,579 477,570 537,542 590,528 646,521 669,500 771,498 785,494 803,504 834,517 865,505 842,494 841,464 855,450 876,449 885,455 887,468 901,471 909,468 934,492 948,517 970,541 975,559 988,585 1000,591 1032,628 1059,657 1057,665 1028,666 1026,642 1008,639 938,554 899,569 897,585 914,592 913,614 938,646 945,659 981,670 982,679 935,678 932,658 918,667 875,629 861,662 845,668 808,654 778,655 669,681 657,698 618,704 364,703 356,694 337,694 346,686
-984,21 1010,21 1082,38 1095,36 1101,41 1160,40 1193,51 1183,59 1105,46 1096,50 1094,61 1116,72 1129,98 1116,111 1105,109 1100,121 1046,114 1057,103 1045,80 1013,75 1000,85 997,81 1002,72 990,71 998,66 999,50 1005,51 1009,66 1060,65 1080,59 1084,47 1042,45
+240,595 250,579 258,573 255,554 265,522 290,505 308,503 323,491 367,479 422,470 454,439 468,428 531,417 547,414 561,393 634,398 648,382 664,357 686,331 719,325 705,308 730,300 754,305 775,326 767,346 755,370 767,375 804,389 832,380 844,386 855,363 871,346 891,352 907,371 906,385 886,399 885,418 879,449 867,469 887,468 900,483 873,508 843,537 818,559 805,596 797,610 765,604 743,628 624,646 577,645 593,609 567,608 543,588 497,595 485,626 489,639 467,657 416,664 377,666 365,653 320,647 273,638 260,620
+574,406 621,403 594,451 582,458 547,454
+521,433 511,470 450,474 479,435
+868,27 949,42 1014,47 1070,58 1057,61 962,49 969,62 978,83 1011,91 1021,76 1019,105 978,99 973,113 975,127 935,119 939,114 956,115 903,101 888,102 886,90 898,73 916,66 939,65 941,48 836,33 838,27
+751,298 766,284 816,284 845,311 856,348 834,376 769,371 776,345 780,326 768,310
+838,301 851,285 894,285 914,319 906,348 858,341 849,308
 
-masques|Payday|Payday 1;Payday 2;Payday 3;Payday The Heist;Pay Day;Pay Day 2;Pay Day 3;Payday Crimewave Edition;Payday 2 Crimewave Edition;PD2;PD3|394|497
-Les braqueurs masqués et leur sac de billets
+masques|Payday|Payday 1;Payday 2;Payday 3;Payday The Heist;Pay Day;Pay Day 2;Pay Day 3;Payday Crimewave Edition;Payday 2 Crimewave Edition;PD2;PD3|247|328
+Les braqueurs en masque de clown et la perceuse du coffre
 Jusqu’à quatre complices pour un casse. Reste à surveiller la perceuse.
-Masques, tenues de ville et sacs à transporter jusqu’au véhicule de fuite, tout est prêt pour le partage.
+Masques de clown et sacs de billets au poing, les complices quittent enfin la perceuse récalcitrante.
 Kane & Lynch|Battlefield Hardline|Monaco
-175,442 201,440 225,423 260,438 289,419 299,399 246,421 237,418 247,405 281,388 296,371 325,374 309,359 325,345 340,346 355,354 358,366 348,396 355,427 353,439 363,450 386,453 415,465 426,433 446,411 461,382 492,386 477,366 489,370 477,351 495,362 486,338 503,350 505,328 518,352 532,339 519,396 528,408 520,434 531,436 542,460 540,479 531,483 531,466 505,441 493,448 517,466 510,475 491,501 469,530 446,551 441,579 426,578 432,557 430,548 449,527 461,501 470,484 448,495 443,525 429,541 390,542 337,523 330,511 317,541 312,562 326,560 329,567 307,584 311,591 294,592 300,548 297,538 306,501 284,493 256,502 247,512 245,500 255,487 240,478 227,495 212,469 197,477
-324,455 337,440 349,450 334,472
-448,452 481,413 470,424
+0,189 53,154 86,148 146,153 191,171 222,201 232,252 247,246 254,229 276,231 290,243 300,255 288,281 314,301 340,304 357,288 348,278 370,271 391,287 395,306 407,317 421,308 448,308 458,288 475,285 488,297 485,325 499,340 506,365 493,377 474,365 485,387 473,419 458,432 447,433 420,462 394,462 387,450 375,474 351,478 333,486 289,479 261,469 252,493 235,529 246,543 225,556 194,568 198,522 215,480 213,459 183,483 170,497 167,484 148,512 144,500 152,473 123,476 73,477 21,461 0,442
+175,359 193,318 168,324 157,350 163,368
+36,488 50,477 95,484 127,495 138,508 174,527 171,531 118,522 78,519 71,528 39,525 48,511 31,506
 
-signal|Watch Dogs|Watchdogs;Watch Dogs 1;Watch Dogs 2;Watch Dogs 3;Watch Dogs Légion;Watch Dogs Legion;Watch_Dogs;WD;WD1;WD2;WD3;WD Legion;Watch Dogs Bad Blood|126|722
-La pirate qui contrôle le feu tricolore
-Le système ctOS commande toute la ville. Un smartphone suffit pour en prendre le contrôle.
-Changer les feux à distance, c’est le moyen idéal de bloquer ses poursuivants.
+signal|Watch Dogs|Watchdogs;Watch Dogs 1;Watch Dogs 2;Watch Dogs 3;Watch Dogs Légion;Watch Dogs Legion;Watch_Dogs;WD;WD1;WD2;WD3;WD Legion;Watch Dogs Bad Blood|100|704
+Le pirate qui commande le feu rouge depuis son téléphone
+Le réseau ctOS relie les caméras, les ponts et les feux de circulation de Chicago.
+Le pirate détourne les feux de circulation depuis son smartphone pour semer ses poursuivants.
 Deus Ex|Cyberpunk 2077|Hacknet
-0,537 18,512 15,492 41,478 59,481 75,465 111,469 127,482 147,477 164,504 189,519 201,545 193,561 181,548 178,568 187,576 161,625 201,635 184,664 210,677 214,711 240,620 249,618 289,621 294,628 278,679 283,710 264,738 280,780 239,880 297,883 340,895 373,941 288,941 219,881 246,941 0,941 0,894 56,878 68,851 51,836 0,879 0,821 11,795 0,747 5,720 38,704 16,680 58,654 42,640 21,649 8,639
-106,460 109,292 103,239 105,222 119,211 142,215 151,208 196,216 197,224 215,231 204,271 193,294 214,301 197,354 212,360 199,418 160,423 146,440 143,471
-151,440 161,445 183,498 219,522 237,574 262,602 262,616 255,616 253,603 228,572 216,531 178,501 163,463
+0,627 23,602 34,565 55,545 83,531 126,529 169,548 201,593 223,653 218,668 223,686 211,684 167,676 174,702 145,734 134,763 139,787 124,801 126,817 138,798 165,777 189,756 235,756 252,724 271,721 310,731 311,741 297,784 302,798 289,813 291,828 271,848 266,871 243,885 263,927 255,941 0,941
+490,91 490,57 500,45 533,49 535,35 555,37 559,53 589,60 594,70 585,232 575,242 551,242 548,254 532,253 531,247 499,246 490,239 489,115 480,108 483,96
 
-service|Hitman|Hitman 1;Hitman 2;Hitman 3;Hitman 4;Hitman 2016;Hitman Codename 47;Hitman tueur à gages;Hitman 47;Agent 47;Hitman Silent Assassin;Hitman 2 Silent Assassin;Hitman Contracts;Hitman Blood Money;Blood Money;Hitman Absolution;Hitman World of Assassination;Hitman WOA;World of Assassination;Hitman GO|1296|746
-Le serveur qui cache une arme
+service|Hitman|Hitman 1;Hitman 2;Hitman 3;Hitman 4;Hitman 2016;Hitman Codename 47;Hitman tueur à gages;Hitman 47;Agent 47;Hitman Silent Assassin;Hitman 2 Silent Assassin;Hitman Contracts;Hitman Blood Money;Blood Money;Hitman Absolution;Hitman World of Assassination;Hitman WOA;World of Assassination;Hitman GO|1501|751
+Le serveur au pistolet caché et au canard en plastique
 Un professionnel au crâne rasé collectionne les déguisements et porte le numéro 47.
-Déguisé en serveur, on approche sa cible avec un canard en plastique piégé.
+Déguisé en serveur, l’agent 47 peut s’approcher de sa cible avec un canard en plastique piégé.
 Splinter Cell|Metal Gear Solid|Dishonored
-1146,911 1179,851 1170,837 1153,775 1156,755 1197,701 1207,668 1228,651 1268,626 1271,605 1249,578 1257,553 1275,539 1308,530 1332,534 1348,544 1344,566 1354,568 1356,582 1351,592 1357,596 1350,620 1341,625 1323,621 1320,648 1334,648 1365,749 1395,725 1407,707 1420,698 1363,696 1353,688 1359,684 1382,681 1379,669 1385,661 1370,655 1370,650 1382,652 1392,642 1403,645 1403,658 1410,661 1424,639 1444,627 1440,615 1448,607 1460,610 1464,617 1458,625 1484,631 1504,648 1513,674 1534,678 1542,683 1532,690 1483,694 1468,710 1443,718 1427,733 1417,750 1426,771 1368,812 1413,941 1205,941 1219,898 1208,888 1214,875 1191,874 1160,923 1148,918
+1328,941 1350,903 1383,872 1394,852 1383,824 1364,822 1349,795 1336,751 1344,728 1376,697 1396,643 1409,628 1437,618 1487,618 1471,605 1471,581 1488,558 1506,553 1533,554 1550,564 1560,583 1568,601 1560,609 1563,631 1533,635 1518,651 1531,676 1552,731 1554,749 1577,723 1595,690 1594,665 1541,662 1535,658 1557,651 1571,649 1577,637 1571,627 1585,619 1597,631 1614,604 1631,596 1640,594 1655,607 1671,624 1672,661 1652,665 1626,678 1610,703 1624,719 1594,786 1570,803 1597,851 1628,911 1628,941
 
-derapage|Driver|Driver 1;Driver 2;Driver 3;Driv3r;Driver 76;Driver San Francisco;Driver SF;Driver Parallel Lines;Driver You Are the Wheelman;You Are the Wheelman;Driver vous êtes le pilote|1100|441
-Le dérapage du coupé jaune
-Pour faire ses preuves, Tanner doit enchaîner des figures dans un parking souterrain.
-Le grand dérapage du coupé américain rappelle l’épreuve d’embauche du pilote infiltré.
+derapage|Driver|Driver 1;Driver 2;Driver 3;Driv3r;Driver 76;Driver San Francisco;Driver SF;Driver Parallel Lines;Driver You Are the Wheelman;You Are the Wheelman;Driver vous êtes le pilote|1209|342
+Le coupé jaune qui ressort du parking en dérapage
+Ce policier infiltré n’a qu’une minute pour faire ses preuves au volant.
+Le dérapage fait partie des épreuves imposées à Tanner pour son embauche, dans un parking de Miami.
 Crazy Taxi|Need for Speed|Midtown Madness
-990,442 994,426 1006,420 1026,402 1044,397 1081,393 1121,392 1138,398 1159,416 1201,423 1217,435 1210,457 1195,467 1182,482 1168,482 1163,474 1089,474 1080,490 1060,490 1052,480 1051,464 1011,452 1005,458 994,455
-1129,533 1130,521 1144,505 1157,503 1165,509 1163,520 1151,536 1137,541
-885,437 893,421 909,402 911,394 941,389 946,396 963,400 978,422 974,445 965,450 960,448 952,454 901,459 892,460
-946,386 951,372 964,364 963,358 993,358 997,365 1009,386 1006,408 985,408 967,390
+1080,345 1084,328 1096,318 1144,310 1166,292 1176,288 1242,294 1262,298 1285,310 1299,326 1296,353 1291,361 1285,361 1281,342 1275,353 1262,364 1243,376 1227,382 1222,386 1216,380 1200,373 1172,370 1154,372 1112,367 1104,380 1092,377 1088,361 1084,354
+1167,390 1242,392 1279,389 1257,403 1200,416 1209,421 1278,402 1295,386 1286,382 1260,378 1296,378 1324,386 1338,406 1323,426 1282,438 1265,452 1306,449 1352,421 1363,401 1350,385 1309,375 1268,373 1228,388 1176,382
 
-trafic|Mafia|Mafia 1;Mafia 2;Mafia 3;Mafia 4;Mafia I;Mafia II;Mafia III;Mafia Definitive Edition;Mafia The City of Lost Heaven;The City of Lost Heaven;Mafia Trilogy;Mafia The Old Country;Mafia Old Country|723|394
-L’homme au chapeau et la berline des années 1930
+trafic|Mafia|Mafia 1;Mafia 2;Mafia 3;Mafia 4;Mafia I;Mafia II;Mafia III;Mafia Definitive Edition;Mafia The City of Lost Heaven;The City of Lost Heaven;Mafia Trilogy;Mafia The Old Country;Mafia Old Country|1496|301
+Le contrebandier en costume rayé et sa caisse de bouteilles
 Tommy Angelo conduit un taxi avant d’entrer au service de la famille Salieri.
-La contrebande d’alcool et les voitures d’époque nous ramènent à Lost Heaven sous la Prohibition.
+À Lost Heaven, la famille Salieri profite de la Prohibition pour transporter de l’alcool en douce.
 Le Parrain|Max Payne|The Getaway
-584,340 595,336 595,304 599,298 599,287 606,283 612,299 625,299 630,284 636,288 641,302 648,288 657,284 662,306 674,309 674,332 711,337 721,344 725,338 750,338 750,345 766,352 746,357 741,368 740,381 803,376 804,383 763,392 771,402 768,415 756,422 769,469 746,470 733,436 728,449 711,465 689,468 629,480 612,470 605,452 607,428 597,424 585,415
-599,387 601,372 618,369 621,381
+1415,279 1423,271 1416,265 1420,262 1432,265 1424,256 1427,253 1437,265 1444,259 1440,277 1454,284 1471,272 1462,252 1476,245 1494,247 1503,266 1516,264 1538,243 1574,234 1627,231 1672,236 1672,405 1612,401 1580,418 1565,412 1560,391 1505,385 1518,365 1548,329 1518,335 1500,346 1470,352 1447,382 1432,391 1430,380 1445,362 1458,333 1440,324 1448,306 1435,294 1432,282
+1496,348 1510,343 1518,341 1523,352 1491,376 1481,371
+1376,318 1389,296 1406,289 1409,295 1399,317 1387,327
+1405,323 1425,298 1431,298 1434,303 1417,329 1407,331
+1415,355 1435,333 1443,334 1445,337 1423,361
+1381,353 1384,344 1390,346 1403,372 1394,378
+1346,338 1364,316 1372,319 1356,342
 
-indices|L.A. Noire|LA Noire;LA Noir;Los Angeles Noire;Los Angeles Noir;L.A. Noire VR;L.A. Noire The VR Case Files;LANoire;LAN|687|778
-L’enquêteur penché sur les pièces à conviction
+indices|L.A. Noire|LA Noire;LA Noir;Los Angeles Noire;Los Angeles Noir;L.A. Noire VR;L.A. Noire The VR Case Files;LANoire;LAN|534|731
+L’inspecteur, son carnet et les repères numérotés
 Cole Phelps traque les mensonges sur les visages dans le Los Angeles de 1947.
-Avant de confronter un suspect, on retourne les objets de la scène de crime pour dénicher des indices.
+Le carnet de Cole Phelps regroupe les indices qui permettent de démasquer les menteurs en interrogatoire.
 Heavy Rain|Murdered Soul Suspect|Sherlock Holmes
-488,887 492,872 510,840 525,829 544,837 570,842 579,803 597,775 593,761 614,737 632,737 657,716 701,688 739,682 778,683 764,664 782,665 797,654 831,663 849,679 844,706 857,730 854,735 827,728 815,740 805,741 800,748 789,741 783,770 807,776 814,781 826,761 843,753 866,754 870,767 861,781 835,791 816,787 808,800 793,806 781,803 757,836 746,855 763,861 766,881 759,889 725,892 731,909 748,915 747,924 677,926 575,914 556,918 528,908 539,893
-812,853 824,830 840,826 842,821 898,829 899,840 865,840 854,846 842,840 830,857
-891,821 901,790 925,793 933,822
-786,904 798,862 824,866 834,904
-934,881 944,843 974,846 984,887
+425,857 419,832 431,789 426,756 446,710 454,676 472,666 496,660 476,660 471,656 492,641 492,608 506,601 542,591 563,614 588,612 576,634 567,635 572,648 619,655 638,676 639,690 669,712 677,732 678,749 696,760 701,791 685,848 683,864 699,877 682,882 670,877 660,847 623,844 620,854 611,854 578,850 564,837 539,837 528,833 525,851 523,869 496,872 477,865
+362,882 374,844 406,839 420,884 382,891 360,887
+406,941 413,905 450,898 468,941
+466,900 478,890 506,879 531,872 554,881 566,874 593,888 604,907 588,918 552,906 543,916 526,918 514,905 475,909
+617,891 626,853 635,848 659,850 671,892 645,900
 
-toits|Mirror’s Edge|Mirrors Edge;Mirror Edge;Mirror’s Edge 1;Mirror’s Edge 2;Mirror’s Edge Catalyst;Mirror Edge Catalyst;Mirrors Edge Cataclyst;Catalyst;ME Catalyst|399|67
-Le saut de la messagère entre les toits
+toits|Mirror’s Edge|Mirrors Edge;Mirror Edge;Mirror’s Edge 1;Mirror’s Edge 2;Mirror’s Edge Catalyst;Mirror Edge Catalyst;Mirrors Edge Cataclyst;Catalyst;ME Catalyst|278|65
+La messagère aux gants rouges qui franchit la passerelle
 Faith traverse la ville en courant. La couleur rouge lui indique le chemin.
-Les prises rouges sur les façades balisent le parcours de la messagère.
+Sur les façades blanches, les prises rouges indiquent aux Messagers les meilleurs raccourcis.
 Dying Light|Ghostrunner|Assassin’s Creed
-325,40 339,33 364,23 396,27 393,15 401,19 400,9 411,16 420,16 431,7 446,8 453,15 456,25 451,34 442,38 453,46 478,57 491,60 496,67 493,75 481,72 475,68 449,64 431,55 416,69 411,77 456,83 485,100 484,109 496,116 517,111 524,115 516,124 499,138 491,128 491,121 482,117 473,122 460,117 451,107 391,105 353,120 331,127 322,126 310,132 295,142 290,154 285,151 289,129 294,116 301,115 309,119 321,109 352,99 363,87 342,78 335,68 349,53 365,41 345,41 337,52 327,55
+0,0 27,0 127,30 131,100 163,92 172,102 171,121 191,117 215,98 224,89 207,89 198,75 206,63 225,51 238,58 251,49 216,44 195,43 185,52 173,56 166,48 177,39 214,32 255,38 229,19 232,7 254,8 277,18 291,31 307,32 317,43 314,57 307,61 324,77 353,96 365,100 383,105 378,111 383,116 368,110 366,122 354,105 314,88 300,79 274,87 303,87 327,114 334,134 360,127 362,134 338,156 330,145 305,126 293,105 262,115 233,116 191,138 159,140 159,113 133,121 129,129 36,96 0,88
+14,4 119,37 122,75 11,45
+283,177 299,165 385,154 388,123 447,114 447,120 395,129 394,155 450,145 451,159 313,181 308,189 281,184
 
-velo|Yakuza|Yakuza 0;Yakuza Zero;Yakuza 1;Yakuza 2;Yakuza 3;Yakuza 4;Yakuza 5;Yakuza 6;Yakuza 7;Yakuza 8;Yakuza Kiwami;Yakuza Kiwami 2;Yakuza Like a Dragon;Like a Dragon;Ryu Ga Gotoku;Ryū ga Gotoku;Yakuza Like a Dragon Infinite Wealth;Like a Dragon Infinite Wealth;Infinite Wealth;Yakuza 6 The Song of Life;RGG|1307|422
-La bicyclette brandie au-dessus de la tête
+velo|Yakuza|Yakuza 0;Yakuza Zero;Yakuza 1;Yakuza 2;Yakuza 3;Yakuza 4;Yakuza 5;Yakuza 6;Yakuza 7;Yakuza 8;Yakuza Kiwami;Yakuza Kiwami 2;Yakuza Like a Dragon;Like a Dragon;Ryu Ga Gotoku;Ryū ga Gotoku;Yakuza Like a Dragon Infinite Wealth;Like a Dragon Infinite Wealth;Infinite Wealth;Yakuza 6 The Song of Life;RGG|961|704
+Le bagarreur au dragon qui brandit un vélo
 Dans les ruelles de Kamurochō, le Dragon de Dojima improvise avec ce qui lui tombe sous la main.
-Dans les bagarres de rue de la série, un vélo fait une excellente arme de fortune.
+Un vélo de rue devient une arme redoutable dès que Kiryu décide de s’en servir.
 Shenmue|The Warriors|Sifu
-1163,595 1167,574 1194,544 1196,523 1204,506 1193,495 1217,461 1254,427 1261,379 1241,354 1242,335 1265,308 1249,294 1245,274 1258,248 1280,235 1319,231 1315,219 1321,213 1361,224 1360,229 1341,234 1341,241 1393,230 1389,216 1382,211 1385,205 1403,211 1414,225 1407,247 1434,256 1453,277 1451,295 1436,316 1411,329 1398,330 1392,371 1343,413 1339,440 1366,469 1384,508 1382,530 1378,540 1372,559 1362,564 1363,542 1344,533 1337,512 1311,512 1286,524 1267,521 1231,558 1210,553 1194,577 1196,597
-1284,313 1311,299 1360,299 1379,326 1363,349 1336,356 1335,336 1318,329 1299,334 1296,346 1277,329
-1253,278 1265,251 1291,239 1318,240 1328,269 1321,285 1288,297 1278,301 1263,298
-1366,286 1376,265 1404,254 1431,262 1448,280 1442,300 1419,316 1398,317 1377,309
+632,941 695,903 734,884 756,851 782,848 801,822 829,818 806,792 827,769 818,739 833,719 817,679 808,620 813,578 846,542 873,512 904,486 891,468 887,445 889,423 899,398 927,367 971,349 1005,349 1036,368 1058,390 1059,427 1115,439 1124,423 1103,410 1105,403 1121,392 1155,402 1177,412 1168,429 1144,432 1156,446 1192,435 1250,447 1264,462 1259,476 1276,504 1281,534 1269,558 1237,577 1197,592 1152,592 1124,585 1114,629 1099,659 1055,718 1030,726 1017,758 1019,800 986,844 986,861 1003,867 999,877 1034,896 1069,941 878,941 853,921 833,941
+901,450 900,437 909,404 945,370 976,358 1008,361 1037,378 1048,399 1047,424 977,408 961,418 940,450 910,456
+950,471 969,432 1005,471
+990,438 1038,446 1015,470
+1057,441 1076,436 1101,445 1073,477
+1048,455 1068,480 1032,474
+1096,475 1127,443 1130,457 1118,475
+1145,481 1180,466 1242,478 1264,502 1266,537 1236,564 1207,578 1165,579 1129,569 1129,526 1188,533 1135,510
+1080,526 1084,519 1093,527 1091,544 1084,554 1080,542
+1025,489 1082,507 1067,528 1067,547 1075,569 1037,584 1016,595 1006,573 1029,556 1024,537 1004,528 973,527 943,533 922,548 920,580 904,577 899,543 924,495 948,487 980,498
 
-poisson|Sleeping Dogs|Sleeping Dogs Definitive Edition;Sleeping Dog;Sleeping Dogs Hong Kong;SD;True Crime Hong Kong|1460|464
-Le poisson utilisé comme une arme
+poisson|Sleeping Dogs|Sleeping Dogs Definitive Edition;Sleeping Dog;Sleeping Dogs Hong Kong;SD;True Crime Hong Kong|1264|685
+Le combattant tatoué qui se défend avec un poisson
 À Hong Kong, le policier Wei Shen s’infiltre dans une triade.
-Se battre avec un poisson est un tel exploit que le jeu lui consacre un succès.
+Dans un marché de Hong Kong, terrasser un adversaire avec un poisson débloque même un succès.
 Judgment|True Crime Streets of LA|Yakuza
-1366,584 1372,575 1382,550 1394,524 1412,512 1415,499 1441,464 1439,425 1449,414 1424,421 1410,411 1422,398 1444,401 1447,388 1461,378 1474,379 1489,396 1507,395 1502,407 1483,415 1487,421 1507,418 1533,401 1538,386 1547,390 1564,373 1587,361 1614,357 1599,372 1565,392 1544,405 1539,416 1526,424 1515,444 1490,438 1478,461 1493,475 1521,492 1536,526 1522,555 1513,529 1505,516 1492,519 1464,510 1431,507 1408,547 1384,570 1388,581
+1023,888 1036,855 1053,835 1063,814 1052,800 1097,731 1124,719 1153,728 1180,748 1185,727 1178,703 1182,664 1208,644 1219,649 1203,623 1201,609 1229,590 1262,590 1283,613 1278,634 1306,615 1312,601 1329,593 1322,554 1344,560 1340,574 1374,543 1415,522 1472,511 1491,517 1484,536 1465,551 1449,569 1440,563 1423,585 1419,570 1388,576 1362,577 1355,607 1380,656 1364,684 1310,711 1319,764 1308,781 1298,771 1284,789 1304,820 1342,885 1313,931 1290,913 1258,880 1213,853 1171,858 1134,812 1112,838 1092,833 1091,885 1065,894 1042,884
+1295,657 1329,633 1338,646 1330,657

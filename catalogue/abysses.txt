@@ -1,92 +1,85 @@
-La brèche de Nacre|Gouache Art déco|La verrière de Nacre vient de céder. Tandis que les habitants courent vers la sortie, les plongeurs se faufilent entre les bancs de poissons.|#ffb457|53 45 1.65
+La brèche de Nacre|Gouache Art déco|Le courant s’engouffre sous la verrière. Dans les derniers mètres au sec, un père de famille sauve le landau et le goûter.|#ffc47d|52 54 1.65
 
-peche|Dredge|Dredge 1;Dredge le jeu;Dredge 2023;Dredge The Pale Reach;Dredge The Iron Rig;The Pale Reach;The Iron Rig;Dredge Complete Edition;Dredge édition complète;Dredge Deluxe Edition;Dredge Black Salt Games|259|90
-Le chalutier et la prise aux trois yeux
+peche|Dredge|Dredge 1;Dredge le jeu;Dredge 2023;Dredge The Pale Reach;Dredge The Iron Rig;The Pale Reach;The Iron Rig;Dredge Complete Edition;Dredge édition complète;Dredge Deluxe Edition;Dredge Black Salt Games|321|74
+Le chalutier orange et sa prise à trois yeux
 Il faut vendre ses prises et rentrer au port avant que la panique ne monte.
-La créature difforme dans le filet est une de ces prises appelées aberrations.
+Les prises aberrantes de ce petit bateau de pêche valent cher. Les tentacules et le troisième œil ne présagent rien de bon pour le retour au port.
 Moonglow Bay|Fishing North Atlantic|Sunless Sea
-70,87 79,54 87,56 86,74 146,78 148,60 159,57 160,28 138,28 115,0 169,0 176,23 171,58 182,63 183,42 221,32 220,12 191,10 192,4 226,0 230,33 264,35 287,47 280,93 324,14 330,4 352,5 355,21 348,24 356,35 384,112 376,117 351,45 344,32 341,22 332,19 287,107 307,112 313,87 342,62 355,88 361,84 365,98 350,99 342,115 372,126 365,148 338,150 315,140 282,137 246,142 221,129 191,133 147,113 110,117 77,115
-359,39 383,71 415,101 443,77 463,73 453,57 472,64 478,53 489,69 499,70 521,49 534,51 547,69 544,84 529,85 533,67 525,54 515,58 501,74 511,87 529,98 521,103 530,124 521,149 495,138 468,122 488,151 421,160 393,149 382,122
-378,68 405,90 388,123
+85,57 107,55 108,15 124,17 118,49 130,43 154,44 161,0 177,0 167,39 203,49 278,11 302,7 305,60 327,31 357,30 379,56 412,34 445,39 464,71 458,90 447,86 454,63 433,43 407,47 382,66 414,82 418,91 389,80 401,97 422,97 430,125 406,103 382,97 366,134 390,130 436,132 460,149 450,188 433,183 432,160 414,151 421,178 408,175 402,158 382,174 244,143 202,126 170,101 96,88
+204,67 270,31 228,87 208,90
+238,83 280,28 291,37 291,60
 
-raie|ABZÛ|Abzu;Abzû le jeu;Abzu 2016;Abzû Giant Squid;ABZU PS4;Abzu Dive|852|98
-La nageuse sur la raie manta
+raie|ABZÛ|Abzu;Abzû le jeu;Abzu 2016;Abzû Giant Squid;ABZU PS4;Abzu Dive|736|194
+La plongeuse au casque doré sur le dos de la raie manta
 Dans ce voyage de Giant Squid, on peut s’agripper aux grands animaux marins.
-La plongeuse se laisse porter par une raie manta dans un océan à ranimer.
+La nageuse s’accroche à la grande raie. Sa combinaison noire et or et le drone triangulaire rappellent la traversée des ruines sous-marines.
 Beyond Blue|The Pathless|AER Memories of Old
-628,65 663,68 692,64 741,80 790,90 769,71 746,57 701,56 659,32 716,34 743,42 784,73 807,89 858,85 839,73 864,68 884,56 900,66 900,81 882,90 894,111 921,136 941,134 976,118 984,96 987,126 978,153 961,181 938,197 945,181 921,174 878,186 902,203 863,191 814,187 770,195 724,214 688,223 732,207 757,180 727,153 693,129 676,121 651,124 684,105 724,102 778,118 828,115 850,120 853,112 805,112 777,104 704,84 664,87 637,85
-873,113 879,99 901,129 882,124
+486,172 535,174 592,204 628,181 565,165 524,164 495,150 509,130 566,138 588,154 634,153 650,143 609,109 533,97 553,72 612,103 684,135 709,131 728,86 704,36 666,6 706,12 745,40 800,113 818,130 854,149 891,191 871,125 903,150 916,185 914,223 925,255 917,285 908,262 886,255 884,295 858,321 870,283 818,252 793,257 782,287 791,309 809,317 784,320 751,288 658,272 558,227
+827,81 866,53 883,100 858,103
 
-faim|Hungry Shark|Hungry Shark World;Hungry Shark Evolution;Hungry Sharks;Hungry Shark 1;Hungry Shark Part 1;Hungry Shark 2;Hungry Shark Part 2;Hungry Shark 3;Hungry Shark Part 3;Hungry Shark Heroes;Hungry Shark VR;Hungry Shark Primal;HSW;HSE;Hungry Shark Trilogy|289|247
-Le grand requin et la bouée
+faim|Hungry Shark|Hungry Shark World;Hungry Shark Evolution;Hungry Sharks;Hungry Shark 1;Hungry Shark Part 1;Hungry Shark 2;Hungry Shark Part 2;Hungry Shark 3;Hungry Shark Part 3;Hungry Shark Heroes;Hungry Shark VR;Hungry Shark Primal;HSW;HSE;Hungry Shark Trilogy|287|244
+Le requin qui avale la bouée et les pièces
 Sa jauge de vie se vide en permanence. Pour survivre, il dévore tout.
-Dans cette série mobile, le menu du requin s’étend bien au-delà des poissons.
+Son appétit ne s’arrête pas aux poissons. Des pièces d’or jalonnent les repas du squale, qui doit manger sans cesse pour ne pas dépérir.
 Maneater|Jaws Unleashed|Depth
-49,226 84,226 144,249 163,239 177,216 175,192 166,169 211,186 241,208 291,197 352,193 412,198 440,206 433,229 414,256 438,267 451,280 456,291 469,294 476,310 473,335 459,349 440,351 416,335 412,329 385,330 358,315 323,314 277,331 225,361 245,325 191,325 160,345 175,321 120,316 82,337 78,317 89,278
-399,282 407,276 425,283 426,295 416,295
-419,329 446,318 457,295 466,297 473,317 468,338 451,347 434,344
+72,200 96,152 59,105 126,123 154,155 173,149 173,110 230,161 279,179 288,159 324,203 367,263 383,334 356,344 369,380 355,403 313,394 291,359 262,334 232,272 188,261 169,235 211,250 174,198 136,168 104,177
+315,348 331,346 349,368 337,380 318,375
+363,412 375,403 399,427 403,441 384,438
+200,288 214,289 252,315 246,324 218,305
 
-sonar|Ecco the Dolphin|Ecco;Ecco le dauphin;Ecco The Dolphin 1;Ecco the Dolphin 2;Ecco The Tides of Time;Ecco 2;Ecco Defender of the Future;Ecco Jr;Ecco the Dolphin Defender of the Future;Ecco Sega;Echo the Dolphin;Echo le dauphin|237|427
-Le dauphin et les ondes
+sonar|Ecco the Dolphin|Ecco;Ecco le dauphin;Ecco The Dolphin 1;Ecco the Dolphin 2;Ecco The Tides of Time;Ecco 2;Ecco Defender of the Future;Ecco Jr;Ecco the Dolphin Defender of the Future;Ecco Sega;Echo the Dolphin;Echo le dauphin|185|376
+Le dauphin qui émet des ondes
 Une tempête aspire son banc. Un dauphin part à sa recherche sur Mega Drive.
-Son chant sert de sonar et lui permet de communiquer avec les autres animaux.
+Les étoiles sur le front du dauphin et les cercles devant son museau rappellent le compagnon de la Mega Drive et son sonar.
 Dolphin Spirit|Dolphin Island|James Pond
-86,483 105,470 139,465 180,430 215,409 215,395 204,377 226,383 253,397 280,391 310,394 330,402 339,413 354,418 356,425 334,424 350,436 357,438 351,442 310,437 292,447 272,476 261,486 269,457 230,478 248,454 215,462 180,473 154,483 141,506 124,524 130,493 110,480
-358,447 363,438 362,415 367,422 367,439
-365,457 374,447 377,433 375,422 367,408 380,417 382,442 374,453
-374,467 390,447 390,427 376,399 390,409 396,429 394,448 386,459
-385,477 402,456 408,438 404,416 388,390 404,404 412,421 414,444 405,464
-397,485 416,466 425,445 425,418 405,378 416,387 428,411 433,437 426,460
-409,496 432,470 443,444 442,414 416,363 435,377 448,409 449,438 437,477
-439,497 453,475 462,448 463,416 455,387 432,356 449,367 464,390 471,423 466,461 454,485
+5,480 3,414 31,345 101,307 62,280 110,281 173,327 228,347 253,374 274,432 301,469 295,483 229,455 191,444 151,466 115,472 143,440 162,425 131,425 73,446 97,410 62,408 24,439 8,506
+299,445 312,431 343,426 374,455 377,495 361,523 338,534 295,534 277,510 277,490 310,481
 
-chaine|Feeding Frenzy|Feeding Frenzy 1;Feeding Frenzy 2;Feeding Frenzy 2 Shipwreck Showdown;Feeding Frenzy Deluxe;Feeding Frenzy Shipwreck Showdown;Feeding Frenzy PopCap;Feeding Frenzy 2 Deluxe;FF2;FF|476|553
-Les trois poissons qui se poursuivent
+chaine|Feeding Frenzy|Feeding Frenzy 1;Feeding Frenzy 2;Feeding Frenzy 2 Shipwreck Showdown;Feeding Frenzy Deluxe;Feeding Frenzy Shipwreck Showdown;Feeding Frenzy PopCap;Feeding Frenzy 2 Deluxe;FF2;FF|460|434
+La poursuite des trois poissons par ordre de taille
 On commence minuscule et on remonte la chaîne alimentaire, bouchée après bouchée.
-Le poisson orange peut avaler le petit blanc, mais le grand bleu le guette.
+Le poisson orange est à la fois proie et prédateur. Manger plus petit que soi permet de grossir, puis d’avaler ses anciens ennemis.
 Fishdom|Insaniquarium|Tasty Blue
-102,562 120,552 132,551 151,558 168,562 188,565 165,572 170,585 149,573 134,578 139,587 112,575
-192,557 224,541 238,538 253,518 278,504 263,522 293,509 280,525 305,521 283,547 311,562 340,552 352,550 330,574 349,601 313,587 279,581 301,601 274,592 263,587 269,606 240,593 249,611 228,588 195,581 213,570 211,561
-359,610 369,589 372,604 397,584 400,593 422,579 391,554 387,568 379,548 368,559 366,534 385,519 433,502 453,501 491,483 477,497 527,475 519,487 570,485 556,494 581,505 579,547 595,554 641,525 620,565 622,603 641,625 591,593 561,600 573,616 540,614 519,608 486,614 509,645 481,631 460,613 435,609 394,619 367,620
+382,347 410,368 424,327 452,386 471,398 492,439 493,460 478,457 473,485 453,471 419,425
+488,426 505,449 520,442 521,427 537,449 564,498 547,500 542,513 516,497 492,497 510,483 488,479 501,459
+565,496 571,495 577,488 595,503 611,513 606,524 581,519 550,518 563,509
 
-capsule|Subnautica|Subnautica 1;Sub Nautica;Subnautica Below Zero;Subnautica 2;Subnautica Below 0;Below Zero;Subnautica Sub Zero;Subnautica le jeu;Subnautica Unknown Worlds|827|551
-La capsule et le petit submersible jaune
+capsule|Subnautica|Subnautica 1;Sub Nautica;Subnautica Below Zero;Subnautica 2;Subnautica Below 0;Below Zero;Subnautica Sub Zero;Subnautica le jeu;Subnautica Unknown Worlds|686|370
+Le petit sous-marin et la capsule de secours orange
 Seul rescapé de l’Aurora, tu explores les mers de la planète 4546B.
-Après le crash, les ressources du récif servent à construire des submersibles.
+La capsule de survie orange et le petit submersible individuel à verrière évoquent les premières explorations après le naufrage de l’Aurora.
 The Planet Crafter|Stranded Deep|Raft
-632,487 643,457 667,441 702,416 732,423 747,429 753,440 747,460 728,479 690,493 649,497
-718,555 719,535 736,529 749,531 764,499 802,492 811,477 833,476 833,467 841,469 842,479 851,484 852,493 866,501 881,523 888,555 877,583 863,598 880,610 898,587 917,579 937,599 924,617 927,599 913,594 906,601 883,623 850,602 814,610 788,601 779,612 806,630 827,628 840,650 820,636 808,644 820,663 800,652 798,638 774,628 760,612 761,600 747,580 736,559
-661,575 674,576 674,558 687,564 689,576 706,548 712,576 728,558 731,572 744,570 753,584 742,589 760,593 750,631 693,632 680,599 699,596 689,585
-817,663 843,670 850,657 856,677 869,662 875,642 886,663 899,647 890,631 905,634 908,613 922,633 936,622 934,646 920,672 940,657 948,642 965,655 979,628 988,644 994,630 1009,641 1018,657 981,666 968,680 949,674 941,707 902,698 891,711 863,695 835,701
+501,344 542,335 558,349 591,350 606,319 623,322 621,337 646,322 679,320 692,332 736,336 771,359 782,396 801,396 812,413 790,421 779,409 772,431 716,423 700,441 634,433 602,419 606,399 583,412 571,408 585,374 547,356
+525,275 541,258 562,246 596,261 608,280 602,302 582,324 542,315 526,295
 
-eclair|BioShock|Bioshock 1;Bio Shock;Bioshock Remastered;Bioshock 2;Bioshock 2 Remastered;Bioshock The Collection;Bioshock Collection;Bioshock Rapture;Bioshock 2007;Bioshock Infinite;Bioshock Infinite Burial at Sea|1358|293
-Le scaphandrier qui lance des éclairs
+eclair|BioShock|Bioshock 1;Bio Shock;Bioshock Remastered;Bioshock 2;Bioshock 2 Remastered;Bioshock The Collection;Bioshock Collection;Bioshock Rapture;Bioshock 2007;Bioshock Infinite;Bioshock Infinite Burial at Sea|1352|455
+Le scaphandrier à la foreuse qui agrippe le câble sous tension
 Andrew Ryan a bâti Rapture au fond de l’Atlantique.
-Un plasmide électrique et une clé anglaise font merveille contre les machines.
+La ville Art déco est celle d’Andrew Ryan. La foreuse, le casque aux hublots lumineux et les décharges électriques rappellent les rues de Rapture.
 System Shock|Prey|Atomic Heart
-1274,359 1295,326 1303,298 1319,282 1319,259 1333,251 1343,256 1349,240 1365,234 1380,243 1381,262 1400,262 1435,243 1453,218 1479,215 1518,198 1509,204 1469,224 1455,226 1445,242 1475,229 1491,231 1468,237 1455,245 1483,246 1522,257 1491,256 1460,250 1445,254 1412,270 1383,290 1370,308 1398,317 1410,361 1393,365 1387,333 1350,334 1305,396 1291,398 1319,353 1335,304 1304,329 1285,355 1296,359 1295,370
-1490,168 1513,150 1547,143 1570,144 1577,156 1564,169 1533,173 1538,183 1557,177 1572,185 1576,201 1606,202 1614,186 1582,173 1580,164 1626,165 1654,177 1657,187 1621,196 1610,218 1635,229 1641,245 1631,255 1628,238 1602,223 1592,237 1604,255 1612,262 1626,252 1626,267 1603,282 1587,265 1554,282 1520,295 1504,316 1496,308 1519,276 1550,259 1572,249 1548,236 1520,237 1517,226 1492,238 1491,229 1500,221 1545,226 1551,209 1537,211 1529,181 1526,173 1499,174
+890,483 1084,435 1139,422 1189,438 1204,449 1249,444 1273,424 1302,434 1317,405 1341,386 1394,373 1422,381 1436,397 1457,411 1450,476 1476,481 1510,465 1514,449 1491,448 1473,425 1510,431 1542,408 1587,385 1560,426 1559,452 1597,437 1607,448 1558,472 1579,494 1563,491 1557,536 1542,497 1535,485 1518,501 1474,533 1418,518 1393,548 1447,576 1498,642 1524,663 1516,675 1446,677 1422,635 1398,603 1321,607 1265,640 1193,681 1206,737 1103,743 1141,686 1175,638 1204,598 1247,575 1266,527 1241,522 1233,491 1193,494 1134,524 1023,500
+1567,475 1623,442 1671,353 1671,425 1621,460 1604,480 1628,520 1660,546 1643,579 1621,542 1589,544 1602,509
 
-harpon|Dave the Diver|Dave Diver;Dave the Diver 1;Dave le plongeur;Dave the Diver le jeu;Dave the Diver Godzilla;Dave the Diver Dredge;DTD;Dave The Diver Ichiban’s Holiday|177|796
-Le pêcheur au harpon et le thon
+harpon|Dave the Diver|Dave Diver;Dave the Diver 1;Dave le plongeur;Dave the Diver le jeu;Dave the Diver Godzilla;Dave the Diver Dredge;DTD;Dave The Diver Ichiban’s Holiday|205|746
+Le pêcheur au harpon et son panier de sushis
 Le jour, on explore le Trou Bleu. Le soir, on sert les sushis chez Bancho.
-Le thon au bout du harpon alimentera le restaurant du soir.
+Le plongeur ramène un thon. Le petit panier de sushis à sa ceinture évoque son second métier au restaurant de Bancho.
 Sushi Striker|Fishing Planet|Sushi Bar Express
-0,920 29,898 35,867 69,815 35,810 20,794 73,695 93,674 114,661 141,667 156,682 181,677 212,676 239,693 246,710 238,724 253,733 305,734 350,741 365,748 396,751 396,755 345,752 321,753 310,774 270,799 226,807 210,843 241,854 263,896 272,941 199,941 171,912 133,907 120,925 102,941 0,941
-389,751 430,753 420,739 400,722 458,751 505,726 477,706 507,705 563,723 609,719 664,740 688,761 660,779 684,776 666,791 636,805 599,797 546,819 558,799 517,801 466,826 498,793 452,778 418,817 399,825 418,797 431,774 426,756 391,755
+61,770 83,718 126,632 159,625 183,651 193,627 229,608 268,619 288,659 294,675 344,698 394,732 434,749 439,759 527,773 477,686 541,707 598,757 660,712 613,663 675,668 718,692 801,685 923,701 931,714 906,747 931,741 917,764 857,800 773,828 735,857 703,859 721,828 656,830 592,885 617,841 553,829 462,857 523,809 538,781 435,769 420,787 388,775 373,793 419,853 374,875 302,856 189,896 109,866 94,840 87,791
+308,782 339,775 358,787 315,789
 
-photo|Endless Ocean|Endless Ocean 1;Endless Ocean 2;Endless Ocean 2 Aventuriers des fonds marins;Endless Ocean Blue World;Endless Ocean 2 Blue World;Endless Ocean Luminous;Endless Ocean Wii;Forever Blue;Aventuriers des fonds marins|822|813
-Le photographe et la tortue de mer
+photo|Endless Ocean|Endless Ocean 1;Endless Ocean 2;Endless Ocean 2 Aventuriers des fonds marins;Endless Ocean Blue World;Endless Ocean 2 Blue World;Endless Ocean Luminous;Endless Ocean Wii;Forever Blue;Aventuriers des fonds marins|750|598
+La photographe et la tortue marine dans le courant
 Sur Wii, les premières plongées de la série ont lieu en mer de Manoa Lai.
-Photographier la faune marine fait partie de la vie de guide de plongée.
+À Manoa Lai, le guide peut photographier les animaux au fil des plongées. Ici, une tortue passe juste devant l’appareil.
 Aquanaut’s Holiday|Beyond Blue|Sea Life Safari
-517,903 577,860 611,854 646,865 688,841 684,827 710,811 721,823 722,817 747,795 778,789 797,792 807,769 823,758 844,761 858,779 871,785 877,758 891,760 904,748 912,761 907,775 894,783 895,792 912,796 912,833 886,837 873,846 859,842 833,864 807,875 783,855 750,883 714,915 674,929 629,918 593,924 558,941 550,941 611,890 672,900 697,871 648,884 578,876
-935,890 942,849 953,835 984,816 946,804 947,785 961,775 982,777 1011,791 1046,773 1096,775 1138,798 1168,827 1152,830 1174,846 1168,857 1148,846 1123,849 1142,861 1123,860 1100,850 1078,850 1107,888 1090,891 1067,880 1038,859 1026,838 1002,825 979,845
+242,576 280,554 343,546 397,591 429,572 450,575 441,560 477,547 436,527 425,507 470,519 508,531 531,529 540,547 541,573 560,567 570,548 589,551 591,569 576,581 575,600 549,594 519,625 493,600 438,604 393,618 374,605 345,600 295,629 271,617 304,593 375,586 342,565 304,578 271,595
+567,649 591,621 666,601 727,565 775,547 839,557 870,532 912,520 929,531 924,556 879,592 922,609 941,640 924,648 876,625 835,672 770,685 755,684 815,597 755,626 682,651 610,654 571,699 574,678 594,659
 
-landau|Octodad|Octodad Dadliest Catch;Octodad Dadliest Catch 2014;Octodad 1;Octodad 2;Octo Dad;Octodad le jeu;Dadliest Catch;Octodad 2010|1324|747
-Le papa poulpe et le landau
+landau|Octodad|Octodad Dadliest Catch;Octodad Dadliest Catch 2014;Octodad 1;Octodad 2;Octo Dad;Octodad le jeu;Dadliest Catch;Octodad 2010|1368|702
+Le papa à huit bras qui pousse le landau, biberon à la main
 Il doit accomplir les gestes du quotidien sans éveiller les soupçons de sa famille.
-Tenir le guidon du landau devient une épreuve avec des tentacules.
+Un complet bleu et une moustache ne suffisent pas à masquer ses tentacules. Ce père poulpe tente de passer pour un humain dans les gestes du quotidien.
 I Am Bread|Surgeon Simulator|Moving Out
-1174,888 1176,863 1217,841 1192,830 1194,807 1214,790 1235,792 1235,811 1217,803 1213,820 1234,819 1256,792 1256,763 1283,715 1330,685 1356,679 1353,666 1363,653 1365,635 1394,624 1406,626 1418,640 1427,645 1427,663 1438,688 1423,695 1394,719 1420,722 1452,704 1475,686 1478,671 1502,655 1508,632 1506,608 1496,590 1484,597 1488,616 1470,612 1474,581 1488,569 1509,571 1523,588 1523,607 1516,616 1528,637 1520,658 1493,683 1481,718 1457,741 1441,746 1451,751 1455,763 1428,770 1407,784 1371,783 1377,802 1395,818 1410,802 1427,815 1420,841 1401,850 1387,837 1376,848 1391,868 1415,852 1438,853 1443,878 1427,867 1397,889 1363,888 1339,866 1323,826 1312,859 1326,877 1316,889 1284,887 1257,894 1234,887 1226,869 1240,862 1235,847 1210,867 1195,877 1189,897
-1452,758 1469,758 1479,780 1517,779 1503,743 1509,716 1534,705 1587,715 1611,740 1625,775 1617,806 1607,826 1621,847 1615,873 1593,890 1569,887 1551,861 1530,860 1518,881 1499,891 1467,888 1448,866 1449,846 1462,828 1452,803 1458,777
+1092,807 1116,785 1142,790 1167,803 1235,784 1233,752 1214,721 1221,690 1248,680 1261,645 1274,659 1279,702 1265,720 1238,707 1234,729 1266,752 1294,738 1318,685 1287,660 1291,636 1318,619 1366,619 1403,649 1403,671 1432,660 1436,678 1405,696 1465,721 1508,742 1512,758 1550,754 1514,698 1530,664 1568,652 1603,658 1649,711 1633,759 1615,795 1642,818 1633,855 1602,877 1559,871 1541,862 1519,881 1486,866 1476,838 1487,814 1452,774 1446,752 1415,769 1385,771 1403,786 1437,793 1451,814 1442,840 1417,850 1399,840 1408,822 1424,833 1423,819 1389,804 1348,845 1366,863 1373,848 1391,856 1380,874 1351,875 1322,859 1326,830 1296,845 1252,850 1234,867 1260,854 1263,872 1245,886 1217,876 1214,854 1226,832 1179,816 1153,837 1170,837 1168,856 1145,858 1140,838 1152,817 1122,805 1105,818 1120,830 1103,837 1086,830
+1456,762 1474,748 1498,748 1500,760 1465,764 1473,791

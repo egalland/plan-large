@@ -1,91 +1,81 @@
-Le canapé prend l’air|Affiche de comédie · Sérigraphie|Une crémaillère à Brooklyn. À ce rythme, tout le quartier sera invité avant que le canapé se pose.|#ffad5c|37 41 1.65
+Le café des catastrophes|Caricature de théâtre · Encre et gouache|Le ballon entre au café avant son propriétaire. Au premier rang, quelqu’un a prévu la pluie.|#ffb858|45 46 1.65
 
-canape|Friends|Friends 1994;Friends la série;Friends série TV;Friends NBC;Friends New York;Les Amis;Friends les amis;F R I E N D S;Friends saison 1;Friends avec Jennifer Aniston|554|267
-Le canapé orange et les tasses de café
+canape|Friends|Friends 1994;Friends la série;Friends série TV;Friends NBC;Friends New York;Les Amis;Friends les amis;F R I E N D S;Friends saison 1;Friends avec Jennifer Aniston|540|544
+Le canapé, le canard et le poussin
 Six amis new-yorkais ont leurs habitudes au Central Perk.
-Le canapé de leur café et le déménagement de Ross se croisent ici.
+Le canard et le poussin de Joey et Chandler ont investi le canapé du Central Perk.
 Cougar Town|Happy Endings|New Girl
-28,254 34,231 76,204 91,207 93,228 101,248 136,258 147,212 112,189 119,141 131,117 143,111 132,91 158,81 168,69 192,58 203,72 196,88 203,106 196,119 226,111 282,95 300,76 317,87 300,107 230,131 205,137 150,158 162,192 154,254 193,278 209,281 233,253 214,225 212,205 244,185 253,198 248,211 266,215 260,233 279,243 297,243 330,233 334,244 277,312 304,344 365,403 383,460 369,489 349,450 341,413 272,384 264,427 249,421 259,365 231,320 210,294 199,313 172,325 226,351 232,367 190,432 163,432 186,381 117,384 88,362 48,320
-372,251 378,230 391,221 421,226 427,198 442,182 461,177 529,183 648,212 743,236 756,253 754,310 785,313 806,331 802,349 779,361 747,408 719,409 708,433 701,430 700,410 507,363 428,343 418,363 413,362 416,339 376,311
-161,464 164,431 186,420 213,426 227,442 249,426 280,434 293,462 303,431 330,423 356,450 354,474 333,481 345,533 333,532 304,536 290,530 266,555 233,549 213,547 184,555 176,538 173,507 152,468
-324,120 331,95 344,85 358,57 337,48 346,38 371,33 392,37 404,59 386,81 402,87 422,104 436,107 427,121 397,134 368,142 333,142
-658,4 715,0 723,27 712,52 696,54 691,72 695,83 687,98 678,86 683,64 660,49
+278,633 305,549 310,483 339,481 347,461 369,445 394,438 412,446 407,456 421,472 419,482 454,485 468,496 487,478 499,473 517,486 534,482 563,504 558,486 577,474 605,467 627,478 633,512 640,481 646,466 674,454 698,464 701,485 686,538 706,544 722,552 742,589 760,614 751,630 744,657 716,687 699,721 700,748 707,821 701,839 695,861 679,865 679,843 585,856 582,872 563,874 569,831 555,808 534,797 500,793 483,795 468,736 417,715 408,687 384,674 373,646 345,626 303,623
 
-savants|The Big Bang Theory|Big Bang Theory;La Théorie du Big Bang la série;Big Bang Théorie;The Big Bang Theorie;La théorie du Big Bang;TBBT;BBT;The Big Bang Theory 2007;Big Bang Theory la série;BigBangTheory;The Big Bang Theory avec Jim Parsons|847|98
-Les physiciens au tableau noir
+savants|The Big Bang Theory|Big Bang Theory;La Théorie du Big Bang la série;Big Bang Théorie;The Big Bang Theorie;La théorie du Big Bang;TBBT;BBT;The Big Bang Theory 2007;Big Bang Theory la série;BigBangTheory;The Big Bang Theory avec Jim Parsons|657|356
+Le tableau noir des deux physiciens
 À Pasadena, deux colocataires surdoués rencontrent leur voisine Penny.
-La maquette et l’atome rappellent que Leonard et Sheldon sont physiciens.
+L’atome et les orbites évoquent les calculs des deux colocataires de Caltech.
 Young Sheldon|Community|Silicon Valley
-723,165 731,136 749,115 759,116 751,93 757,83 782,73 791,79 784,15 844,28 840,17 851,13 854,33 900,50 904,123 922,111 940,106 920,93 922,74 939,60 960,64 970,83 962,101 963,118 979,94 992,99 973,154 966,162 947,151 928,170 901,208 889,210 922,156 897,186 798,172 769,174 742,172
-807,126 805,102 800,98 803,126
+424,476 440,449 467,390 487,366 504,358 499,340 513,311 531,297 555,286 575,295 667,249 710,321 725,321 745,339 770,326 785,330 800,352 792,385 786,393 798,400 773,424 730,459 719,473 706,457 682,449 655,452 638,471 622,475 602,456 581,462 553,472 540,481 519,468 490,471 472,491 461,480
+426,462 409,458 416,436 430,438
 
-portrait|Modern Family|ModernFamily;Famille moderne;Les Familles modernes;Une famille moderne;Famille moderne 2009;Modern Family 2009;Modern Family la série;Modern Family ABC;MF;Modern Family les Pritchett|1133|303
-La photo de famille et le chien dans la boue
+portrait|Modern Family|ModernFamily;Famille moderne;Les Familles modernes;Une famille moderne;Famille moderne 2009;Modern Family 2009;Modern Family la série;Modern Family ABC;MF;Modern Family les Pritchett|1180|551
+La famille en blanc et le bouledogue dans le cadre
 Chez les Pritchett, les Dunphy et les Tucker, tout finit face à la caméra.
-Une photo de famille en blanc et une bataille de boue ont clos la première saison.
+Devant le trépied, les deux papas tiennent le cadre du portrait avec leur fille et le bouledogue.
 Life in Pieces|The Middle|Black-ish
-998,328 1002,301 1005,284 1023,278 1027,304 1032,286 1031,267 1047,247 1059,255 1056,238 1072,225 1083,231 1090,212 1101,214 1113,232 1121,231 1128,219 1140,218 1148,239 1156,217 1168,220 1178,248 1194,228 1202,243 1217,236 1229,257 1238,277 1228,312 1233,367 1200,367 1195,361 1174,364 1165,346 1150,360 1131,356 1120,368 1090,367 1077,365 1068,348 1068,363 1039,361 1028,333 1025,364 1006,365
-1239,373 1253,304 1243,306 1241,285 1254,267 1279,250 1303,253 1328,245 1340,260 1336,323 1321,314 1327,367 1315,366 1307,313 1298,366 1278,371 1268,316 1248,376
-1019,382 1043,387 1079,411 1090,391 1087,377 1104,386 1124,375 1148,356 1167,365 1161,385 1156,405 1194,392 1232,385 1201,408 1236,402 1190,421 1112,429 1033,432 1077,413
+1024,548 1043,516 1053,505 1062,513 1072,456 1070,431 1084,411 1124,420 1271,433 1394,449 1408,465 1392,540 1425,544 1452,577 1436,615 1405,643 1380,639 1368,685 1180,654 1173,633 1158,626 1156,611 1116,611 1114,637 1083,644 1048,646 1041,630 1032,616 1024,577
+1084,661 1102,647 1114,645 1119,615 1155,618 1158,631 1170,636 1170,693 1132,707 1144,749 1159,786 1148,797 1129,738 1126,797 1131,835 1118,842 1117,740 1106,762 1087,792 1078,787 1102,721 1102,705 1083,697
 
-insigne|Brooklyn Nine-Nine|Brooklyn Nine Nine;Brooklyn 99;Brooklyn Nine 9;Brooklyn 9 9;Brooklyn NineNine;Brooklyn 99 la série;B99;B 9 9;BNN;BK99;Brooklyn Nine Nine 2013;Brooklyn 99 avec Andy Samberg|1536|386
-Les policiers à la poursuite de la couronne
+insigne|Brooklyn Nine-Nine|Brooklyn Nine Nine;Brooklyn 99;Brooklyn Nine 9;Brooklyn 9 9;Brooklyn NineNine;Brooklyn 99 la série;B99;B 9 9;BNN;BK99;Brooklyn Nine Nine 2013;Brooklyn 99 avec Andy Samberg|1322|335
+Les policiers et la couronne d’Halloween
 Au commissariat de Jake Peralta, même Halloween devient une compétition.
-Les collègues du 99 s’affrontent pour voler un objet, comme cette couronne.
+Une couronne attend les vainqueurs du braquage d’Halloween au commissariat du 99.
 The Rookie|Police Squad!|Reno 911!
-1333,375 1345,339 1362,318 1387,297 1411,297 1414,280 1426,266 1453,277 1448,289 1457,314 1467,307 1464,285 1474,280 1495,283 1497,305 1524,313 1527,333 1497,340 1492,363 1503,379 1480,398 1456,424 1430,458 1435,470 1414,471 1411,460 1432,404 1419,421 1405,411 1412,393 1430,382 1417,362 1433,351 1392,369 1382,394 1377,431 1385,442 1362,445 1376,390 1366,396 1356,389 1367,366
-1470,402 1496,396 1499,415 1517,395 1525,366 1513,385 1502,381 1516,349 1550,337 1562,314 1536,297 1547,294 1558,301 1556,274 1574,291 1583,271 1592,301 1604,301 1595,320 1591,337 1578,345 1598,374 1600,349 1621,324 1636,320 1636,308 1652,299 1662,317 1672,321 1672,526 1620,527 1593,506 1586,467 1577,465 1579,438 1597,393 1578,375 1557,390 1576,408 1536,477 1561,472 1552,485 1526,497 1522,484 1558,422 1512,410 1493,439 1486,430
+1169,380 1168,345 1203,294 1226,282 1222,259 1236,238 1260,229 1279,230 1294,221 1331,226 1364,239 1377,251 1363,275 1346,286 1379,295 1399,280 1393,259 1413,257 1443,269 1468,300 1462,311 1454,315 1455,330 1474,339 1488,378 1466,400 1441,415 1432,468 1419,499 1402,501 1414,466 1406,449 1233,424 1193,422 1183,394 1170,374
 
-taxi|Le Prince de Bel-Air|Prince de Bel Air;Le Prince de Belair;Le Prince de Bel Air 1990;Le prince de Bel Air avec Will Smith;The Fresh Prince of Bel-Air;Fresh Prince of Bel Air;The Fresh Prince;Fresh Prince;Prince of Bel Air;TFPOBA;FPBA;Le Prince de Bel-Air la série|464|554
-Le nouveau venu, le taxi et le ballon
+taxi|Le Prince de Bel-Air|Prince de Bel Air;Le Prince de Belair;Le Prince de Bel Air 1990;Le prince de Bel Air avec Will Smith;The Fresh Prince of Bel-Air;Fresh Prince of Bel Air;The Fresh Prince;Fresh Prince;Prince of Bel Air;TFPOBA;FPBA;Le Prince de Bel-Air la série|1469|148
+Le jeune basketteur au taxi jaune
 Sa mère l’envoie chez son oncle et sa tante en Californie.
-Du basket à la course en taxi, le générique raconte le départ de Philadelphie.
+Le ballon échappé et le taxi jaune font un clin d’œil au générique du Prince.
 La Vie de famille|Tout le monde déteste Chris|La Fête à la maison
-275,581 282,548 352,536 383,480 407,468 415,474 407,416 448,405 438,389 474,370 492,398 554,397 561,456 523,459 570,481 567,493 593,510 591,572 607,575 596,659 543,671 525,662 518,678 538,684 532,699 482,695 480,663 454,676 447,711 428,730 396,727 402,703 425,696 429,671 361,669 381,648 446,645 435,636 458,624 442,615 419,614 389,619 395,599 380,585 363,607 348,634 325,641 284,648 280,625 272,611
-355,534 393,479 419,477 409,529
+1336,223 1336,147 1354,140 1377,139 1399,115 1375,110 1384,86 1411,77 1426,66 1441,54 1477,55 1494,72 1550,69 1559,50 1596,51 1594,91 1597,186 1592,239 1548,229 1542,249 1534,270 1513,273 1495,262 1494,225 1468,197 1453,223 1462,252 1461,273 1448,269 1429,253 1426,230 1396,226 1361,220 1354,214
+505,194 504,171 514,151 526,140 542,132 561,131 579,139 591,152 597,173 595,190 583,210 567,222 547,225 530,222 515,212
 
-caddie|Malcolm|Malcolm in the Middle;Malcom;Malcom in the Middle;Malcolm la série;Malcolm série TV;Malcolm 2000;Malcolm in the middle 2000;MITM;Malcolm et sa famille;Malcolm avec Frankie Muniz;Malcom la série|771|523
-La fratrie en chariot et la mère en colère
-Même avec un QI de 165, ce garçon n’échappe ni à ses frères ni à sa mère Lois.
-Entre les farces des frères et le talent de Hal pour le roller, ça va vite.
+caddie|Malcolm|Malcolm in the Middle;Malcom;Malcom in the Middle;Malcolm la série;Malcolm série TV;Malcolm 2000;Malcolm in the middle 2000;MITM;Malcolm et sa famille;Malcolm avec Frankie Muniz;Malcom la série|1021|350
+Les frères à roulettes et leur engin de fortune
+Avec 165 de QI, ce garçon n’échappe ni à ses frères ni à sa mère Lois.
+Les garçons testent une invention sous le regard de Lois. Chez eux, même le père fait du roller.
 The Middle|Ma famille d’abord|Ma famille en folie
-681,517 685,506 710,501 697,479 703,462 735,455 745,486 762,485 752,470 752,438 769,435 771,423 801,431 802,413 829,412 838,430 830,451 854,460 848,440 869,419 888,422 887,442 909,476 905,508 943,528 947,547 934,560 924,548 899,525 879,494 873,518 871,559 849,570 844,562 852,552 863,549 864,500 872,477 852,476 825,548 826,586 818,591 810,585 811,577 768,566 767,579 742,588 733,579 752,574 700,550
-832,401 846,390 863,396 889,379 903,377 902,350 916,341 900,330 927,335 948,331 942,345 947,367 963,368 979,364 986,377 974,401 990,402 1006,428 1014,454 1022,451 1032,474 1025,478 1008,460 980,471 956,473 935,464 923,499 929,515 908,513 911,505 922,456 914,452 935,408 896,399 881,396 847,408
-951,385 962,398 970,383
-753,537 770,539 801,535 817,545 815,560 786,557
+870,251 879,228 906,217 901,197 921,165 945,154 972,169 980,201 1009,225 1033,242 1054,240 1081,219 1108,216 1097,200 1123,197 1140,180 1165,185 1177,197 1161,226 1163,261 1135,285 1154,292 1145,337 1174,391 1171,412 1121,415 1104,402 1112,357 1107,319 1094,386 1086,409 1076,403 1066,420 1042,419 1044,393 1056,361 1041,353 1031,380 1014,373 1003,360 927,355 916,372 885,368 883,340 906,327 892,288 870,268
+956,282 956,311 960,327 947,327
+969,328 987,294 996,315 996,332
+1008,334 1030,266 1040,315
+970,157 982,137 1007,138 1033,122 1068,111 1080,99 1074,76 1093,68 1112,79 1128,71 1138,89 1125,115 1124,125 1152,117 1172,124 1208,131 1234,112 1227,127 1242,124 1234,134 1242,144 1216,139 1165,145 1119,151 1093,184 1086,214 1052,235 1035,228 1043,196 1031,188 1019,213 1000,195 1011,179 982,182
 
-papier|The Office (US)|The Office;The Office US;The Office USA;The Office américaine;The Office version américaine;The Office 2005;The Office Steve Carell;The Office NBC;The Office avec Steve Carell;The American Office;The Office Scranton;The Office série américaine|1160|590
-Les collègues sur leur fauteuil à roulettes
+papier|The Office (US)|The Office;The Office US;The Office USA;The Office américaine;The Office version américaine;The Office 2005;The Office Steve Carell;The Office NBC;The Office avec Steve Carell;The American Office;The Office Scranton;The Office série américaine|1509|611
+Les employés, les ramettes et l’agrafeuse en gelée
 À Scranton, une équipe tourne un documentaire chez Dunder Mifflin.
-L’agrafeuse de Dwight finit dans la gelée grâce à une farce de Jim.
+Les ramettes volent, mais l’agrafeuse de Dwight tient bon dans la gelée de Jim.
 Parks and Recreation|Superstore|30 Rock
-1005,558 1023,553 1068,562 1098,551 1061,534 1066,515 1094,495 1114,506 1118,489 1102,472 1109,451 1142,442 1150,464 1154,489 1145,498 1167,508 1197,487 1225,490 1257,499 1274,513 1287,549 1306,546 1298,584 1285,610 1297,617 1316,577 1328,584 1319,634 1306,646 1298,632 1276,634 1250,655 1259,674 1289,648 1279,676 1252,700 1239,696 1249,682 1225,655 1175,664 1171,705 1213,712 1219,725 1201,734 1198,720 1167,713 1162,742 1140,745 1148,729 1154,712 1126,720 1113,734 1098,726 1104,710 1157,694 1157,675 1114,678 1103,648 1070,606 1088,581 1103,564 1063,575 1020,571
-1182,468 1206,441 1218,421 1261,429 1227,470
-1255,427 1275,399 1309,390 1290,414
-1285,444 1324,419 1340,444 1305,459
-1313,462 1345,448 1369,461 1331,484
-1296,546 1321,532 1363,523 1346,549
-1358,534 1387,492 1431,492 1413,522
+1052,860 1050,826 1060,801 1082,796 1102,812 1109,851 1135,851 1157,822 1133,813 1175,791 1219,710 1256,712 1312,779 1334,775 1383,752 1389,721 1414,692 1445,675 1486,684 1508,717 1518,748 1528,758 1543,717 1554,735 1544,761 1588,726 1597,737 1560,771 1595,771 1591,783 1568,784 1577,813 1541,796 1520,788 1508,825 1557,834 1602,799 1618,801 1612,848 1651,881 1657,914 1609,929 1625,941 1419,941 1424,875 1362,941 1150,941 1158,918 1208,905 1198,845 1154,878 1120,877 1107,927 1079,938 1073,917
+1410,661 1418,638 1436,633 1449,589 1468,574 1491,571 1492,520 1475,495 1457,486 1472,452 1441,434 1468,410 1486,391 1502,379 1522,391 1557,394 1576,425 1586,475 1605,448 1631,447 1665,517 1672,605 1672,811 1647,837 1620,770 1583,711 1572,724 1554,697 1517,680 1454,668
 
-micro|Seinfeld|Seinfeld 1989;Seinfeld la série;Seinfeld NBC;Seinfeld New York;The Seinfeld Chronicles;Jerry Seinfeld;Seinfeld série TV;Seinfield;Seinfeld avec Jerry Seinfeld|156|703
-L’humoriste en chemise bouffante
+micro|Seinfeld|Seinfeld 1989;Seinfeld la série;Seinfeld NBC;Seinfeld New York;The Seinfeld Chronicles;Jerry Seinfeld;Seinfeld série TV;Seinfield;Seinfeld avec Jerry Seinfeld|107|278
+L’humoriste à la chemise de pirate
 Un humoriste et ses amis new-yorkais ont bâti une sitcom sur presque rien.
-Le stand-up, les céréales et une chemise de pirate font partie du quotidien de Jerry.
+Jerry ouvre son spectacle au micro. Cette fameuse chemise devait passer à la télévision.
 Curb Your Enthusiasm|Frasier|Mad About You
-0,718 42,668 84,629 113,616 84,613 60,598 68,565 81,558 85,531 107,514 133,518 151,533 175,539 162,550 162,563 133,569 148,593 171,585 173,612 150,626 150,642 179,666 197,639 182,599 198,576 212,584 214,626 234,631 236,653 229,668 251,692 277,683 295,657 333,646 353,637 366,609 380,589 394,599 378,623 418,617 455,623 429,634 443,642 407,644 382,643 357,660 370,695 334,735 310,749 273,759 231,733 219,767 229,818 201,855 186,941 88,941 115,826 74,838 15,812 20,777 0,741
-245,811 278,789 318,784 350,800 413,768 420,776 375,813 391,818 359,872 331,887 276,871 255,848
+0,130 31,101 44,83 91,69 112,92 120,116 99,122 129,150 109,153 99,184 120,200 157,212 123,181 125,169 143,165 175,211 208,220 200,229 208,246 230,240 211,194 221,193 233,215 236,191 247,213 255,203 251,226 272,210 267,226 248,255 288,289 297,313 279,359 255,377 203,364 190,385 243,418 264,452 310,482 303,539 276,580 252,547 184,543 166,453 108,392 52,389 18,359 15,295 0,274
 
-parapluie|How I Met Your Mother|How I meet your mother;How I met your mum;How I met your mom;HIMYM;HIMYM 2005;How I Met Your Mother 2005;How I Met Your Mother la série;Comment j’ai rencontré votre mère;Comment j’ai rencontré ta mère;Comment j’ai rencontré votre maman;HIMYM la série|893|752
+parapluie|How I Met Your Mother|How I meet your mother;How I met your mum;How I met your mom;HIMYM;HIMYM 2005;How I Met Your Mother 2005;How I Met Your Mother la série;Comment j’ai rencontré votre mère;Comment j’ai rencontré ta mère;Comment j’ai rencontré votre maman;HIMYM la série|939|640
 Le parapluie jaune et le cor bleu
 Ted raconte à ses enfants le long chemin qui l’a mené à leur mère.
-Le parapluie appartient à la mère. Le cor bleu, lui, est destiné à Robin.
+Le parapluie guide Ted vers la mère de ses enfants. Le cor est pour Robin.
 Rules of Engagement|New Girl|Happy Endings
-454,777 502,758 555,766 592,777 652,748 606,744 620,725 644,713 655,697 628,690 637,658 608,625 650,597 627,546 676,552 717,570 757,605 792,619 777,629 801,661 802,707 779,750 751,733 711,738 696,772 686,775 674,757 697,811 705,834 691,853 717,941 706,941 665,877 634,919 636,941 613,941 636,899 583,899 568,871 494,941 475,941 539,865 487,859 465,842 481,822 460,817
-781,832 818,796 792,792 813,763 804,739 833,699 855,651 881,662 892,651 877,635 893,604 912,611 891,591 900,582 935,600 942,614 957,627 950,649 918,659 917,670 959,671 1007,685 993,692 960,685 930,678 955,714 971,731 996,778 1025,802 1034,817 1080,795 1062,810 1092,807 1079,819 1055,821 1077,845 1061,846 1016,830 954,759 954,831 927,817 982,926 988,941 945,941 877,817 838,825 822,844 877,917 869,934 833,941 858,919 830,921
+696,533 718,489 756,446 817,401 860,385 903,376 944,379 993,395 1040,423 1005,436 999,464 975,458 954,462 950,480 984,516 999,517 1019,538 1026,594 1030,622 1042,644 1020,675 1064,723 1056,766 967,777 906,794 849,846 823,917 778,911 758,905 749,928 713,903 722,854 713,803 716,764 711,705 752,660 780,625 750,598 746,574 770,542 789,519 791,502 749,520 741,540 718,527
+848,472 866,473 888,529 891,557 870,551
+894,465 911,454 924,455 898,474
 
-piano|Mon oncle Charlie|Mon Oncle Charly;Oncle Charlie;Mon Oncle Charlie 2003;Mon oncle Charlie la série;Two and a Half Men;Two & a Half Men;Two and Half Men;2 and a half men;Deux hommes et demi;2 hommes et demi;TAAHM;Two and a Half Men Charlie Sheen;Mon oncle Charlie avec Charlie Sheen|1335|835
-Le pianiste, le père en costume et le garçon
+piano|Mon oncle Charlie|Mon Oncle Charly;Oncle Charlie;Mon Oncle Charlie 2003;Mon oncle Charlie la série;Two and a Half Men;Two & a Half Men;Two and Half Men;2 and a half men;Deux hommes et demi;2 hommes et demi;TAAHM;Two and a Half Men Charlie Sheen;Mon oncle Charlie avec Charlie Sheen|354|814
+Le pianiste en chemise de bowling et ses deux visiteurs
 Après son divorce, Alan s’installe avec son fils chez son frère à Malibu.
-La chemise de bowling et le piano rappellent que Charlie compose des jingles.
+Le compositeur de jingles a accueilli à Malibu son frère Alan et son neveu Jake.
 Spin City|Tout le monde aime Raymond|Anger Management
-1150,903 1187,837 1211,782 1253,749 1296,739 1276,717 1294,683 1318,674 1349,612 1399,612 1425,592 1418,561 1455,539 1472,543 1478,573 1498,580 1493,623 1478,637 1480,687 1465,721 1448,721 1454,774 1491,737 1479,721 1495,679 1517,657 1500,616 1511,594 1534,603 1551,583 1566,587 1553,603 1564,646 1541,654 1544,665 1569,674 1573,725 1603,724 1628,640 1672,624 1672,941 1458,941 1416,940 1434,876 1386,882 1374,941 1228,941 1198,934
+0,486 86,524 94,499 120,483 149,481 166,512 172,548 201,550 241,549 260,565 279,621 265,642 305,631 333,631 347,649 368,653 386,686 389,723 445,730 468,761 477,810 500,824 534,869 553,941 0,941

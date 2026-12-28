@@ -1,85 +1,84 @@
-Poussière et poudre|Sérigraphie du Far West|Les portes du saloon s’ouvrent à la volée. Dans la poussière de la diligence, personne n’a vu disparaître la première vache.|#ffb34e|46 51 1.8
+Le convoi de Sad Hill|Peinture à la caséine|Poursuivie par une araignée mécanique, la diligence fonce entre les tombes et interrompt un duel à trois.|#ffa969|55 40 2.25
 
-faisceau|Cowboys et Envahisseurs|Cowboys et aliens;Cow-boys et envahisseurs;Cowboys and Aliens;Cowboys & Aliens;Cowboys vs Aliens;Cowboys contre aliens;Cowboys contre les extraterrestres;Cowboys et les extraterrestres;Cowboys et extraterrestres;Cowboys contre envahisseurs;Cowboys et envahisseurs 2011;Cowboys and aliens 2011|225|49
-La soucoupe qui aspire une vache et un cow-boy
+faisceau|Cowboys et Envahisseurs|Cowboys et aliens;Cow-boys et envahisseurs;Cowboys and Aliens;Cowboys & Aliens;Cowboys vs Aliens;Cowboys contre aliens;Cowboys contre les extraterrestres;Cowboys et les extraterrestres;Cowboys et extraterrestres;Cowboys contre envahisseurs;Cowboys et envahisseurs 2011;Cowboys and aliens 2011|251|69
+Le cow-boy et sa vache enlevés par une soucoupe
 Un inconnu amnésique se réveille avec une arme extraterrestre au poignet.
-Les cavaliers partent à la poursuite des soucoupes qui ont enlevé leurs proches.
+Un bracelet extraterrestre permet à un cavalier de retrouver la trace des habitants enlevés.
 Nope|Mars Attacks!|La Guerre des mondes
-117,65 125,51 147,39 158,31 178,17 203,8 228,5 252,6 281,11 307,18 323,25 329,33 317,45 291,56 271,62 285,87 302,114 336,175 369,226 386,254 345,257 312,261 288,267 266,274 241,275 221,278 197,271 175,273 151,277 165,206 174,159 188,89 191,76 158,77 135,75 124,70
+111,24 169,3 199,0 306,0 361,8 396,24 407,34 399,49 370,67 329,79 293,86 266,91 204,95 159,100 112,99
+224,128 226,115 238,104 264,95 279,93 285,97 284,101 267,108 242,116 229,126 234,140 246,149 255,152 251,144 264,139 273,145 268,152 278,164 287,167 303,153 309,152 322,169 333,165 326,182 306,166 292,181 308,189 324,200 337,206 327,215 309,204 289,188 279,181 268,191 263,178 243,159 232,149
+227,121 234,118 253,109 272,104 281,100 279,96 264,98 247,103 231,114
+272,259 288,241 298,224 286,222 280,214 283,205 291,202 284,209 286,218 309,224 325,226 344,234 349,237 352,229 357,239 368,235 365,244 370,262 360,263 352,256 339,264 327,274 316,298 312,293 321,268 305,283 304,276 314,266 303,253 289,249 278,264
 
-cavaliers|Les Sept Mercenaires|Les 7 mercenaires;Sept mercenaires;7 mercenaires;The Magnificent Seven;Magnificent 7;The magnificent 7;Les sept mercenaires 1960;Les sept mercenaires 2016;Les 7 mercenaires 1960;Les 7 mercenaires 2016;The magnificent seven 1960;The magnificent seven 2016;Les sept mercenaires de John Sturges;Les sept mercenaires de Fuqua|711|231
-La file de cavaliers sur la crête
-Des villageois recrutent une poignée de tireurs pour chasser les pillards.
-Compte les cavaliers en renfort. Ce western transpose un film de samouraïs de Kurosawa.
+cavaliers|Les Sept Mercenaires|Les 7 mercenaires;Sept mercenaires;7 mercenaires;The Magnificent Seven;Magnificent 7;The magnificent 7;Les sept mercenaires 1960;Les sept mercenaires 2016;Les 7 mercenaires 1960;Les 7 mercenaires 2016;The magnificent seven 1960;The magnificent seven 2016;Les sept mercenaires de John Sturges;Les sept mercenaires de Fuqua|704|114
+Les sept cavaliers sur la crête
+Des paysans passent la frontière pour louer les services de quelques bons tireurs.
+Sept tireurs défendent un village mexicain. Le western transpose Les Sept Samouraïs de Kurosawa.
 Les Huit Salopards|La Horde sauvage|Les Quatre Fils de Katie Elder
-506,223 531,226 542,218 536,211 556,204 552,219 560,215 572,226 561,228 561,240 544,249 548,238 524,249
-572,238 589,227 600,222 594,212 617,204 611,218 620,216 628,227 618,226 619,240 603,248 604,238 578,249
-631,235 647,225 656,222 648,212 674,205 665,221 675,216 685,226 672,227 675,239 659,249 661,238 638,249
-686,238 698,228 711,221 703,214 725,207 720,220 727,217 739,228 726,231 730,243 713,251 715,240 690,250
-742,239 758,227 766,225 757,216 781,210 776,223 784,219 793,232 782,232 784,244 766,253 766,241 744,251
-795,241 808,230 819,225 810,219 832,213 827,226 835,222 842,233 831,235 834,243 819,255 819,242 799,252
-844,246 868,232 860,224 880,216 878,228 883,226 894,239 882,238 889,253 872,246 857,255 853,248
+563,104 569,97 565,88 572,83 578,85 581,78 590,79 591,83 596,85 597,92 592,96 589,108 596,108 598,99 604,96 608,83 617,82 619,87 625,88 627,96 621,98 619,110 627,112 629,103 636,100 639,89 648,87 650,96 656,95 659,101 654,107 651,117 657,119 660,107 668,103 671,94 680,94 683,100 688,101 689,108 684,112 682,122 689,123 690,113 698,108 702,98 710,97 713,103 719,102 721,111 715,117 712,126 719,128 725,116 731,114 735,103 746,102 749,109 756,111 756,119 750,123 749,133 754,135 759,124 765,121 766,110 775,108 779,114 787,114 792,123 785,126 781,142 794,144 798,149 771,146 748,140 721,136 691,131 668,125 639,121 608,117 582,111 559,106
 
-araignee|Wild Wild West|Wild wild west 1999;Wild west;Wild wild west avec Will Smith;WWW;W W W;Les mystères de l'Ouest;The Wild Wild West|1440|140
-L’araignée mécanique sur le viaduc
+araignee|Wild Wild West|Wild wild west 1999;Wild west;Wild wild west avec Will Smith;WWW;W W W;Les mystères de l'Ouest;The Wild Wild West|1277|135
+L’araignée mécanique en équilibre sur le viaduc
 Deux agents fédéraux traquent un inventeur au service des anciens confédérés.
-Le docteur Loveless a construit une araignée géante qui marche à la vapeur.
+L’inventeur Loveless parcourt l’Ouest aux commandes d’une araignée à vapeur démesurée.
 Retour vers le futur III|Jonah Hex|La Ligue des gentlemen extraordinaires
-1242,274 1253,212 1270,176 1269,167 1303,145 1311,137 1319,145 1350,164 1369,151 1378,127 1386,118 1386,74 1399,74 1397,112 1409,108 1407,61 1425,60 1424,103 1433,101 1430,59 1448,60 1446,98 1453,98 1454,81 1462,82 1462,97 1475,100 1474,86 1497,85 1497,111 1508,114 1513,141 1530,127 1540,119 1548,124 1559,152 1566,156 1597,140 1604,144 1624,181 1640,221 1633,225 1614,186 1596,155 1569,167 1559,162 1569,189 1567,244 1562,243 1556,194 1536,141 1505,169 1528,187 1540,209 1532,215 1518,194 1512,198 1513,230 1505,232 1498,191 1490,183 1477,196 1435,185 1422,210 1411,252 1405,251 1410,204 1417,182 1398,193 1381,227 1368,254 1364,247 1375,217 1391,187 1373,184 1365,200 1340,183 1323,208 1302,251 1297,252 1304,227 1320,185 1336,177 1310,157 1287,181 1270,214 1246,274
+975,256 995,197 1006,179 1016,160 1045,121 1051,111 1068,109 1077,116 1102,119 1107,100 1126,97 1178,124 1183,112 1193,109 1202,115 1217,111 1222,81 1228,64 1244,55 1265,56 1276,69 1275,92 1286,91 1286,55 1279,51 1284,46 1302,47 1303,53 1299,55 1300,85 1313,85 1311,60 1319,60 1321,89 1328,89 1327,71 1338,70 1341,88 1353,84 1357,113 1376,100 1417,69 1432,60 1439,50 1459,69 1468,55 1482,54 1503,70 1540,103 1547,121 1567,166 1557,169 1526,114 1495,92 1478,83 1495,120 1514,181 1497,185 1471,128 1440,83 1396,120 1370,148 1366,155 1408,128 1436,115 1451,128 1483,186 1473,191 1436,136 1405,153 1432,197 1416,200 1390,164 1369,174 1344,164 1332,180 1327,207 1283,217 1244,211 1223,194 1205,196 1184,184 1169,242 1156,247 1165,185 1140,189 1104,253 1098,253 1127,178 1140,170 1181,169 1164,154 1126,136 1092,179 1067,259 1057,258 1066,174 1085,142 1062,138 1011,192 981,256
+1394,133 1401,130 1394,126
 
-loup|Danse avec les loups|Danse avec les loups 1990;Danse avec le loup;Danser avec les loups;Danses avec les loups;Dances with Wolves;Dance with wolves;Danse avec les loups de Kevin Costner;Danse avec les loups version longue|181|469
-La danseuse et le loup sur ses pattes arrière
+loup|Danse avec les loups|Danse avec les loups 1990;Danse avec le loup;Danser avec les loups;Danses avec les loups;Dances with Wolves;Dance with wolves;Danse avec les loups de Kevin Costner;Danse avec les loups version longue|478|436
+L’officier qui danse avec un loup
 Un officier isolé à la frontière se lie avec les Sioux.
-Les Sioux donnent son nom à Dunbar après l’avoir vu jouer avec un loup.
+Les Sioux donnent son nom à John Dunbar après l’avoir vu jouer avec son loup.
 Croc-Blanc|L’Appel de la forêt|Le Dernier des Mohicans
-111,613 121,582 145,549 130,557 129,525 101,515 96,491 109,467 129,454 144,461 147,473 130,467 116,480 121,501 140,506 158,484 147,445 154,419 146,396 169,389 199,373 197,391 208,403 194,410 211,439 244,408 259,407 270,417 262,421 247,415 227,448 226,454 247,462 279,466 296,458 334,441 352,427 366,425 362,406 378,393 402,396 425,411 411,419 421,438 396,429 409,452 398,473 375,488 384,516 419,516 460,534 447,558 423,563 406,583 381,584 403,621 412,627 389,629 366,587 337,604 296,580 262,625 238,631 249,616 272,574 257,574 280,544 290,514 338,480 296,472 262,515 256,503 276,471 224,459 210,482 175,522 215,533 202,574 226,601 192,588 186,550 166,550 132,582 123,614
+324,406 325,390 343,370 359,369 366,375 369,389 374,383 367,371 376,358 392,352 418,358 412,367 409,373 412,382 404,391 398,397 407,411 424,399 430,394 443,396 450,417 473,419 470,408 457,400 452,388 455,372 472,382 486,390 509,390 501,402 507,423 504,444 531,478 539,515 535,542 513,565 506,562 515,534 503,514 497,548 483,571 475,566 494,535 479,542 457,544 457,538 484,527 472,498 453,448 435,417 424,423 406,433 400,447 420,436 430,429 445,436 454,459 459,491 470,494 468,502 448,515 438,506 428,464 401,483 414,498 440,533 468,569 482,590 475,601 463,589 421,550 414,532 356,488 350,470 339,470 348,457 357,453 352,417
 
-attelage|La Chevauchée fantastique|Chevauchée fantastique;La chevauchée fantastique 1939;Stagecoach;Stage Coach;Stagecoach 1939;La chevauchée fantastique de John Ford;La diligence;La diligence de John Ford|936|394
-La diligence et ses passagers affolés
-Neuf voyageurs sur la route de Lordsburg. Parmi eux, un évadé joué par John Wayne.
-John Ford lance une diligence à travers les paysages de Monument Valley.
+attelage|La Chevauchée fantastique|Chevauchée fantastique;La chevauchée fantastique 1939;Stagecoach;Stage Coach;Stagecoach 1939;La chevauchée fantastique de John Ford;La diligence;La diligence de John Ford|767|249
+La diligence lancée au galop entre les tombes
+Ringo Kid, joué par un jeune John Wayne, doit régler ses comptes à Lordsburg.
+John Ford lance une diligence et ses neuf voyageurs sur les pistes de Monument Valley.
 3 h 10 pour Yuma|La Piste des géants|Rio Bravo
-492,440 505,405 498,385 517,373 512,350 533,356 561,340 585,354 633,376 612,388 622,409 664,393 659,363 677,352 673,337 695,341 726,326 738,344 752,343 737,330 757,305 739,302 704,292 721,287 713,273 755,284 780,273 801,280 799,272 816,272 823,264 840,265 843,273 855,277 842,292 865,286 915,277 950,275 989,288 994,298 1020,319 1016,334 1028,360 1019,404 1044,434 1047,478 994,487 977,478 941,496 931,518 903,515 862,552 855,507 830,502 786,557 756,570 780,519 755,526 720,581 694,581 716,535 737,504 685,492 670,529 691,551 675,571 654,557 670,490 647,499 637,526 614,534 565,586 554,582 574,538 594,520 574,509 539,519 511,557 529,573 514,586 498,567 515,503 555,484 539,466 540,440 518,462 498,453
+594,398 597,336 601,312 611,302 620,302 619,268 615,264 616,254 630,250 639,238 640,215 676,198 715,183 743,178 788,175 820,184 830,182 834,169 848,166 860,180 854,195 908,203 917,238 922,315 947,297 945,280 952,280 946,261 963,274 980,264 984,280 997,296 992,322 991,340 982,347 976,358 989,382 973,412 968,430 950,455 941,448 949,415 933,397 919,424 925,448 896,425 868,438 857,426 846,420 834,431 818,426 800,399 799,377 786,405 774,408 749,455 737,465 732,455 735,420 717,448 705,442 698,413 668,391 641,391 633,398 625,381 616,359 609,390
+860,148 875,157 884,154 889,165 884,174 876,181 864,168
+611,324 619,329 621,355 609,355
 
-duel|Le Bon, la Brute et le Truand|Le bon la brute le truand;Le bon la brute et le truand;Le bon la brute et le truand 1966;Le bon la brute et le truand de Sergio Leone;The Good the Bad and the Ugly;The Good the Bad the Ugly;Il buono il brutto il cattivo;Il buono il brutto e il cattivo;GBU;LBBT;LBLBELT;TGTBATU;Le bon le méchant et le truand|1386|426
-Les trois tireurs entre les tombes
+duel|Le Bon, la Brute et le Truand|Le bon la brute le truand;Le bon la brute et le truand;Le bon la brute et le truand 1966;Le bon la brute et le truand de Sergio Leone;The Good the Bad and the Ugly;The Good the Bad the Ugly;Il buono il brutto il cattivo;Il buono il brutto e il cattivo;GBU;LBBT;LBLBELT;TGTBATU;Le bon le méchant et le truand|836|548
+Le duel à trois au milieu des croix
 Trois hommes convoitent un trésor caché dans un cimetière.
-Blondin, Sentenza et Tuco se disputent l’or des confédérés dans un duel à trois.
+Blondin, Tuco et Sentenza se disputent l’or des confédérés au milieu des tombes de Sad Hill.
 Pour une poignée de dollars|Impitoyable|Les Sept Mercenaires
-1148,546 1183,470 1157,478 1186,436 1183,398 1200,387 1240,383 1231,375 1248,364 1280,374 1266,384 1252,447 1272,468 1277,521 1291,533 1256,534 1254,479 1219,467 1161,546
-1275,597 1302,542 1277,504 1326,470 1327,437 1351,395 1383,384 1367,372 1385,369 1389,354 1411,352 1414,368 1434,367 1414,384 1441,395 1464,428 1441,470 1456,529 1477,555 1436,554 1390,509 1381,537 1352,524 1303,602
-1507,524 1528,510 1545,462 1575,433 1559,383 1564,373 1543,368 1556,361 1564,351 1580,351 1584,359 1599,364 1588,370 1639,380 1629,411 1667,470 1649,483 1658,526 1638,524 1590,456 1555,476 1539,528
+527,616 533,592 556,561 561,545 556,528 562,513 578,501 570,481 557,486 575,450 613,430 617,419 628,413 635,397 651,400 664,409 663,424 654,440 640,440 651,452 656,486 640,485 639,497 653,502 670,528 666,532 648,516 618,514 664,540 669,555 677,601 653,595 647,560 609,544 597,565 573,574 552,609
+721,634 740,583 780,525 801,497 829,470 805,461 807,454 832,441 841,430 854,429 866,443 888,443 898,452 874,466 881,477 902,501 910,531 947,579 957,593 953,603 938,587 934,599 924,589 928,576 899,558 907,584 931,614 951,644 969,655 995,724 954,712 937,721 927,685 877,631 850,641 842,657 824,676 786,696 764,738 747,762 729,751 739,725 766,655 791,608
+979,627 994,608 1028,548 1032,525 1048,496 1035,493 1040,458 1054,451 1039,440 1033,423 1021,426 1026,417 1033,416 1035,401 1056,400 1062,418 1078,421 1080,428 1116,435 1147,447 1165,471 1171,501 1257,534 1235,556 1244,569 1206,597 1196,604 1157,583 1120,569 1090,569 1067,580 1043,607 1021,625 1018,635
+524,649 609,624 680,611 719,567 727,571 702,610 727,617 713,637 677,676 706,682 735,695 744,705 699,702 662,685 627,687 565,669
 
-pepite|La Ruée vers l’or|Ruée vers l'or;La ruée vers l'or de Chaplin;La ruée vers l'or de Charlie Chaplin;La ruée vers l'or 1925;La ruée vers l'or 1942;The Gold Rush;Gold Rush;Charlot chercheur d'or;Goldrush|154|725
-Le prospecteur qui mange sa botte
+pepite|La Ruée vers l’or|Ruée vers l'or;La ruée vers l'or de Chaplin;La ruée vers l'or de Charlie Chaplin;La ruée vers l'or 1925;La ruée vers l'or 1942;The Gold Rush;Gold Rush;Charlot chercheur d'or;Goldrush|402|850
+Le prospecteur qui mange sa botte aux lacets
 Bloqué dans une cabane du Klondike, Charlot improvise un repas de fête.
-Il enroule les lacets comme des spaghettis et ronge les clous de sa chaussure.
+Charlot fait bouillir sa chaussure et enroule les lacets autour de sa fourchette comme des spaghettis.
 Les Temps modernes|Le Trésor de la Sierra Madre|Le Kid
-0,718 33,685 68,665 107,665 93,652 106,642 135,640 141,618 161,605 188,601 211,613 222,641 248,657 234,677 219,682 210,711 229,730 240,743 262,736 276,752 266,766 245,774 251,792 236,811 226,816 254,817 300,839 322,867 329,891 360,880 382,895 371,901 417,911 407,925 355,936 340,923 301,923 271,933 266,919 277,911 231,898 155,894 118,920 78,914 29,924 0,915
-181,771 195,738 188,770 193,790 210,788 194,810 182,801
+37,832 54,797 73,778 111,770 142,732 184,720 203,709 227,704 242,706 250,688 279,674 274,632 283,618 335,587 364,582 389,597 411,616 435,606 456,609 463,617 443,649 430,659 451,680 442,693 478,698 544,708 583,735 606,755 637,763 665,790 682,815 687,842 676,876 642,889 570,910 552,919 520,922 499,918 465,939 298,941 245,915 213,886 157,882 80,888 54,868
+126,916 138,903 161,906 151,895 172,887 185,890 196,906 185,914 162,915 167,925 136,930
+194,924 201,918 213,916 229,924 223,939 199,936
 
-chaines|Django Unchained|Django;Django déchaîné;Django de Tarantino;Django unchained de Tarantino;Django de Quentin Tarantino;Django desencadenado;Django 2012;Django Unchained 2012;Django déchainé de Quentin Tarantino;Django sans chaînes;Django de Quentin Tarantino 2012|562|794
-L’homme qui vient de briser ses chaînes
+chaines|Django Unchained|Django;Django déchaîné;Django de Tarantino;Django unchained de Tarantino;Django de Quentin Tarantino;Django desencadenado;Django 2012;Django Unchained 2012;Django déchainé de Quentin Tarantino;Django sans chaînes;Django de Quentin Tarantino 2012|1402|422
+Le cavalier aux chaînes brisées
 Un chasseur de primes allemand aide un ancien esclave à retrouver sa femme.
-Django libéré part à la recherche de Broomhilda dans le Sud américain.
+Les fers brisés font écho au titre. Une fois libre, Django se lance à la recherche de Broomhilda.
 Les Huit Salopards|12 Years a Slave|Le Majordome
-479,941 493,916 465,890 451,864 424,868 387,862 357,818 359,775 344,768 338,730 353,717 345,680 354,654 388,645 411,657 415,684 401,701 400,718 413,728 414,749 424,728 446,710 478,707 462,690 471,649 503,614 550,592 601,585 621,600 626,634 609,662 617,682 605,701 605,712 635,711 630,728 648,738 667,758 675,750 705,746 722,735 752,730 759,708 779,708 786,690 773,685 769,663 789,644 821,653 833,664 811,718 823,732 813,766 798,770 784,828 759,866 727,885 694,874 699,902 722,941
-669,767 687,766 701,776 721,785 737,791 757,765 754,750 721,760 701,764 684,761
-669,695 658,712 654,708 666,691
-699,702 676,723 676,714 693,697
+1170,377 1183,357 1211,340 1230,335 1241,317 1259,286 1274,280 1295,288 1298,303 1287,322 1302,347 1295,354 1274,349 1265,366 1272,386 1326,357 1343,363 1367,361 1351,349 1359,333 1357,314 1371,302 1385,289 1416,285 1442,305 1454,335 1448,353 1438,363 1477,390 1505,393 1549,419 1559,399 1555,383 1532,389 1504,385 1499,358 1515,346 1536,344 1527,328 1537,319 1556,311 1577,322 1585,350 1595,360 1605,403 1624,400 1606,381 1635,391 1655,422 1662,409 1662,431 1672,444 1672,605 1621,601 1590,550 1548,566 1508,629 1467,711 1415,718 1374,788 1287,780 1314,687 1273,655 1248,622 1209,619 1255,563 1273,534 1316,517 1336,481 1306,440 1263,444 1227,431 1209,370 1220,355 1205,348 1182,367 1179,383 1197,404 1193,418 1183,417 1181,401
+1508,358 1538,351 1552,369 1534,380 1515,382
+1277,322 1293,345 1274,341
 
-harmonica|Il était une fois dans l’Ouest|Il était une fois dans l'ouest 1968;Il était une fois dans l'Ouest de Sergio Leone;Il était une fois l'ouest;Il était une fois à l'ouest;Once Upon a Time in the West;Once upon a time in west;C'era una volta il West;L'homme à l'harmonica;Harmonica;IEUFDLO;OUATITW|1026|647
-La musicienne à l’entrée du saloon
+harmonica|Il était une fois dans l’Ouest|Il était une fois dans l'ouest 1968;Il était une fois dans l'Ouest de Sergio Leone;Il était une fois l'ouest;Il était une fois à l'ouest;Once Upon a Time in the West;Once upon a time in west;C'era una volta il West;L'homme à l'harmonica;Harmonica;IEUFDLO;OUATITW|1138|730
+La musicienne qui joue de l’harmonica sur le perron
 On le surnomme l’Homme à l’harmonica. Il cherche un certain Frank.
-Quelques notes d’Ennio Morricone suffisent à annoncer l’arrivée du mystérieux tireur.
+Le mystérieux tireur doit son surnom à ce petit instrument dont Frank connaît le secret.
 Mon nom est Personne|Et pour quelques dollars de plus|Il était une fois en Amérique
-890,941 907,912 953,886 1032,879 1028,855 1001,823 988,794 962,784 936,798 904,791 887,792 885,751 907,687 903,651 917,637 948,636 968,641 962,632 973,615 967,606 947,599 924,584 945,568 998,565 1011,545 1048,552 1085,570 1095,586 1087,606 1113,632 1123,655 1089,649 1112,673 1117,689 1137,706 1154,704 1153,718 1175,729 1180,754 1162,767 1161,740 1143,736 1117,719 1127,750 1127,775 1112,784 1120,808 1141,833 1132,846 1144,865 1182,892 1204,941
-935,661 930,678 925,731 937,733 954,721 953,683 972,659
-958,681 966,672 989,670 998,683 963,714
+854,923 893,908 901,884 883,862 904,834 911,794 934,746 948,717 972,719 1005,754 996,727 1010,690 1025,663 1028,649 1041,642 1065,645 1056,630 1065,603 1074,585 1102,574 1128,578 1152,592 1184,611 1210,624 1241,631 1255,652 1237,645 1273,680 1268,696 1287,712 1265,737 1242,715 1230,754 1203,731 1212,782 1266,789 1317,783 1349,795 1355,810 1295,811 1252,845 1322,857 1364,878 1408,912 1381,919 1350,905 1324,941 983,941 974,917 938,934 895,930 863,934
 
-epee|Le Masque de Zorro|Zorro;Masque de Zorro;Le masque de Zorro 1998;Le masque de Zorro avec Antonio Banderas;Le masque de Zorro de Martin Campbell;The Mask of Zorro;Mask of Zorro;El Zorro|1420|724
-La lame qui signe les portes du saloon
-Un vieil escrimeur transmet son masque à un jeune bandit californien.
-Trois coups d’épée suffisent à tracer la signature du justicier masqué.
+epee|Le Masque de Zorro|Zorro;Masque de Zorro;Le masque de Zorro 1998;Le masque de Zorro avec Antonio Banderas;Le masque de Zorro de Martin Campbell;The Mask of Zorro;Mask of Zorro;El Zorro|151|337
+L’escrimeuse masquée et le Z gravé dans la porte
+Un vieux maître d’armes fait d’un bandit le nouveau justicier de la Californie espagnole.
+Un masque, une rapière et trois entailles. Le successeur de Don Diego a bien retenu la leçon.
 Le Comte de Monte-Cristo|Le Capitan|Le Prisonnier de Zenda
-1278,719 1297,690 1286,687 1300,687 1307,659 1309,682 1347,652 1362,631 1354,648 1416,637 1446,623 1457,624 1537,606 1521,619 1542,617 1514,628 1478,667 1451,694 1444,715 1435,720 1388,771 1348,815 1494,789 1501,769 1517,757 1543,769 1574,755 1584,744 1617,736 1642,717 1672,700 1672,793 1647,790 1611,801 1585,798 1561,821 1535,815 1521,837 1502,828 1492,799 1383,836 1369,855 1375,837 1349,842 1300,863 1273,877 1292,854 1277,858 1310,829 1305,825 1411,704 1465,647 1365,682 1353,713 1357,687 1311,698
+0,170 45,190 75,201 93,219 103,203 155,192 188,193 196,213 232,222 261,246 267,272 258,298 238,317 217,320 213,337 198,364 180,365 179,374 213,386 250,393 272,421 305,452 334,494 351,502 366,515 361,544 448,601 443,605 356,551 347,564 322,569 303,550 282,527 281,521 295,522 275,499 268,496 271,675 249,687 238,703 208,705 173,722 118,736 86,764 51,789 32,832 52,882 0,892

@@ -1,87 +1,92 @@
-La piste écarlate|Affiche au linoléum|La citerne s’est renversée sur la piste de l’oasis. Le temps de récupérer les colis, quelque chose d’immense se réveille sous le sable.|#ff9153|68 47 2.4
+La livraison des sables|Sérigraphie en six couleurs|Une cargaison tombe du ciel au milieu du rallye. Le convoi freine, le ver se réveille et un carton prend la fuite.|#f6a04f|47 57 2.45
 
-heli|Desert Strike|Desert Strike Return to the Gulf;Desert Strike le retour dans le golfe;Desert Strike Return to Gulf;Désert Strike;Desert Strike Megadrive;Desertstrike;Strike Return to the Gulf;Desert Strike MD;Desert Strike 1|324|69
+heli|Desert Strike|Desert Strike Return to the Gulf;Desert Strike le retour dans le golfe;Desert Strike Return to Gulf;Désert Strike;Desert Strike Megadrive;Desertstrike;Strike Return to the Gulf;Desert Strike MD;Desert Strike 1|1436|75
 L’hélicoptère qui remonte un pilote au treuil
 Aux commandes d’un Apache au-dessus du Golfe, surveille le carburant et récupère les otages.
-Les missions de ce jeu en vue isométrique demandent de secourir des prisonniers et de récupérer des caisses avec le treuil.
+Le treuil de l’Apache sert à récupérer des caisses et à secourir les otages au-dessus du Golfe.
 Red Baron|After Burner|Ace Combat 7
-109,47 132,34 124,6 136,5 141,29 151,13 160,22 148,35 173,27 179,34 158,42 181,67 272,48 295,38 317,37 324,26 315,16 342,11 355,24 346,38 389,49 422,57 449,81 479,84 500,95 498,106 474,111 383,105 392,124 384,142 387,170 395,184 390,192 406,196 416,215 423,216 418,225 406,222 395,203 377,210 368,196 370,174 378,169 380,121 370,112 351,117 328,107 333,121 280,119 272,109 248,105 255,97 232,99 216,95 210,87 176,91 157,80 143,47 133,74 127,72 132,47 112,57
-168,4 171,0 298,14 309,19 203,10
-352,18 564,4 571,11 362,24
+1241,42 1387,28 1249,9 1253,2 1406,23 1415,25 1417,4 1444,1 1456,6 1441,19 1453,24 1552,0 1573,0 1470,29 1629,37 1626,41 1465,35 1456,37 1452,49 1472,46 1502,56 1529,68 1527,78 1600,98 1637,62 1628,27 1634,23 1645,49 1661,26 1666,35 1652,53 1668,62 1662,74 1649,63 1642,91 1633,90 1635,69 1618,104 1662,109 1659,124 1619,123 1623,145 1617,150 1614,134 1598,121 1522,117 1467,112 1454,113 1454,157 1463,189 1457,209 1467,220 1488,234 1499,259 1487,260 1473,238 1475,265 1464,268 1463,243 1443,230 1439,234 1433,217 1438,206 1430,200 1440,192 1447,200 1450,160 1450,113 1427,112 1426,122 1414,121 1411,109 1386,109 1382,130 1367,129 1369,106 1334,100 1321,92 1320,76 1332,71 1332,63 1351,63 1380,47 1425,40 1420,34
 
-nucleaire|Fallout|Fall Out;Fallout 1;Fallout 2;Fallout 3;Fallout 4;Fallout 76;Fallout New Vegas;Fallout Shelter;New Vegas;Fallout NV;Fallout London;FO3;FO4;FNV;FO76;Fallout Brotherhood of Steel|198|775
-Le rescapé à l’ordinateur de poignet et le nuage à l’horizon
+nucleaire|Fallout|Fall Out;Fallout 1;Fallout 2;Fallout 3;Fallout 4;Fallout 76;Fallout New Vegas;Fallout Shelter;New Vegas;Fallout NV;Fallout London;FO3;FO4;FNV;FO76;Fallout Brotherhood of Steel|117|694
+L’ordinateur au poignet du survivant et les capsules de soda
 Les capsules de soda font office de monnaie après la Grande Guerre.
-La porte d’un abri, les capsules et l’ordinateur porté comme un Pip-Boy évoquent le quotidien des Terres désolées.
+Au sortir de l’abri, le Pip-Boy sert de carte et d’inventaire. Les capsules font office de monnaie.
 Metro 2033|Wasteland 3|S.T.A.L.K.E.R.
-0,566 33,533 74,514 125,516 155,534 192,564 213,618 246,637 249,669 240,687 250,709 240,738 265,740 295,768 282,789 313,804 325,846 299,862 255,857 276,912 290,941 0,941
-276,881 300,873 331,880 356,893 404,897 409,908 346,923 294,906 273,897
-663,114 685,84 710,74 725,65 771,51 808,59 846,77 861,105 855,128 832,139 787,138 803,188 836,201 802,205 725,202 685,212 703,192 736,181 744,148 702,147 675,134
+0,182 48,208 47,228 129,276 190,338 211,377 254,388 278,422 294,475 315,480 318,557 302,559 297,628 278,724 270,761 309,806 311,838 297,855 262,863 244,850 209,865 204,853 233,830 219,794 117,780 127,825 173,848 179,891 242,941 0,941
+147,138 165,105 198,90 223,71 246,66 291,74 304,85 333,99 349,122 340,148 293,169 271,165 280,197 302,221 342,229 374,248 394,262 320,261 280,258 247,254 202,252 162,249 88,247 115,237 174,220 217,213 230,186 214,162 177,162
+229,869 238,864 256,865 261,877 252,887 234,882
+252,902 260,892 277,885 287,893 281,903 264,911
+281,931 293,918 308,916 312,928 304,937 285,936
 
-ver|Dune II — La Bataille d’Arrakis|Dune;Dune 2;Dune II;Dune II The Building of a Dynasty;Dune The Battle for Arrakis;Dune II The Battle for Arrakis;Dune 2 la bataille d'Arrakis;Dune 2000;Dune Spice Wars;Dune Awakening;Emperor Battle for Dune;Dune 2 Battle for Arrakis;La bataille d'Arrakis|1311|106
-Le ver géant sur la piste de l’aéronef aux ailes d’insecte
+ver|Dune II — La Bataille d’Arrakis|Dune;Dune 2;Dune II;Dune II The Building of a Dynasty;Dune The Battle for Arrakis;Dune II The Battle for Arrakis;Dune 2 la bataille d'Arrakis;Dune 2000;Dune Spice Wars;Dune Awakening;Emperor Battle for Dune;Dune 2 Battle for Arrakis;La bataille d'Arrakis|985|198
+Le ver géant sur la piste de la moissonneuse
 Sur Arrakis, la récolte de l’épice attire parfois un prédateur souterrain.
-Le ver des sables menace les moissonneuses au milieu des dunes. Un ornithoptère de reconnaissance survole la zone.
+Récolter l’épice d’Arrakis expose les moissonneuses aux vers. Un ornithoptère surveille les dunes.
 Command & Conquer|Homeworld|Age of Mythology
-1186,76 1212,39 1253,16 1291,4 1357,9 1378,0 1418,15 1447,10 1473,30 1504,36 1540,60 1571,79 1584,133 1511,118 1448,167 1417,190 1358,200 1306,234 1244,251 1255,217 1211,184 1201,144 1202,99
-982,70 997,70 1027,85 1059,65 1089,49 1080,66 1053,79 1098,68 1083,83 1037,91 1072,95 1065,107 1031,102 1024,106 1018,101 984,102 996,90 1015,86 988,78
+577,271 608,221 696,176 793,153 886,145 939,143 985,137 1029,141 1065,154 1097,177 1108,214 1095,199 1090,215 1082,208 1093,229 1072,223 1079,243 1057,239 1071,259 1058,262 1047,279 1013,288 989,279 970,265 937,252 910,251 874,294 817,329 766,303 698,299 658,307 610,292
+1053,308 1072,292 1079,270 1109,262 1114,243 1138,245 1138,267 1163,265 1184,256 1224,260 1223,267 1279,273 1301,298 1301,321 1281,328 1259,312 1234,335 1154,334 1114,323 1091,302
+1118,123 1158,128 1197,143 1234,166 1249,167 1280,144 1307,129 1292,148 1264,170 1290,178 1299,191 1276,202 1236,209 1245,198 1166,210 1197,199 1225,183 1161,185 1129,169 1156,165 1216,169 1150,144
 
-archer|Horizon Zero Dawn|Horizon;Horizon Zéro Dawn;Horizon Zero Dan;Horizon Zero Down;Horizon Forbidden West;Horizon Dawn;Horizon 1;Horizon 2;HZD;HFW;Horizon Zero Dawn Remastered;Horizon Call of the Mountain;Forbidden West|399|366
-L’archer qui vise la bonbonne du quadrupède mécanique
+archer|Horizon Zero Dawn|Horizon;Horizon Zéro Dawn;Horizon Zero Dan;Horizon Zero Down;Horizon Forbidden West;Horizon Dawn;Horizon 1;Horizon 2;HZD;HFW;Horizon Zero Dawn Remastered;Horizon Call of the Mountain;Forbidden West|1554|742
+L’archer qui vise la bonbonne du cerf mécanique
 Aloy se sert de son Focus pour repérer les points faibles de machines aux formes animales.
-Sur les flancs des machines, une flèche bien placée peut détacher un composant ou faire exploser un réservoir.
+Une flèche précise peut détacher un composant de la machine ou faire exploser son réservoir.
 Enslaved Odyssey to the West|Far Cry Primal|Monster Hunter Wilds
-6,407 44,388 87,375 65,332 89,322 102,350 117,313 143,305 140,294 98,291 67,313 12,352 55,311 76,297 96,282 138,281 163,275 185,283 198,296 196,319 238,315 245,303 235,277 196,228 170,268 188,233 196,219 202,234 242,279 256,309 261,321 325,317 326,325 264,327 261,360 236,420 229,429 251,353 226,348 223,389 211,423 243,435 261,476 276,506 299,517 250,523 229,482 205,461 203,449 174,470 192,443 153,484 114,500 112,460 73,487 94,459 51,470 64,444 28,452 40,423 16,433 41,410
-268,472 304,421 323,406 352,397 355,378 331,373 322,361 326,338 352,326 342,299 357,288 389,270 429,257 448,264 476,267 499,285 508,266 523,259 542,269 557,257 579,243 545,223 563,225 516,208 469,212 508,199 559,206 599,219 558,196 488,188 519,182 571,194 608,221 628,225 646,228 646,240 619,248 600,272 590,305 577,296 569,337 551,366 598,356 613,362 609,383 573,441 545,462 553,437 577,420 589,379 526,394 565,402 562,418 488,453 503,428 539,412 508,391 476,385 423,382 391,428 358,465 386,489 379,509 352,474 353,442 367,425 322,423 276,476
+1112,567 1124,556 1158,546 1133,522 1134,502 1156,474 1163,478 1150,488 1140,518 1155,526 1188,501 1170,527 1188,516 1192,527 1225,510 1237,488 1238,510 1202,530 1231,539 1250,525 1259,493 1262,515 1286,490 1277,521 1246,538 1201,547 1211,560 1197,557 1218,596 1264,604 1293,618 1352,614 1392,630 1403,650 1414,676 1412,696 1507,682 1513,677 1503,645 1497,628 1514,608 1546,592 1585,597 1609,567 1640,538 1612,594 1655,576 1624,616 1649,629 1672,649 1672,941 1383,941 1417,890 1439,869 1426,822 1391,788 1376,746 1377,726 1350,723 1367,751 1365,774 1347,817 1334,820 1347,784 1323,748 1305,738 1318,759 1297,800 1283,828 1262,831 1287,783 1284,753 1291,728 1248,721 1235,757 1244,797 1246,830 1228,830 1212,751 1200,801 1183,843 1171,843 1185,786 1188,739 1182,699 1160,662 1153,577 1117,573
+1390,709 1470,712 1487,701 1508,688 1424,695
+1391,731 1456,743 1422,776 1425,806 1392,771
+1315,730 1340,747 1356,789 1335,761
 
-citerne|Mad Max|MadMax;Mad Max Fury Road;Mad Max le jeu;Mad Max 2015;Mad Max the game;Mad Max Road Warrior;Mad Max Beyond Thunderdome;Mad Max le jeu vidéo;Mad Max video game|1140|465
-Le bolide hérissé de piques et la citerne qui le suit
+citerne|Mad Max|MadMax;Mad Max Fury Road;Mad Max le jeu;Mad Max 2015;Mad Max the game;Mad Max Road Warrior;Mad Max Beyond Thunderdome;Mad Max le jeu vidéo;Mad Max video game|1113|403
+Le bolide à harpon et le camion-citerne
 Chumbucket t’aide à fabriquer la Magnum Opus pour traverser le désert.
-Le harpon, les pointes et le V8 transforment la voiture en arme. S’attaquer aux convois donne accès à de nouveaux ornements.
+Un V8, des pointes et un harpon transforment la Magnum Opus en arme contre les convois du désert.
 Twisted Metal|RAGE 2|MotorStorm
-798,523 812,478 814,436 850,403 950,382 1018,354 1026,333 1009,327 904,357 1014,305 1103,316 1210,278 1195,349 1258,331 1240,408 1257,415 1254,440 1276,455 1277,487 1294,469 1295,489 1324,475 1320,489 1344,482 1330,502 1355,495 1339,520 1355,530 1335,538 1349,552 1329,555 1328,572 1279,564 1176,540 1117,552 1051,547 1054,534 995,522 968,477 884,492 866,517 849,521 855,493 834,494 823,518
-1050,340 1199,300 1186,346 1139,339 1094,360 1184,357 1163,399 1141,393 1130,376 1116,388 1096,382 1070,359 1062,394 1049,386
-1187,369 1249,352 1236,405 1177,406
+817,429 875,406 869,419 951,414 949,398 967,412 961,386 983,410 974,383 995,411 1006,393 1006,404 1029,400 1019,382 1017,371 1069,369 1076,383 1098,374 1080,357 1107,371 1112,352 1123,370 1142,354 1139,370 1184,378 1206,406 1232,425 1263,434 1242,408 1242,368 1261,351 1297,339 1341,342 1351,334 1397,336 1405,322 1517,341 1528,353 1555,360 1554,367 1580,374 1591,404 1582,427 1598,445 1583,473 1515,485 1489,471 1474,480 1442,478 1424,464 1394,480 1356,461 1331,456 1312,445 1237,432 1234,463 1210,469 1184,453 1121,445 1062,470 1031,453 980,464 957,457 943,443 873,423 880,435
+1404,327 1517,347 1518,355 1451,348 1406,342
 
-rallye|Dakar Desert Rally|Dakar;Le Dakar;Paris Dakar;Paris-Dakar Rally;Paris Dakar Rallye;Dakar 18;Dakar Rally;Dakar Rallye;Dakar Desert Rallye;Dakar désert;Dakar 2;Dakar 2 The World's Ultimate Rally;Dakar 2022;Dakar désert rally;Rallye Dakar|1500|314
-Le pilote à moto entre les deux fanions jaunes
+rallye|Dakar Desert Rally|Dakar;Le Dakar;Paris Dakar;Paris-Dakar Rally;Paris Dakar Rallye;Dakar 18;Dakar Rally;Dakar Rallye;Dakar Desert Rallye;Dakar désert;Dakar 2;Dakar 2 The World's Ultimate Rally;Dakar 2022;Dakar désert rally;Rallye Dakar|380|312
+Le motard de rallye-raid entre les fanions
 Avant d’attaquer la prochaine dune, regarde le roadbook. La bonne piste n’est pas toujours la plus rapide.
-Parcourir des étapes de rallye-raid à moto, en camion ou en voiture et suivre les indications de cap, c’est tout le sel de cette adaptation.
+Passer de balise en balise à travers les dunes demande autant de sens de l’orientation que de vitesse.
 Trials Fusion|Excitebike|Motocross Madness
-1391,403 1404,375 1439,355 1432,341 1400,333 1414,321 1406,304 1421,290 1450,285 1461,258 1402,283 1442,250 1483,239 1496,229 1518,237 1521,254 1531,272 1539,263 1572,275 1560,296 1575,315 1550,320 1551,336 1573,336 1589,352 1594,377 1585,400 1558,422 1536,421 1517,395 1524,356 1515,333 1506,375 1480,393 1462,391 1445,424 1426,438 1404,437
-1321,399 1329,359 1368,318 1374,324 1364,450 1360,450 1366,378 1351,373
-1603,430 1629,294 1668,318 1660,352 1625,341 1614,426
+326,382 335,361 354,353 343,337 362,339 349,320 342,317 356,296 386,279 392,276 405,278 414,291 408,307 416,318 426,307 439,311 447,330 462,349 435,347 438,357 456,364 461,385 452,403 434,415 412,410 405,390 375,386 345,396 330,392
+368,341 394,328 418,334 406,354 386,354
+189,315 214,304 201,298 239,280 272,268 269,303 254,385 248,385 261,303 244,299 221,311
+270,341 291,329 278,326 322,315 310,379 307,379 315,335 305,334
+497,437 503,393 532,414 544,426 505,416 503,439
 
-butin|Borderlands|Border Lands;Borderland;Borderlands 1;Borderlands 2;Borderlands 3;Borderlands 4;Borderlands The Pre-Sequel;Borderlands Handsome Collection;BL1;BL2;BL3;BL4;Borderlands GOTY;Tiny Tina's Wonderlands|535|784
-Le punk qui présente un arsenal aux couleurs vives
+butin|Borderlands|Border Lands;Borderland;Borderlands 1;Borderlands 2;Borderlands 3;Borderlands 4;Borderlands The Pre-Sequel;Borderlands Handsome Collection;BL1;BL2;BL3;BL4;Borderlands GOTY;Tiny Tina's Wonderlands|802|842
+Le coffre aux armes d’où jaillissent des faisceaux de couleur
 Sur Pandore, les chasseurs de l’Arche comparent sans cesse les armes des fabricants Maliwan et Jakobs.
-Le coffre et les rayons de rareté annoncent une nouvelle récolte d’armes. Reste à faire de la place dans le sac.
+Sur Pandore, les rayons signalent la rareté des armes. Le plus difficile est de choisir lesquelles garder.
 Bulletstorm|Destiny 2|Cyberpunk 2077
-281,729 317,717 342,693 325,660 355,671 367,640 340,659 347,640 327,639 338,616 321,628 335,592 357,580 367,556 389,572 405,594 421,597 436,637 429,645 464,644 481,659 520,644 544,633 544,621 551,626 560,638 581,632 578,641 593,643 589,652 558,652 537,672 512,674 502,693 688,676 697,698 673,888 593,916 570,941 432,941 426,903 389,883 349,878 325,870 339,815 325,833 325,784 313,792
-518,604 528,622 528,638 519,642
-518,676 530,675 530,686 518,687
-573,654 580,655 581,681 572,682
-618,623 632,637 634,679 620,680
+444,941 464,916 455,886 468,850 509,819 525,790 535,758 505,771 552,741 571,719 596,720 572,695 597,692 580,680 619,678 605,653 635,660 643,645 666,662 690,648 684,681 700,682 674,704 682,723 679,744 707,735 725,715 751,715 821,718 865,710 930,798 954,833 940,871 937,941
+649,778 686,762 654,806 646,846 627,844 639,800
+732,731 757,724 742,761 712,782
 
-carton|Metal Gear Solid|Metal Gear;MetalGear;Metal Gear Solid 1;Metal Gear Solid 2;Metal Gear Solid 3;Metal Gear Solid 4;Metal Gear Solid V;Metal Gear Solid 5;Metal Gear Solid Delta;Metal Gear Solid Snake Eater;Snake Eater;Metal Gear Solid The Phantom Pain;The Phantom Pain;MGS;MGS1;MGS2;MGS3;MGS4;MGS5;MGSV;Solid Snake;Metal Gear Solid Sons of Liberty;Metal Gear Solid Peace Walker|816|786
-Le carton qui se déplace derrière le garde
-Pour passer inaperçu, Solid Snake a parfois besoin d’une simple boîte.
-Le carton fait office de cachette mobile. Il vaut mieux cesser d’avancer dès qu’un garde se retourne.
+carton|Metal Gear Solid|Metal Gear;MetalGear;Metal Gear Solid 1;Metal Gear Solid 2;Metal Gear Solid 3;Metal Gear Solid 4;Metal Gear Solid V;Metal Gear Solid 5;Metal Gear Solid Delta;Metal Gear Solid Snake Eater;Snake Eater;Metal Gear Solid The Phantom Pain;The Phantom Pain;MGS;MGS1;MGS2;MGS3;MGS4;MGS5;MGSV;Solid Snake;Metal Gear Solid Sons of Liberty;Metal Gear Solid Peace Walker|1118|731
+Le carton qui marche derrière le garde
+À Shadow Moses, les gardes donnent l’alerte au moindre faux pas.
+Une boîte suffit à dissimuler Solid Snake. Encore faut-il se figer si le garde se retourne.
 Splinter Cell|Thief|Hitman
-703,853 725,734 808,711 918,724 922,765 894,858 856,854 862,892 824,901 808,889 825,853 781,854 756,894 760,917 720,919 732,878 746,850
-900,660 891,643 901,629 914,624 918,616 925,594 942,597 955,614 957,622 978,659 980,683 972,702 994,762 988,768 970,720 962,762 943,762 950,715 933,734 924,742 919,718 907,702 905,683
+905,749 914,724 913,704 937,686 951,666 935,658 970,642 1004,647 996,636 992,625 1018,613 1047,624 1059,649 1045,650 1041,672 1029,687 1046,692 1064,688 1075,693 1056,699 1073,706 1068,711 1054,707 1065,720 1055,721 1047,713 1027,715 1043,766 1031,778 1047,789 1068,801 1065,816 1058,811 1059,819 1053,817 1046,804 1043,814 1032,810 1017,785 991,797 1032,833 1072,867 1074,898 1097,941 1033,941 1015,908 969,853 943,870 958,833 935,796
+1091,687 1127,684 1176,696 1178,735 1160,790 1144,789 1143,803 1122,819 1114,838 1107,839 1105,818 1115,811 1137,789 1110,779 1097,812 1085,820 1081,842 1072,843 1067,828 1093,791 1090,779 1063,773
+1062,597 1075,549 1093,552 1071,601
+1053,611 1056,604 1065,604 1070,610 1068,619 1058,620
 
-livreur|Death Stranding|Deathstranding;Death Stranding 1;Death Stranding 2;Death Stranding Director's Cut;Death Stranding 2 On the Beach;On the Beach;DS2 On the Beach;Death Stranding Directors Cut;Death Standing;Dead Stranding;DS;DS2|1127|696
-Le marcheur courbé sous une colonne de colis
+livreur|Death Stranding|Deathstranding;Death Stranding 1;Death Stranding 2;Death Stranding Director's Cut;Death Stranding 2 On the Beach;On the Beach;DS2 On the Beach;Death Stranding Directors Cut;Death Standing;Dead Stranding;DS;DS2|434|667
+Le coursier courbé sous une tour de colis
 Sam doit reconnecter des villes entières tout en surveillant l’équilibre de sa cargaison.
-Le livreur porte une tour de conteneurs et un détecteur en forme de main mécanique. Un faux pas suffit pour endommager les commandes.
+Sam doit garder l’équilibre sous ses caisses. Son détecteur en forme de main le prévient des dangers.
 SnowRunner|The Long Dark|Journey
-1000,921 1021,866 1072,822 1091,795 1056,805 1017,782 1015,745 1026,741 1010,735 1014,692 1028,693 1022,669 1029,647 1047,643 1045,607 1057,593 1071,591 1085,562 1147,557 1202,592 1190,634 1187,674 1198,650 1213,641 1241,645 1251,657 1261,643 1258,632 1230,600 1254,589 1260,615 1264,586 1285,589 1273,617 1291,594 1309,611 1282,626 1315,614 1318,636 1270,633 1266,660 1249,669 1241,700 1231,697 1235,735 1217,764 1205,771 1189,758 1180,772 1216,811 1208,851 1187,880 1151,886 1165,828 1135,819 1105,843 1084,862 1061,875 1030,919
+291,715 294,672 311,629 328,622 318,612 332,553 353,547 365,536 379,488 421,472 463,466 490,485 532,514 532,549 507,589 523,593 536,573 551,568 574,565 594,579 599,599 594,606 582,581 575,584 589,610 582,612 565,587 546,580 535,597 540,617 550,628 538,639 529,624 537,644 525,679 541,702 511,737 491,744 505,812 488,832 465,840 453,824 422,894 404,941 363,941 384,868 347,905 335,926 315,920 329,893 345,853 318,834 312,820 354,768 324,757 316,775 306,768 311,730
 
-poele|PUBG Battlegrounds|PUBG;PUB G;PlayerUnknown's Battlegrounds;Player Unknown Battlegrounds;PlayerUnknown Battleground;PlayerUnknown’s Battle Grounds;PlayerUnknown Battlegrounds;PUBG Mobile;PUBG Battle Royale;PUBG PC;PUBG Battleground;PUBG Lite;PUBG New State;PUB Battlegrounds|1386|751
-Le survivant à la poêle près de la caisse sous la fumée rouge
+poele|PUBG Battlegrounds|PUBG;PUB G;PlayerUnknown's Battlegrounds;Player Unknown Battlegrounds;PlayerUnknown Battleground;PlayerUnknown’s Battle Grounds;PlayerUnknown Battlegrounds;PUBG Mobile;PUBG Battle Royale;PUBG PC;PUBG Battleground;PUBG Lite;PUBG New State;PUB Battlegrounds|812|612
+Le joueur qui pare le tir avec sa poêle sous la caisse parachutée
 Poulet pour le vainqueur. En attendant, cette poêle peut arrêter une balle.
-Le casque, la caisse de ravitaillement sous la fumée rouge et la poêle pare-balles évoquent les parties où il ne doit rester qu’un survivant.
+La caisse ravitaille les survivants. La poêle peut arrêter une balle, pratique quand on vise le dîner de poulet.
 Free Fire|Call of Duty Warzone|Apex Legends
-1222,894 1244,878 1265,883 1255,855 1273,830 1287,790 1300,754 1333,734 1348,702 1375,694 1401,708 1406,738 1396,765 1415,753 1421,724 1396,701 1391,677 1398,659 1415,654 1437,674 1452,704 1442,721 1438,726 1452,750 1431,801 1404,788 1376,818 1418,803 1434,826 1421,868 1405,891 1438,899 1435,921 1374,921 1376,890 1390,855 1344,890 1338,920 1264,917
-1441,895 1444,789 1453,782 1475,749 1503,727 1500,695 1488,657 1496,614 1518,592 1559,579 1533,554 1521,534 1558,502 1610,481 1630,450 1672,439 1672,579 1632,569 1620,604 1614,631 1562,656 1534,690 1522,725 1575,715 1640,741 1660,778 1655,797 1657,848 1605,884 1575,903 1452,906
+573,678 566,672 536,670 553,634 582,617 610,619 606,577 556,557 540,561 535,552 540,518 509,497 614,432 699,447 743,454 747,440 760,441 758,470 793,460 834,470 867,475 874,522 887,521 884,497 907,484 930,493 946,536 959,564 951,592 931,603 916,599 897,642 889,636 898,600 875,589 895,657 907,683 906,738 887,722 870,708 794,714 750,710 722,710 706,726 693,725 711,684 703,668 691,642 647,631 610,633 591,657 577,675
+447,196 478,139 524,96 598,36 667,5 706,0 855,0 899,21 926,47 951,74 964,107 950,126 922,141 890,135 876,134 853,139 822,128 797,137 743,158 694,170 650,176 646,185 621,176 590,186 558,207 515,218 491,231 479,215 456,213
+431,252 455,231 496,239 530,265 573,270 607,317 631,308 680,309 727,357 710,392 748,408 767,431 752,438 729,422 670,411 635,397 591,392 550,379 497,354 503,308 456,291

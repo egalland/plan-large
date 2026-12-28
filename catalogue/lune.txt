@@ -1,91 +1,96 @@
-Le ciel à la dérive|Huile sur toile · Van Gogh|Par une nuit de grand vent, même les astres perdent leur orbite au-dessus du village.|#ffd66c|53 36 1.65
+Le souffle des étoiles|Huile postimpressionniste|Le ciel se met à tourner et le désert se soulève. Au pied du bloc noir, le dernier jardinier se dispute sa récolte avec un petit singe.|#fbb447|52 44 2.15
 
-capsule|Apollo 13|Apollo XIII;Apollo treize;Apollon 13;Apollo13;Apollo 13 avec Tom Hanks;Apollo 13 de Ron Howard;Apollo 13 1995;Mission Apollo 13;AP13|308|122
-Le vaisseau endommagé et son module doré
+capsule|Apollo 13|Apollo XIII;Apollo treize;Apollon 13;Apollo13;Apollo 13 avec Tom Hanks;Apollo 13 de Ron Howard;Apollo 13 1995;Mission Apollo 13;AP13|870|279
+Le vaisseau éventré encore accroché au module lunaire
 À bord, une explosion coupe court au projet d’alunissage. Houston est prévenu.
-Le réservoir endommagé oblige l’équipage à se réfugier dans son module lunaire.
+Après l’explosion d’un réservoir d’oxygène, le module lunaire devient le canot de sauvetage de l’équipage.
 L’Étoffe des héros|First Man|Apollo 11
-0,0 86,0 92,21 129,31 142,71 196,91 220,65 241,54 277,49 320,64 364,86 374,104 404,113 423,109 427,93 442,92 454,107 471,112 482,99 495,107 486,127 498,156 511,163 524,211 542,224 531,232 514,233 517,217 498,200 473,203 477,222 490,231 479,239 459,240 456,227 467,224 460,206 433,194 410,198 390,180 371,161 349,169 308,173 258,164 227,148 212,128 168,135 137,148 102,135 66,95 0,85
+683,324 700,306 712,308 717,291 743,283 761,285 784,270 792,247 814,242 832,247 862,237 895,243 914,249 921,230 929,221 914,214 918,197 931,193 944,201 948,212 988,200 1012,184 1026,187 1028,195 1022,200 1035,228 1041,266 1050,275 1049,289 1037,296 1024,292 1023,283 974,299 959,310 958,318 943,320 941,311 950,307 937,283 914,288 903,301 868,323 839,331 815,345 810,344 817,332 788,319 789,303 749,329 736,325 692,344 672,344
+970,210 1005,201 986,219
+1011,204 1000,216 1021,228
+1015,245 1032,238 1038,267 1031,267
+947,288 976,293 956,305
 
-roche|Armageddon|Armagedon;Armaggedon;Armageddon 1998;Armageddon de Michael Bay;Armageddon avec Bruce Willis;Armagédon|303|359
-Les foreurs sur l’astéroïde
+roche|Armageddon|Armagedon;Armaggedon;Armageddon 1998;Armageddon de Michael Bay;Armageddon avec Bruce Willis;Armagédon|1190|324
+Le derrick planté sur un astéroïde
 La NASA engage une équipe de forage pétrolier pour empêcher la fin du monde.
-Les foreurs doivent creuser dans l’astéroïde pour y loger une charge nucléaire.
+Un derrick perché sur un astéroïde. L’équipe de foreurs doit creuser assez profond pour y loger la charge qui sauvera la Terre.
 Deep Impact|Don’t Look Up|Moonfall
-165,341 179,316 210,296 211,272 230,266 251,272 270,199 291,191 305,196 314,282 328,290 341,274 341,260 356,243 378,236 386,248 376,260 384,269 390,282 389,325 407,342 420,350 429,376 419,406 406,419 373,429 340,463 314,470 294,465 260,449 241,444 192,407 169,372
-359,278 370,265 380,284 383,315 361,303
-268,276 282,214 296,211 307,284
+1070,352 1083,317 1104,294 1117,290 1129,261 1136,239 1148,218 1158,220 1166,232 1159,239 1173,239 1185,199 1205,159 1215,149 1227,151 1233,158 1232,206 1239,239 1257,257 1260,271 1294,258 1334,260 1354,271 1362,291 1355,313 1336,338 1304,359 1262,373 1229,389 1206,388 1178,406 1159,402 1134,415 1115,410 1102,391 1085,382
+1154,246 1173,247 1158,286 1132,285 1143,270
+1195,201 1207,203 1188,226 1188,216
+1183,235 1198,230 1193,269 1170,273
+1214,205 1228,206 1224,228 1210,225
+1210,234 1221,235 1208,251
 
-singularite|Interstellar|Interstellaire;Interstella;Interstellar 2014;Interstellar de Nolan;Interstellar de Christopher Nolan;Interstellar le film;Interstellar avec Matthew McConaughey|909|183
-Le trou noir ceint de flammes
+singularite|Interstellar|Interstellaire;Interstella;Interstellar 2014;Interstellar de Nolan;Interstellar de Christopher Nolan;Interstellar le film;Interstellar avec Matthew McConaughey|1467|105
+La traînée de lumière qui s’enroule autour du trou noir
 Cooper s’éloigne de sa fille. Pour elle, quelques heures durent des années.
-La lumière déviée autour de Gargantua dessine un disque incandescent.
+La gravité de Gargantua courbe les rayons lumineux. On voit même le disque qui passe derrière le trou noir.
 Event Horizon|Sunshine|Ad Astra
-678,234 694,216 721,207 744,196 770,177 800,155 816,134 839,121 876,107 920,93 960,80 995,71 1031,67 1085,59 1052,74 1017,77 995,82 966,94 961,104 1028,101 1069,110 1102,127 1095,150 1063,175 1037,194 990,224 957,251 928,266 871,279 816,288 782,284 755,276 734,270 721,263 701,258
+1247,202 1281,171 1333,143 1373,113 1385,77 1406,48 1436,33 1461,26 1499,36 1526,51 1541,58 1605,34 1653,24 1666,28 1643,52 1608,71 1559,96 1544,110 1542,145 1524,166 1499,182 1466,189 1433,178 1409,168 1403,157 1348,171 1282,194 1262,197
 
-obus|Le Voyage dans la Lune|Voyage dans la lune;Le Voyage sur la Lune;Voyage sur la lune;Un voyage dans la lune;Le Voyage dans la Lune de Méliès;La Lune de Méliès;Méliès Voyage dans la lune;Le Voyage dans la Lune de Georges Méliès;Le Voyage dans la lune 1902;A Trip to the Moon;Trip to the moon;Le voyage vers la lune|1545|143
-La Lune qui souffle un obus
-En 1902, Georges Méliès offre à un astre un visage inoubliable.
-Chez Méliès, l’obus des savants arrive droit dans l’œil de la Lune.
+obus|Le Voyage dans la Lune|Voyage dans la lune;Le Voyage sur la Lune;Voyage sur la lune;Un voyage dans la lune;Le Voyage dans la Lune de Méliès;La Lune de Méliès;Méliès Voyage dans la lune;Le Voyage dans la Lune de Georges Méliès;Le Voyage dans la lune 1902;A Trip to the Moon;Trip to the moon;Le voyage vers la lune|192|137
+L’obus en route vers l’œil de la Lune
+En 1902, un magicien du cinéma français donne un visage à l’astre de la nuit.
+Georges Méliès envoie ses savants dans un projectile. Il terminera sa course en plein dans l’œil de la Lune.
 De la Terre à la Lune|La Femme sur la Lune|Le Voyage à travers l’impossible
-1293,206 1299,186 1319,174 1346,168 1369,171 1387,179 1441,169 1499,172 1480,165 1488,148 1498,132 1452,144 1446,135 1457,114 1489,86 1479,79 1484,53 1465,29 1424,20 1377,30 1404,8 1440,0 1587,0 1623,31 1646,58 1660,100 1664,139 1655,178 1634,219 1600,246 1557,267 1526,274 1461,270 1412,262 1384,238 1419,247 1454,243 1483,225 1494,205 1482,200 1481,190 1492,177 1442,191 1383,197 1352,211 1317,218 1301,214
+18,140 16,118 23,95 38,62 59,35 104,7 124,0 188,0 228,15 253,43 275,69 305,60 327,56 337,61 386,51 380,64 333,78 329,83 292,84 302,127 300,167 291,204 269,236 224,269 205,271 185,248 171,231 126,216 105,191 79,160 46,146
 
-cordon|Gravity|Gravité;La Gravité;Gravity 2013;Gravity de Cuaron;Gravity avec Sandra Bullock;Gravity d’Alfonso Cuaron|682|393
-L’astronaute à la dérive et la station brisée
+cordon|Gravity|Gravité;La Gravité;Gravity 2013;Gravity de Cuaron;Gravity avec Sandra Bullock;Gravity d’Alfonso Cuaron|674|173
+Le cordon arraché et la station en morceaux
 Des débris en orbite séparent une astronaute de sa navette.
-Le cordon arraché et la station endommagée racontent la lutte de Ryan Stone.
+Des débris détruisent tout sur leur orbite. Séparée de sa navette, Ryan Stone dérive dans le vide.
 Life|The Midnight Sky|Passengers
-553,312 576,270 592,264 604,272 608,288 599,315 643,359 628,305 659,293 677,296 682,308 672,328 680,359 709,350 720,335 742,329 764,336 773,355 767,375 812,349 816,326 826,335 840,321 858,333 857,343 854,357 836,352 818,377 787,402 750,417 728,433 733,450 750,456 769,449 789,429 814,421 831,426 854,452 893,430 882,450 863,458 845,455 823,432 802,431 754,461 730,458 716,435 668,436 633,411 591,340 565,330
-927,360 962,301 1005,308 972,366
-984,347 996,336 1037,341 1032,321 1063,331 1117,349 1121,317 1089,277 1056,272 1087,262 1114,270 1137,294 1148,322 1144,358 1206,383 1210,402 1194,406 1134,386 1090,431 1043,440 1085,418 1115,379 1081,375 1067,390 1048,375 1015,416 1027,371
-1162,357 1195,277 1244,289 1205,371
-1112,458 1145,393 1191,410 1155,478
+493,245 499,231 523,208 534,211 553,218 571,211 597,211 636,192 632,186 617,181 623,169 646,157 629,150 612,157 602,168 586,164 586,154 606,137 636,128 658,132 677,143 692,123 708,117 721,121 731,130 732,144 757,133 770,118 773,113 776,106 779,117 788,103 793,104 785,117 800,107 803,111 789,120 804,122 804,126 787,125 767,145 737,170 714,182 700,221 688,227 670,223 656,250 619,285 560,296 534,327 524,322 535,281 553,276 570,268 611,234 582,250 549,244 533,230 502,257
+318,213 352,218 368,210 406,199 424,166 444,153 472,143 494,145 507,153 520,178 545,188 567,175 579,170 601,190 620,192 616,197 600,196 579,176 549,192 528,189 509,178 499,158 482,150 457,151 431,164 417,197 398,207 366,216 333,251 341,232 322,239 346,224
+798,0 877,0 931,16 929,46 948,48 954,41 999,55 982,25 1014,50 1038,28 1026,61 1036,68 1045,49 1066,53 1072,76 1053,87 1111,109 1128,91 1209,31 1229,57 1136,135 1118,174 1085,154 1099,121 1033,110 1012,137 976,144 946,133 936,160 929,154 939,128 898,127 876,132 874,115 856,120 856,109 883,100 879,83 896,76 905,86 928,88 945,63 925,71 842,39 815,59 809,54 830,35 796,24
+906,94 933,94 931,112 897,108
+1157,158 1168,138 1183,145 1171,166
 
-paraboles|Contact|Contact 1997;Contact de Robert Zemeckis;Contact de Zemeckis;Contact avec Jodie Foster;Le Contact;Contact le film|548|452
-Les radiotélescopes sur la colline
+paraboles|Contact|Contact 1997;Contact de Robert Zemeckis;Contact de Zemeckis;Contact avec Jodie Foster;Le Contact;Contact le film|139|283
+La batterie de radiotélescopes braqués vers les étoiles
 Ellie Arroway capte une suite de nombres premiers en provenance de Véga.
-Ces paraboles écoutent le ciel à la recherche d’un signal extraterrestre.
+Les antennes pointées vers Véga captent un signal. Quelqu’un essaie d’entrer en contact.
 Premier Contact|Rencontres du troisième type|L’Astronaute
-460,406 469,383 489,377 521,383 578,408 593,405 611,417 601,433 634,459 660,490 668,511 659,527 609,543 569,546 570,581 581,586 582,632 549,637 510,627 483,619 486,583 498,576 500,522 490,506 471,465 464,440
-642,557 666,564 685,577 692,592 666,595 672,608 645,606 654,593 644,578
-710,586 733,597 736,605 727,604 727,612 719,613 715,600
-793,581 819,594 834,609 828,616 812,613 819,626 799,624 803,611 796,605
-846,600 864,609 869,617 857,616 858,625 847,623 851,614
+0,417 8,397 36,386 54,341 74,333 60,302 41,271 29,242 31,221 44,209 75,206 120,218 154,240 161,234 179,243 180,255 208,279 230,307 246,341 243,356 231,365 195,372 161,368 135,359 128,382 143,406 163,415 168,442 126,430 80,421 66,428 46,423 18,422
+56,385 69,356 89,357 84,377
+269,324 281,317 309,318 343,330 350,328 362,339 365,353 391,382 399,408 383,419 350,414 332,408 351,452 333,450 327,436 278,415 291,384 273,353
+414,387 425,385 452,393 468,392 469,404 490,427 493,440 482,448 457,446 474,475 433,465 417,462 426,422 414,403
 
-statue|La Planète des singes|Planète des singes;La Planète des singes 1968;Planète des singes 1;La Planète des singes de Franklin Schaffner;La planète des singes avec Charlton Heston;Planet of the Apes;Planet of Apes;Planet of the Apes 1968;La Planète des singes de Pierre Boulle;POTA;LPDS|1538|438
-Le cavalier et la statue enfouie
+statue|La Planète des singes|Planète des singes;La Planète des singes 1968;Planète des singes 1;La Planète des singes de Franklin Schaffner;La planète des singes avec Charlton Heston;Planet of the Apes;Planet of Apes;Planet of the Apes 1968;La Planète des singes de Pierre Boulle;POTA;LPDS|1313|527
+Le cavalier devant la statue de la Liberté ensablée
 Un astronaute découvre une société où les humains ont perdu la parole.
-La statue de la Liberté à demi enfouie révèle à Taylor où il a atterri.
+Quand il reconnaît la statue à moitié enfouie, l’astronaute comprend qu’il n’a jamais quitté la Terre.
 L’Armée des douze singes|Le Monde perdu|After Earth
-1269,475 1280,457 1294,441 1308,455 1328,461 1339,442 1327,437 1329,424 1345,417 1359,421 1361,437 1371,455 1367,475 1391,481 1398,501 1395,536 1385,530 1374,533 1365,516 1346,504 1332,505 1331,526 1319,529 1318,512 1311,527 1303,527 1308,498 1290,473
-1409,462 1418,422 1444,356 1432,345 1435,319 1448,313 1457,301 1494,287 1486,303 1496,302 1478,319 1488,333 1482,351 1467,357 1457,401 1455,445
-1469,475 1497,439 1464,428 1501,424 1480,393 1514,410 1505,357 1535,388 1548,339 1558,386 1594,347 1581,393 1631,373 1598,406 1648,410 1605,427 1602,453 1575,460 1542,468 1508,465
+1162,506 1219,512 1227,494 1194,438 1240,475 1262,461 1247,403 1275,461 1303,456 1326,394 1317,459 1342,470 1376,416 1355,483 1371,501 1383,451 1397,382 1388,363 1390,342 1403,332 1421,304 1451,295 1481,294 1504,278 1486,304 1452,326 1445,336 1455,350 1453,368 1434,378 1424,413 1428,482 1451,512 1480,543 1517,581 1471,580 1424,569 1370,570 1331,575 1284,570 1243,557 1209,545 1215,526
+1077,644 1088,610 1104,591 1081,589 1088,574 1122,559 1136,540 1134,528 1143,518 1155,525 1158,539 1166,560 1172,575 1185,557 1191,552 1209,562 1216,583 1212,592 1202,585 1193,590 1198,627 1193,663 1187,665 1182,634 1178,637 1177,668 1170,668 1168,637 1138,631 1126,650 1121,676 1114,675 1114,638 1110,651 1104,677 1097,675 1102,628
 
-patates|Seul sur Mars|The Martian;Martian;Le Martien;Un seul sur Mars;Seul sur Mars 2015;Seul sur Mars de Ridley Scott;Seul sur Mars avec Matt Damon;Seul sur la planète Mars;The Martian 2015|453|809
-Le jardinier en combinaison orange
+patates|Seul sur Mars|The Martian;Martian;Le Martien;Un seul sur Mars;Seul sur Mars 2015;Seul sur Mars de Ridley Scott;Seul sur Mars avec Matt Damon;Seul sur la planète Mars;The Martian 2015|698|707
+L’astronaute qui tente de sauver ses pommes de terre
 Mark Watney compte les jours et les calories avant le retour d’un équipage.
-Sous sa serre, le naufragé de la planète rouge cultive des pommes de terre.
+Pour tenir jusqu’au prochain ravitaillement, le botaniste Mark Watney transforme son habitat martien en potager.
 Mission to Mars|Planète rouge|Total Recall
-153,685 201,653 242,636 297,626 374,626 458,643 532,669 581,697 615,734 634,761 664,769 679,779 694,782 709,806 689,799 682,823 631,832 618,874 593,883 554,881 526,890 485,889 474,877 451,887 398,890 375,900 355,895 365,873 387,855 375,842 361,864 344,857 308,870 276,859 252,869 227,829 204,823 161,821 181,777 189,729
+505,770 527,768 548,770 558,759 595,742 621,722 642,720 642,690 657,666 677,656 710,654 728,668 733,678 765,667 789,671 818,709 825,741 846,776 871,803 889,823 919,845 943,881 966,917 969,937 924,930 911,910 875,890 826,854 797,844 799,869 770,892 751,915 700,923 636,922 585,906 576,916 552,915 546,896 534,886 549,868 576,871 583,855 606,851 616,856 634,845 641,814 666,792 645,763 605,779 566,784 547,792 542,808 534,805 537,789 516,807 515,801 528,783 505,794 505,789 524,779 505,778
+468,922 472,906 487,896 506,897 511,908 504,922 483,924
+938,857 948,825 974,792 1005,770 1054,747 1115,728 1170,708 1238,685 1348,666 1412,652 1551,622 1672,605 1672,941 1542,932 1358,915 1172,903 1049,878
 
-monolithe|2001, l’Odyssée de l’espace|2001;L’Odyssée de l’espace;2001 Odyssée de l’espace;2001 l’odyssée de l’espace de Kubrick;2001 l’odyssée de l’espace de Stanley Kubrick;2001 de Kubrick;2001 A Space Odyssey;A Space Odyssey;2001 Space Odyssey;Space Odyssey;2001 l’odyssée spatiale;Deux mille un l’odyssée de l’espace;Deux mille un;2001 l’odyssée|959|624
-Le bloc noir et les primates
+monolithe|2001, l’Odyssée de l’espace|2001;L’Odyssée de l’espace;2001 Odyssée de l’espace;2001 l’odyssée de l’espace de Kubrick;2001 l’odyssée de l’espace de Stanley Kubrick;2001 de Kubrick;2001 A Space Odyssey;A Space Odyssey;2001 Space Odyssey;Space Odyssey;2001 l’odyssée spatiale;Deux mille un l’odyssée de l’espace;Deux mille un;2001 l’odyssée|253|626
+Les singes au pied du bloc noir
 Un objet mystérieux accompagne les grands bonds de l’évolution, jusqu’à Jupiter.
-Du désert à l’espace, le monolithe noir traverse les âges chez Stanley Kubrick.
+Un monolithe apparaît au milieu des premiers hominidés. Peu après, l’un d’eux transforme un os en outil.
 Solaris|Prometheus|Mission to Mars
-713,796 723,765 741,751 770,740 783,730 799,737 803,749 791,758 779,758 793,805 787,816 772,790 760,782 756,800 769,817 739,821 728,804 715,821 708,818
-775,835 787,818 794,797 810,788 814,765 830,748 838,730 852,729 861,739 857,753 845,750 845,762 855,771 854,782 872,807 866,816 842,795 836,819 819,826 797,826
-849,793 863,757 868,727 881,709 883,691 895,683 895,513 1007,471 1026,481 1027,792 982,796 982,808 964,809 946,816 924,821 930,801 911,802 901,811 892,805 893,780 877,796 874,804 865,800
-1037,739 1053,723 1067,725 1077,741 1094,754 1106,799 1085,801 1075,780 1067,797 1037,793 1048,783 1056,758
+0,683 13,662 38,647 23,643 25,618 48,590 72,567 128,540 146,532 156,540 151,550 108,566 92,577 84,586 73,591 54,616 86,620 108,616 123,594 141,584 159,591 173,612 169,633 156,649 175,684 192,691 193,543 190,404 231,393 328,439 342,801 331,838 337,866 306,871 243,870 231,887 161,886 128,899 109,885 71,883 54,865 26,869 0,892
+313,890 340,863 334,847 352,797 391,773 410,744 439,724 463,742 464,769 483,775 490,795 473,812 442,816 427,827 455,846 462,890 481,898 467,907 439,905 428,856 399,855 377,874 339,894 349,911 332,913 313,903
 
-sable|Dune|Dune 1;Dune première partie;Dune Partie 1;Dune Chapter One;Dune Part One;Dune 1984;Dune 2021;Dune de David Lynch;Dune de Denis Villeneuve;Dune de Villeneuve;Dune de Lynch;Dune 2;Dune deuxième partie;Dune partie 2;Dune part two;Dune 2024|1552|582
-Le ver géant et les fuyards en bleu
+sable|Dune|Dune 1;Dune première partie;Dune Partie 1;Dune Chapter One;Dune Part One;Dune 1984;Dune 2021;Dune de David Lynch;Dune de Denis Villeneuve;Dune de Villeneuve;Dune de Lynch;Dune 2;Dune deuxième partie;Dune partie 2;Dune part two;Dune 2024|929|438
+Le ver des sables et la moissonneuse d’épice
 Sur Arrakis, même le sol peut sentir le rythme d’un pas.
-Les vers des sables règnent sur le désert où se récolte l’épice.
+Les vibrations de la moissonneuse attirent les vers. Récolter l’épice sur Arrakis devient périlleux.
 Tremors|Starship Troopers|Mad Max
-1168,733 1257,657 1289,635 1408,571 1504,518 1567,503 1603,511 1632,532 1649,570 1643,615 1615,654 1578,677 1539,688 1492,675 1455,686 1433,718 1406,737 1394,706 1355,737 1303,742 1266,728 1253,749 1211,743 1195,721
-1276,789 1306,765 1281,759 1316,756 1329,748 1327,767 1331,786 1322,777 1313,803 1304,799 1275,803
-1342,783 1361,775 1345,771 1384,758 1377,787 1369,805 1361,794 1344,800
-1390,775 1422,764 1428,774 1419,784 1416,806 1409,795 1390,805 1397,783
-1427,789 1459,753 1415,757 1437,747 1477,739 1491,727 1502,732 1495,754 1500,787 1486,776 1479,797 1468,821 1457,815 1436,826 1443,803
-1522,782 1530,768 1548,770 1610,730 1544,718 1572,710 1639,712 1654,695 1665,702 1654,725 1672,771 1642,759 1634,744 1622,769 1650,774 1657,789 1630,819 1644,830 1614,827 1622,800 1543,817 1532,837 1524,833 1541,801
+685,552 720,491 743,464 774,425 817,402 865,379 903,372 937,368 983,375 1027,387 1052,404 1063,429 1054,459 1046,444 1038,466 1044,456 1041,478 1030,474 1026,495 1016,488 1017,507 1007,534 997,545 972,541 941,526 912,489 867,481 839,502 807,513 788,548 733,562
+470,577 511,547 545,559 550,547 568,547 570,528 544,526 550,522 616,526 612,532 620,567 651,577 655,586 675,591 693,628 731,646 748,659 735,668 706,647 662,651 638,650 582,643 536,637 488,636 484,620 496,609 482,608
+336,598 350,585 374,575 374,568 390,560 401,565 393,585 400,601 386,615 381,631 356,657 351,647 366,623 340,643 338,628 350,609 337,612
+381,646 410,616 399,616 404,602 431,590 442,576 452,580 451,598 459,612 471,611 455,623 445,614 440,623 445,644 428,662 434,667 423,667 411,660 393,677 388,669 393,652
+763,664 751,658 760,640 738,638 741,625 786,625 799,613 808,621 798,644 806,651 796,655 791,666 779,663
+815,676 836,652 849,631 873,621 875,606 891,603 900,609 902,626 895,634 922,661 949,651 953,640 972,639 969,647 965,662 989,692 985,701 970,690 965,723 947,754 938,757 944,725 906,742 895,725 884,761 899,765 874,766 875,726 845,744 828,723 817,704 816,691 837,686 849,662 825,666

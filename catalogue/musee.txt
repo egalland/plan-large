@@ -1,76 +1,85 @@
-Le casse du musée|Sérigraphie Art déco|Le diamant quitte son socle. Des milliers d’années d’histoire se réveillent pour l’attraper.|#ffaf66|47 39 2.45
+Minuit à la rotonde|Gouache des années soixante|Le coffre s’ouvre au douzième coup de minuit. Du fond de son cadre, une main se tend pour intercepter le diamant.|#ff7799|56 47 1.65
 
-fil|Mission : Impossible|Mission impossible;MI;M.I.;Mission: Impossible 1;M:I;Mission impossible 1;Mission Impossible 1996;MI1;Mission impossible un;mission imppossible|1091|213
-La voleuse suspendue à son câble
+fil|Mission : Impossible|Mission impossible;MI;M.I.;Mission: Impossible 1;M:I;Mission impossible 1;Mission Impossible 1996;MI1;Mission impossible un;mission imppossible|805|355
+La cambrioleuse en équilibre au-dessus des lasers
 À Langley, l’agent Ethan Hunt ne peut déclencher ni les capteurs de chaleur ni les alarmes du sol.
-Le filin maintient la voleuse en suspension. Une technique de précision pour entrer dans une pièce sous haute surveillance.
+Les câbles et les faisceaux de sécurité rappellent le cambriolage impossible de Langley.
 Haute Voltige|Le Cambrioleur|True Lies
-1211,0 1219,0 1197,122 1187,148 1196,204 1223,178 1262,173 1285,154 1329,149 1326,160 1294,186 1337,184 1372,153 1371,143 1387,132 1410,128 1428,115 1443,125 1422,138 1406,146 1367,177 1332,222 1299,242 1203,268 1186,283 1144,285 1101,277 1078,279 1054,262 1042,260 991,293 959,311 929,326 915,340 908,373 899,370 897,352 893,376 883,375 885,348 869,371 862,368 878,345 853,352 854,345 883,333 858,329 856,320 885,323 906,318 927,302 950,279 996,246 1028,225 1011,215 995,200 1002,161 1028,139 1058,130 1081,126 1105,148 1109,171 1134,164 1170,159 1181,134
+351,50 374,51 400,57 424,54 431,67 429,82 487,132 503,150 508,181 544,194 579,230 676,236 722,243 740,257 754,280 767,286 775,306 792,318 824,317 836,285 847,280 855,287 850,313 866,319 875,307 879,283 887,273 894,299 887,315 898,333 902,313 914,301 935,294 965,291 993,300 1018,323 1032,346 1028,369 1011,380 1009,390 1037,401 1061,397 1090,404 1140,423 1163,412 1181,396 1208,391 1224,395 1221,399 1196,402 1181,414 1207,405 1232,411 1230,417 1209,413 1184,418 1200,419 1218,436 1214,441 1197,429 1173,426 1165,444 1177,457 1179,475 1160,456 1149,445 1058,428 995,419 989,415 967,406 955,401 970,422 965,438 948,446 926,440 878,416 853,404 820,420 794,417 788,405 771,402 750,373 726,375 688,356 658,336 601,318 549,292 523,259 482,222 466,191 407,148 368,135 369,127 391,118 415,121 418,114 436,134 458,155 426,100 395,74 372,64 357,74
+806,0 813,0 850,278 842,278
+897,0 902,0 888,271 882,278
+1363,858 1372,788 1399,709 1474,692 1570,637 1600,638 1604,648 1578,877 1487,904 1459,877 1462,847 1384,841 1377,824
 
-gemme|La Panthère rose|Pink panther;The Pink Panther;Panthere rose;La Panthere rose 1963;La Panthere rose 2006;le diamant de la panthere rose|786|398
-Le diamant rose en plein vol
-Une imperfection à l’intérieur de cette pierre précieuse évoque la silhouette d’un félin.
-Avant de devenir un personnage de générique, la Panthère rose est le nom du diamant convoité sous le nez de l’inspecteur Clouseau.
+gemme|La Panthère rose|Pink panther;The Pink Panther;Panthere rose;La Panthere rose 1963;La Panthere rose 2006;le diamant de la panthere rose|1288|515
+Le diamant rose et le félin prisonnier des facettes
+Sous les yeux de l’inspecteur Clouseau, un bijou inestimable disparaît.
+Une inclusion en forme de panthère donne son nom au diamant volé sous le nez de Clouseau.
 À la poursuite du diamant vert|Le Diamant du Nil|La Main au collet
-693,396 702,376 737,342 772,333 804,332 841,347 870,390 775,475
+1158,560 1159,546 1160,533 1168,519 1174,508 1180,496 1185,485 1194,474 1207,465 1219,456 1233,446 1245,438 1265,429 1281,424 1304,418 1323,413 1330,411 1347,414 1361,417 1379,419 1387,421 1393,433 1399,444 1404,455 1404,460 1398,475 1387,494 1374,519 1365,536 1355,552 1345,570 1337,586 1327,604 1313,626 1291,617 1274,609 1258,602 1246,598 1226,589 1211,582 1194,575 1176,566
 
-squelette|La Nuit au musée|Une nuit au musée;Night at the Museum;Night at Museum;La nuit au musee 1;La nuit au musée 2006;LANM;La nuit du musée|827|77
-Le squelette en mouvement
+squelette|La Nuit au musée|Une nuit au musée;Night at the Museum;Night at Museum;La nuit au musee 1;La nuit au musée 2006;LANM;La nuit du musée|777|76
+Le tyrannosaure en os qui poursuit un gardien muni de ses clés
 Larry vient d’accepter un poste de gardien de nuit au musée d’histoire naturelle de New York.
-Le premier soir de Larry, le squelette du tyrannosaure se met à courir. Tout le musée prend vie à la tombée de la nuit.
+Le squelette court comme un chien. Au musée d’histoire naturelle, toutes les vitrines s’animent à la nuit tombée.
 Jurassic Park|L’Âge de glace|Le Monde perdu
-455,182 487,162 508,145 531,126 560,98 590,94 620,110 644,104 662,77 677,42 704,30 731,62 755,40 782,25 807,36 839,37 875,56 886,80 877,111 856,132 849,110 826,113 813,112 807,129 788,120 775,126 764,105 748,97 769,133 797,171 803,152 810,158 801,182 820,184 810,209 787,212 756,186 707,134 697,114 686,111 662,154 653,169 648,204 656,196 686,178 712,166 724,179 731,177 750,208 742,236 734,222 737,201 725,197 704,210 711,187 687,192 662,210 641,216 670,226 687,257 678,289 669,261 651,274 659,247 647,237 652,292 639,276 615,233 607,218 528,249 482,251 478,284 465,294 463,267 478,228 454,217
-492,252 508,250 550,268 562,282 555,294 510,305 513,311 489,316 466,305
-502,330 523,326 531,338 551,350 568,345 581,381 577,401 565,388 562,369 546,392 542,371 534,371 527,385 516,353
+468,4 492,5 497,0 503,11 516,8 529,15 539,9 545,23 561,22 566,17 575,22 587,29 604,19 615,24 633,16 647,23 660,17 680,23 689,45 715,55 739,70 765,49 787,47 808,58 810,70 817,103 813,98 815,110 797,103 773,103 800,135 811,127 818,136 820,148 816,161 796,151 755,116 745,96 718,102 703,122 717,133 740,139 763,155 768,171 751,162 720,151 720,142 704,140 679,128 681,117 666,110 655,105 645,112 629,114 617,126 640,146 658,152 666,174 646,162 611,159 599,133 602,118 633,102 613,72 565,89 529,82 516,84 504,110 534,120 537,133 495,130 503,105 505,77 518,71 553,74 586,52 545,41 508,27
+632,59 652,44 682,51 661,62 656,89 642,85
+827,74 846,80 862,94 861,116 855,120 834,116 830,103
+812,205 826,195 828,199 828,203 814,211
+840,197 862,205 864,194 884,192 881,216 872,227 842,207
+863,168 866,155 886,146 885,170 877,168 873,175
+899,144 917,138 944,155 954,149 933,138 936,129 962,118 965,130 977,144 975,163 968,166 959,164 970,179 984,167 997,162 1003,170 1012,164 1015,178 1000,177 994,181 979,198 963,199 949,192 945,201 955,212 969,251 986,241 991,248 986,260 970,278 958,270 961,264 948,254 941,260 930,219 894,213 897,191 914,184 942,199 942,189 900,177
+991,186 1003,184 1005,202 1018,210 1015,218 1008,213 1011,227 1002,227 996,204 990,226 985,225 991,199 984,193
 
-monument|Astérix et Obélix : Mission Cléopâtre|Mission Cléopâtre;mission cleopatre;Asterix mission cleopatre;asterix obelix mission cleopatre;Astérix et Obélix Mission Cléopâtre;Astérix & Obélix Mission Cléopâtre;Astérix et Obélix;Astérix Obélix;Astérix 2;Astérix et Obélix 2;A et O Mission Cleopatre;Astérix et Cléopâtre;Asterix et Obelix mission cleopatra;Asterix and Obelix mission cleopatra;Mission Cleopatra;Asterix & Obelix Mission Cleopatra;AOMC;A&OMC;Mission Cléopatre 2002;Astérix|1514|233
-Le monument égyptien et le fragment sous verre
+monument|Astérix et Obélix : Mission Cléopâtre|Mission Cléopâtre;mission cleopatre;Asterix mission cleopatre;asterix obelix mission cleopatre;Astérix et Obélix Mission Cléopâtre;Astérix & Obélix Mission Cléopâtre;Astérix et Obélix;Astérix Obélix;Astérix 2;Astérix et Obélix 2;A et O Mission Cleopatre;Astérix et Cléopâtre;Asterix et Obelix mission cleopatra;Asterix and Obelix mission cleopatra;Mission Cleopatra;Asterix & Obelix Mission Cleopatra;AOMC;A&OMC;Mission Cléopatre 2002;Astérix|991|739
+Le tailleur de pierre qui rattrape le nez du Sphinx
 Dans cette comédie d’Alain Chabat, Numérobis dispose de trois mois pour finir le palais promis à la reine.
-Le nez du Sphinx se retrouve sous verre dans notre musée. La comédie propose sa propre version de la disparition de ce nez.
+Le Sphinx a perdu son nez. La comédie d’Alain Chabat confie ce petit accident à un célèbre Gaulois.
 Cléopâtre|La Momie|Exodus – Gods and Kings
-1320,501 1317,481 1329,448 1355,430 1387,424 1407,388 1421,345 1407,316 1430,207 1448,145 1476,113 1527,95 1589,101 1631,119 1672,164 1672,474 1633,477 1628,460 1529,449 1426,469 1426,505
-1485,554 1501,532 1526,506 1542,508 1552,532 1558,557 1510,565
+830,941 842,904 850,862 834,842 843,802 841,773 834,745 851,723 837,713 848,699 831,687 850,680 849,658 861,667 880,639 905,625 904,639 918,641 923,656 917,662 940,690 928,699 911,701 921,726 949,717 981,666 994,627 1017,603 1055,587 1092,587 1126,603 1137,628 1141,663 1179,769 1196,810 1273,821 1306,835 1324,871 1271,865 1213,861 1222,894 1180,899 1181,907 1138,913 1128,900 1097,892 1101,916 1118,941
 
-toile|Da Vinci Code|The Da Vinci Code;DaVinci Code;Le Da Vinci Code;Code Da Vinci;Le code Da Vinci;Da Vinci;DVC;Da Vinci code 2006|167|112
-Le portrait marqué d’un symbole
+toile|Da Vinci Code|The Da Vinci Code;DaVinci Code;Le Da Vinci Code;Code Da Vinci;Le code Da Vinci;Da Vinci;DVC;Da Vinci code 2006|1338|153
+La Joconde derrière les symboles rouges
 Le professeur Robert Langdon enquête sur la mort du conservateur du Louvre.
-Une marque rouge sur La Joconde transforme le tableau de Léonard de Vinci en énigme. C’est le début de la piste suivie par Langdon.
+Le portrait de Léonard au Louvre cache un message que le professeur Langdon doit déchiffrer.
 Anges et Démons|Benjamin Gates et le Trésor des Templiers|Inferno
-21,0 296,0 270,323 0,286 0,119
+1219,0 1252,0 1277,3 1291,0 1361,0 1374,2 1387,5 1398,20 1445,24 1478,28 1493,40 1483,53 1489,59 1470,74 1462,98 1458,120 1446,176 1440,206 1433,236 1432,245 1422,288 1414,319 1396,310 1375,306 1371,316 1385,329 1349,336 1312,322 1287,322 1268,307 1250,318 1232,300 1161,278 1149,285 1135,275 1140,262 1147,246 1145,237 1160,213 1182,126 1194,96 1203,47
 
-perle|La Jeune Fille à la perle|Jeune fille à la perle;Girl with a pearl earring;Girl with the Pearl Earring;La fille à la perle;La jeune fille a la boucle d oreille;La jeune fille et la perle;LJFALP|366|205
-La jeune femme au turban
+perle|La Jeune Fille à la perle|Jeune fille à la perle;Girl with a pearl earring;Girl with the Pearl Earring;La fille à la perle;La jeune fille a la boucle d oreille;La jeune fille et la perle;LJFALP|1547|222
+La jeune femme au turban qui sort du cadre
 Une servante entre dans l’atelier du peintre Johannes Vermeer à Delft.
-Dans le tableau voisin, une boucle d’oreille reflète le diamant. C’est cette perle que porte Griet dans le film de Peter Webber.
+La perle suspendue à son oreille donne son titre au tableau de Vermeer et au film de Peter Webber.
 La Jeune Fille et les Loups|La Leçon de piano|La Belle Noiseuse
-303,20 329,22 459,78 447,324 409,339 289,308
+1451,280 1483,112 1480,100 1489,86 1483,78 1499,63 1503,48 1529,51 1541,58 1554,52 1571,62 1610,67 1627,56 1643,55 1660,42 1672,45 1672,201 1661,363 1664,392 1657,394 1654,429 1642,425 1621,415 1590,400 1559,390 1530,391 1510,374 1463,361 1463,350 1440,359 1427,386 1418,409 1412,414 1405,398 1409,372 1389,383 1368,409 1359,408 1361,397 1377,371 1331,397 1326,391 1370,358 1332,365 1329,356 1385,343 1393,336 1380,320 1376,311 1381,310 1413,329 1425,326 1434,305 1447,299
 
-roues|Les Temps modernes|Modern Times;Temps modernes;Les temps moderne;Les temps modernes de Chaplin;Les temps modernes 1936;Charlie Chaplin Les temps modernes|157|487
-Le gardien emporté par les rouages
+roues|Les Temps modernes|Modern Times;Temps modernes;Les temps moderne;Les temps modernes de Chaplin;Les temps modernes 1936;Charlie Chaplin Les temps modernes|212|247
+L’ouvrier aux clés coincé dans les rouages de l’horloge
 Un ouvrier de Charlie Chaplin s’épuise à suivre la cadence d’une chaîne de montage.
-Les engrenages de l’horloge avalent le gardien comme la machine de l’usine entraîne Charlot dans ses rouages.
+Happé par la mécanique de l’usine, Charlot finit par tourner avec les engrenages.
 Le Dictateur|Le Kid|Hugo Cabret
-0,372 55,318 128,304 167,312 210,349 229,398 239,442 231,451 182,512 145,594 116,598 47,676 0,715
-247,460 287,464 317,437 323,435 317,451 339,449 339,455 317,463 340,477 321,473 324,488 303,475 285,480 272,498 219,512 236,532 218,588 185,604 174,573 196,530
+0,43 21,25 54,11 71,4 99,0 254,0 276,4 295,13 307,33 325,63 336,90 343,112 350,152 354,184 351,218 346,252 340,281 326,322 317,340 310,352 280,357 240,367 218,377 205,390 181,404 172,419 154,424 134,420 101,414 76,406 57,391 35,374 21,363 12,357 0,325 0,239 6,218 4,167
 
-bande|La Momie|The Mummy;La momie 1;La momie 1999;Momie;La momie de 1999|517|513
-Le réveil du sarcophage
+bande|La Momie|The Mummy;La momie 1;La momie 1999;Momie;La momie de 1999|645|685
+La silhouette couverte de bandelettes qui sort du sarcophage
 Un aventurier et une bibliothécaire réveillent Imhotep en lisant un passage du Livre des morts.
-Les bandelettes se déroulent et le corps sort du sarcophage. Le grand prêtre d’Hamunaptra se remet en marche.
+Les bandelettes et le sarcophage évoquent le réveil d’Imhotep après la lecture du Livre des morts.
 Le Roi Scorpion|Stargate|Le Secret de la pyramide
-372,539 350,530 345,461 353,407 375,375 412,367 467,372 482,394 489,425 519,408 545,407 554,419 561,443 552,467 589,451 620,450 632,434 649,414 658,411 649,434 678,422 697,428 687,432 666,433 661,442 694,448 694,457 671,448 664,459 678,477 676,488 653,467 630,471 573,493 575,516 553,535 555,554 572,546 582,507 585,521 571,565 618,600 622,620 580,668 616,651 632,646 649,634 662,652 635,646 602,675 635,705 738,717 789,761 747,733 635,710 619,731 642,798 615,802 586,780 613,764 599,736 561,734 540,709 512,686 479,675 465,606 446,631 430,646 430,601 427,556 409,535
+480,670 485,635 510,604 531,589 555,594 574,604 596,632 627,642 617,616 618,599 642,577 667,577 686,590 699,622 700,652 718,642 747,629 759,610 773,598 789,590 802,593 827,553 842,522 865,501 887,498 912,498 939,508 989,534 977,542 904,508 876,506 855,513 837,534 826,573 808,599 837,590 893,564 963,544 962,551 911,568 862,589 811,608 821,615 858,613 912,605 955,584 945,597 932,608 903,620 867,625 811,619 815,637 800,647 779,683 770,711 757,723 727,712 731,705 771,705 775,674 788,648 803,636 801,619 777,622 767,637 758,653 743,645 692,686 739,729 762,763 784,779 798,838 789,820 782,837 775,821 766,828 767,798 748,776 746,791 749,820 735,810 727,791 730,762 691,746 706,760 716,902 682,911 657,863 615,844 614,785 598,764 580,755 532,748 518,730 512,713 506,691
+962,580 989,546 991,542 1003,530 1022,511 1037,497 1077,482 1100,480 1134,483 1151,505 1151,523 1138,535 1144,519 1134,506 1104,489 1081,486 1065,489 1052,494 1048,500 1076,510 1084,521 1123,505 1124,512 1086,528 1074,542 1048,546 1009,539 980,571
+1014,530 1037,506 1070,513 1077,528 1060,534
+604,622 606,609 598,606 592,623 611,633
 
-fouet|Les Aventuriers de l’arche perdue|Indiana Jones;Indiana Jones 1;Indiana Jones et les aventuriers de l'arche perdue;Raiders of the Lost Ark;L'arche perdue;Aventuriers de l'arche perdue;Indiana Jones et l'arche perdue;Indy;Indiana;Indy 1;Indiana Jones I;IJ;Indiana Jones arche perdue;Indiana Jones raiders of the lost ark;Raiders;Indiana Jones et les aventuriers de l arche perdu;Les aventuriers de l arche|311|702
-L’aventurière au fouet
+fouet|Les Aventuriers de l’arche perdue|Indiana Jones;Indiana Jones 1;Indiana Jones et les aventuriers de l'arche perdue;Raiders of the Lost Ark;L'arche perdue;Aventuriers de l'arche perdue;Indiana Jones et l'arche perdue;Indy;Indiana;Indy 1;Indiana Jones I;IJ;Indiana Jones arche perdue;Indiana Jones raiders of the lost ark;Raiders;Indiana Jones et les aventuriers de l arche perdu;Les aventuriers de l arche|309|508
+L’archéologue au fouet qui serre une idole en or
 Un célèbre archéologue rapporte une idole en or d’un temple péruvien avant de partir à la recherche de l’Arche d’alliance.
-Le fouet et l’idole dorée ont changé de propriétaire. Notre aventurière compte bien mettre la main sur le diamant.
+L’idole du Pérou et le fouet rappellent la première expédition d’Indiana Jones avant sa quête de l’Arche.
 À la poursuite du diamant vert|Tomb Raider|Allan Quatermain et les Mines du roi Salomon
-0,941 0,752 92,630 117,610 143,602 158,605 162,618 172,611 178,626 153,662 125,669 117,697 144,685 190,711 228,713 194,677 191,646 212,624 232,558 307,521 336,521 356,548 394,541 419,554 423,596 410,610 425,646 423,677 391,699 436,702 487,682 520,695 543,720 560,756 552,770 585,801 611,844 614,895 590,941
-144,605 187,515 249,433 340,376 437,329 542,310 654,306 712,326 722,345 708,362 650,385 606,390 645,381 701,357 715,343 702,330 650,315 546,319 439,341 343,383 258,440 193,526 155,610
+0,568 42,529 61,516 89,520 47,500 16,505 8,497 86,463 118,485 173,458 176,419 202,397 224,384 230,375 305,355 351,404 387,398 416,405 435,414 443,435 432,465 386,498 390,512 383,539 374,550 382,555 417,556 466,525 487,518 544,497 579,491 609,479 643,484 654,499 638,515 629,540 595,550 576,582 560,577 574,545 558,547 530,567 508,581 497,607 470,623 431,643 387,661 345,702 331,733 302,762 239,840 226,871 269,941 0,941
+329,377 332,364 358,344 382,333 412,328 455,332 506,346 627,380 687,397 761,410 783,419 799,436 803,447 884,464 958,479 1034,492 1022,496 969,490 873,474 785,452 722,450 678,456 636,472 630,478 614,477 642,462 681,451 731,442 786,446 794,442 786,428 758,417 672,399 615,385 503,354 445,339 403,336 382,338 352,355 337,380
 
-plante|Léon|Léon le professionnel;The Professional;The Professional 1994;Leon The Professional;Leon 1994;Leon le pro;Leon de Besson;Leon de Luc Besson|1332|660
-L’invité qui protège une plante
+plante|Léon|Léon le professionnel;The Professional;The Professional 1994;Leon The Professional;Leon 1994;Leon le pro;Leon de Besson;Leon de Luc Besson|434|833
+La dame en noir qui protège sa plante et son étui
 Un tueur à gages de Little Italy voit sa routine bouleversée par l’arrivée de la jeune Mathilda.
-Lunettes rondes et plante verte sous le bras, cet invité a choisi ce qu’il voulait sauver. Léon emporte la sienne partout avec lui.
+Bonnet, lunettes rondes et plante verte évoquent le tueur solitaire de Little Italy.
 Nikita|John Wick|Le Transporteur
-994,941 1017,907 1055,880 1099,875 1175,841 1177,780 1205,750 1248,736 1295,733 1308,703 1297,690 1291,667 1293,637 1276,626 1272,599 1310,581 1358,575 1384,581 1421,598 1432,639 1416,651 1416,677 1422,674 1476,639 1545,652 1569,672 1614,665 1647,687 1652,715 1628,687 1589,678 1563,686 1605,700 1639,752 1628,741 1599,717 1557,696 1629,777 1661,818 1634,794 1593,764 1604,828 1588,798 1552,761 1558,811 1532,737 1516,783 1519,828 1500,804 1487,778 1494,821 1490,840 1496,870 1473,900 1460,917 1488,941
+249,901 237,888 235,871 251,856 248,842 256,835 276,818 324,778 346,765 333,748 333,729 343,712 352,697 369,688 386,677 400,670 427,664 443,663 462,662 474,672 489,686 500,695 507,725 524,743 523,757 541,763 551,773 561,760 574,757 595,765 602,773 609,783 610,826 592,841 606,844 617,851 656,873 667,902 685,913 694,941 277,941 263,920

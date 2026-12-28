@@ -1,6 +1,6 @@
 {
   "name": "plan-large",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "description": "Soixante fresques pour retrouver 200 séries, 200 films et 200 jeux vidéo, en français.",
   "type": "module",
   "private": true,

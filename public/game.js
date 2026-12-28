@@ -5,6 +5,11 @@
  const {icon}=window, NS='http://www.w3.org/2000/svg';
  const app=$('app'),stage=$('stage'),view=$('viewport'),world=$('world'),picture=$('picture'),shapes=$('shapes'),details=$('details'),panel=$('answer'),modal=$('modal'),body=$('modalBody');
  const offline=!!globalThis.PL_OFFLINE;
+ // The portable edition supplies lazy blob URLs. Only tag network resources.
+ if(!offline)for(const s of scenes){
+  s.src+='?v='+s.rev;
+  s.preview='vignettes/'+s.id+'.webp?v='+s.rev;
+ }
  const KEY='plan-large.progress.v5',coarse=matchMedia('(hover: none), (pointer: coarse)');
  let store=true;
  function pref(k,defaultValue=''){
@@ -319,7 +324,7 @@
   return info(key).items.map((s,i)=>{
    const b=progress.boards[s.id],n=b.done.length,all=n===s.films.length;
    return '<button class="cover'+(s===scene?' current':'')+'" data-act="scene" data-id="'+s.id+'" style="--color:'+s.color+'" '+(scene===s?'aria-current="true"':'')+' aria-label="'+txt(s.name+', '+howMany(n,key)+' sur 10, '+points(E.score(b)))+'">'+
-    '<span class="art-crop"><img loading="lazy" decoding="async" src="'+txt(offline?(s.preview||s.src):'vignettes/'+s.id+'.webp')+'" alt=""><span class="chip">'+(all?icon('check'):'')+n+' / 10</span></span>'+
+    '<span class="art-crop"><img loading="lazy" decoding="async" src="'+txt(s.preview||s.src)+'" alt=""><span class="chip">'+(all?icon('check'):'')+n+' / 10</span></span>'+
     '<span class="cover-foot"><span>'+num(i+1)+'</span>'+txt(s.name)+'</span><span class="style">'+txt(s.style)+'<em>'+points(E.score(b))+'</em></span></button>';
   }).join('');
  }

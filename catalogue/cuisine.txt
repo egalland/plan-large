@@ -1,75 +1,74 @@
-Le banquet des étourdis|Baroque flamand|Le dessert vient de prendre feu. Les convives tendent leur assiette pendant que les cuisines débordent de tous côtés.|#f9b062|55 56 1.68
+Un dessert d’État|Baroque flamand · Huile|À l’instant où la bombe glacée explose, le président se met à couvert derrière sa cuisinière. Ses voisins se resservent.|#ffba63|52 47 1.65
 
-soucoupe|La Soupe aux choux|La soupe au chou;La soupe aux choux 1981;Soupe aux choux;La soupe aux choux de Jean Girault;La soupe aux choux avec Louis de Funès;La soupe aux choux de Louis de Funès;La soupe aux choux de René Fallet;The Cabbage Soup;Cabbage Soup;La Denrée;LSAC|447|319
-Le paysan à la marmite et la soucoupe dans le ciel
+soucoupe|La Soupe aux choux|La soupe au chou;La soupe aux choux 1981;Soupe aux choux;La soupe aux choux de Jean Girault;La soupe aux choux avec Louis de Funès;La soupe aux choux de Louis de Funès;La soupe aux choux de René Fallet;The Cabbage Soup;Cabbage Soup;La Denrée;LSAC|364|275
+Le paysan au béret et sa soupe qui s’envole
 Deux vieux voisins du Bourbonnais reçoivent la visite de la Denrée.
 La soupe du Glaude plaît tant au visiteur qu’il en rapporte sur sa planète.
 Le Gendarme et les Extra-Terrestres|Le Corniaud|Le Gendarme de Saint-Tropez
-110,56 126,46 137,44 145,37 178,37 186,44 203,49 211,60 196,68 174,73 236,156 271,211 259,226 145,207 150,140 155,73 128,71 114,65
-292,249 301,225 325,199 343,194 379,196 378,219 392,244 409,256 390,265 405,293 416,263 443,240 450,210 425,197 413,168 382,165 391,135 430,112 438,99 404,61 436,73 450,69 487,91 495,143 516,137 540,138 555,165 526,194 505,188 509,229 544,235 573,265 577,296 600,322 604,365 584,394 542,391 505,403 459,412 420,427 395,408 365,394 311,386 304,338 313,287 290,282
-353,84 371,88 389,75 406,80 416,90 392,94 378,102 364,98
-461,61 464,43 484,37 506,49 517,69 490,85 492,62 479,51
+51,260 55,246 73,229 58,224 55,206 71,181 100,156 122,155 129,176 143,186 139,191 154,216 151,231 163,251 192,206 196,210 191,222 215,207 219,211 208,220 230,214 230,220 211,226 230,225 228,231 209,234 221,240 216,245 189,249 179,263 189,277 176,309 190,340 186,359 155,341 110,333 99,297 74,267
+94,78 108,65 127,40 151,32 171,31 196,40 224,44 239,56 236,62 216,77 189,90 224,162 247,162 240,181 229,187 201,186 181,166 189,163 159,95 133,99 106,94 94,87
+191,360 221,343 224,320 247,281 257,260 275,254 286,230 277,221 287,205 306,191 324,185 329,193 319,213 292,232 266,278 246,329 286,341 287,306 315,256 350,218 381,203 397,196 391,182 411,169 437,163 452,171 463,191 451,209 423,227 443,254 451,285 443,321 380,340 366,379 313,422 277,413 237,385 198,371
 
-hachoir|Delicatessen|Delicatessen 1991;Delicatessen de Jeunet;Delicatessen de Jean-Pierre Jeunet;Delicatessen Jeunet et Caro;Delicatessen de Jeunet et Caro;Delicatessen de Caro et Jeunet;Déli catessen;Delikatessen|729|189
-Le boucher et le clown caché dans les tuyaux
+hachoir|Delicatessen|Delicatessen 1991;Delicatessen de Jeunet;Delicatessen de Jean-Pierre Jeunet;Delicatessen Jeunet et Caro;Delicatessen de Jeunet et Caro;Delicatessen de Caro et Jeunet;Déli catessen;Delikatessen|1304|198
+Le boucher au couperet et le clown entre les tuyaux
 Un ancien clown trouve un emploi chez un boucher qui manque de viande.
 Dans l’immeuble de Jeunet et Caro, le nouvel employé risque de finir au menu.
 La Cité des enfants perdus|Le Boucher|Sweeney Todd
-545,214 552,180 566,166 553,133 569,116 578,111 582,85 593,61 614,51 634,48 651,85 615,91 608,109 632,100 663,109 671,126 650,161 645,180 657,172 672,151 703,139 692,114 685,92 708,68 729,64 747,73 762,99 756,128 794,145 818,178 845,165 859,194 808,221 795,231 789,221 776,250 776,268 765,336 760,373 707,370 657,359 666,321 668,294 684,254 660,228 649,200 648,241 627,260 609,235 607,264 581,264 578,224 562,233
+1189,220 1208,181 1225,146 1248,123 1289,109 1345,110 1341,98 1353,84 1376,78 1397,85 1419,114 1406,118 1408,143 1426,158 1443,157 1455,166 1480,125 1504,148 1468,179 1460,173 1455,185 1400,206 1387,203 1367,224 1355,271 1342,352 1322,341 1314,307 1297,282 1260,275 1234,279 1230,249 1215,238 1199,233
+1393,0 1422,0 1428,48 1457,61 1452,0 1496,0 1500,45 1583,0 1612,0 1607,63 1619,211 1571,213 1517,231 1507,204 1505,180 1519,161 1511,144 1502,119 1482,120 1476,125 1451,149 1453,83 1412,75 1393,51
 
-bombe|Le Grand Restaurant|Grand restaurant;Le grand resto;Le grand restaurant 1966;Le grand restaurant de Jacques Besnard;Le grand restaurant de Louis de Funès;Le grand restaurant avec Louis de Funès;Le grand restaurant Louis de Funès;The Restaurant;The Big Restaurant;The Grand Restaurant|904|375
-Le serveur qui porte une pièce montée en flammes
+bombe|Le Grand Restaurant|Grand restaurant;Le grand resto;Le grand restaurant 1966;Le grand restaurant de Jacques Besnard;Le grand restaurant de Louis de Funès;Le grand restaurant avec Louis de Funès;Le grand restaurant Louis de Funès;The Restaurant;The Big Restaurant;The Grand Restaurant|888|274
+Le maître d’hôtel sous la bombe glacée en feu
 Chez monsieur Septime, un chef d’État disparaît au dessert.
-La pyramide en feu évoque la bombe glacée flambée qui explose sous le nez du président.
+Chez Septime, le dessert flambé explose sous le nez du président.
 L’Aile ou la Cuisse|Le Tatoué|Oscar
-749,525 776,489 805,468 845,467 864,451 869,419 838,400 824,371 837,343 816,346 793,332 797,301 819,275 842,271 859,276 871,290 883,300 897,293 902,273 916,249 923,216 930,192 941,176 915,165 915,142 946,112 945,85 962,94 979,74 962,47 985,8 995,0 1000,0 990,32 1010,56 1029,65 1057,30 1088,33 1108,60 1079,49 1059,72 1070,98 1039,123 1037,99 1003,146 1006,179 1018,202 1018,222 1035,267 1034,277 1055,281 1054,293 1016,306 983,337 973,381 1002,434 1028,451 1059,480 1062,513 1046,508 1043,481 987,472 944,488 952,504 978,519 947,544 900,609 918,628 897,635 865,625 871,608 926,531 928,507 901,513 876,548 839,595 813,606 835,569 802,519 782,521 759,542
+809,443 814,417 827,386 815,391 804,376 814,367 829,363 857,311 809,273 802,253 782,238 780,219 793,203 808,201 822,211 832,231 864,226 873,231 884,211 857,208 840,198 846,178 863,154 853,139 890,123 878,101 843,87 822,93 843,79 877,85 897,95 908,97 889,45 899,28 896,5 918,29 918,66 934,94 956,63 988,41 1037,35 1021,59 991,66 959,106 985,134 997,182 999,200 973,207 907,211 892,222 903,231 898,243 930,273 976,235 1016,190 1020,168 1028,177 1037,163 1040,165 1035,176 1049,168 1053,173 1039,183 1052,188 1045,191 1032,191 1020,206 977,265 952,286 943,299 902,316 885,366 860,400 832,444
 
-convives|La Grande Bouffe|La grande bouffe 1973;Grande bouffe;La grande bouffe de Marco Ferreri;La grande bouffe de Ferreri;La grande bouffe avec Philippe Noiret;La grande abbuffata;La Grande Bouffe Marco Ferreri;The Grande Bouffe;The Big Feast;La grande bouffe avec Michel Piccoli|1319|200
-Les quatre hommes qui ne cessent de manger
+convives|La Grande Bouffe|La grande bouffe 1973;Grande bouffe;La grande bouffe de Marco Ferreri;La grande bouffe de Ferreri;La grande bouffe avec Philippe Noiret;La grande abbuffata;La Grande Bouffe Marco Ferreri;The Grande Bouffe;The Big Feast;La grande bouffe avec Michel Piccoli|974|365
+Les quatre gloutons qui continuent de manger
 Quatre amis s’enferment dans une villa pour un dernier week-end de démesure.
-Dans le film de Marco Ferreri, ils ont décidé de manger jusqu’à en mourir.
+Le dessert explose dans leur dos. Les quatre amis de Marco Ferreri comptent bien aller au bout de leur projet et manger jusqu’à en mourir.
 Le Sens de la fête|Les Saveurs du palais|Le Festin de Babette
-1026,220 1025,200 1055,166 1097,150 1105,127 1123,116 1146,117 1161,143 1157,158 1177,161 1195,189 1212,188 1205,175 1228,149 1247,153 1266,137 1281,133 1301,139 1313,160 1334,183 1348,188 1346,158 1388,124 1416,119 1437,142 1458,112 1482,108 1506,125 1509,157 1533,168 1547,155 1568,150 1577,124 1597,113 1626,123 1642,143 1672,154 1672,242 1606,254 1523,244 1481,244 1403,243 1355,251 1264,248 1249,203 1239,189 1207,193 1175,218 1183,242 1126,247 1082,248 1041,239
+813,485 823,456 849,448 854,412 871,402 895,387 889,360 905,336 922,311 946,305 960,311 965,282 979,268 1000,263 1023,267 1034,278 1047,302 1079,289 1108,257 1123,252 1147,259 1163,238 1188,236 1213,241 1230,262 1219,289 1208,299 1220,310 1244,285 1265,279 1293,285 1314,309 1321,348 1346,354 1367,375 1357,393 1395,419 1389,457 1334,459 1318,490 1265,477 1265,461 1277,425 1251,425 1212,460 1188,480 1201,428 1195,404 1161,411 1130,451 1110,518 1051,562 925,548 906,501 837,504
 
-chou|Les Saveurs du palais|Saveurs du palais;Les saveurs du palais 2012;Les saveurs du palais avec Catherine Frot;Les saveurs du palais de Christian Vincent;Haute Cuisine;Haute cuisine 2012;La cuisine de l'Élysée;La cuisinière du président;La cuisinière de l'Élysée;Les saveurs du palais de l'Élysée|1338|364
-La cuisinière qui présente un chou au saumon au président
+chou|Les Saveurs du palais|Saveurs du palais;Les saveurs du palais 2012;Les saveurs du palais avec Catherine Frot;Les saveurs du palais de Christian Vincent;Haute Cuisine;Haute cuisine 2012;La cuisine de l'Élysée;La cuisinière du président;La cuisinière de l'Élysée;Les saveurs du palais de l'Élysée|653|448
+Le chef de l’État et le chou au saumon de sa cuisinière
 Une cuisinière du Périgord se retrouve aux fourneaux de l’Élysée.
-Le chou farci au saumon fait partie des plats qu’Hortense prépare pour le président.
+Le président se met à l’abri derrière sa cuisinière. Le chou farci au saumon est l’un des plats qu’Hortense lui prépare à l’Élysée.
 Délicieux|Le Grand Restaurant|Les Recettes du bonheur
-1151,488 1172,424 1164,406 1150,347 1158,319 1180,301 1207,289 1187,276 1187,253 1177,218 1191,207 1214,194 1236,193 1247,215 1247,235 1259,249 1256,278 1242,284 1243,306 1257,318 1280,296 1308,291 1340,303 1366,328 1380,351 1388,374 1390,401 1399,387 1395,338 1387,309 1380,277 1390,260 1414,247 1445,246 1467,264 1468,294 1512,286 1537,293 1583,323 1619,374 1590,386 1580,408 1542,429 1512,402 1485,393 1444,399 1402,410 1350,420 1277,419 1290,469 1242,506 1236,479 1213,461 1191,482 1172,555 1157,560 1161,486
+319,454 328,418 370,391 382,340 449,320 455,296 480,278 515,275 543,282 557,312 572,299 604,298 632,302 656,317 662,343 657,359 675,385 701,374 741,386 766,406 789,432 793,446 813,458 811,491 834,546 835,569 802,588 766,601 688,609 573,616 549,606 554,543 543,501 514,483 475,480 437,451 403,454 392,464 361,479 354,513 345,526 332,492
 
-tortue|Le Festin de Babette|Festin de Babette;Le festin de Babeth;Le festin de Babette 1987;Le festin de Babette de Gabriel Axel;Babette's Feast;Babette s Feast;Babettes Gæstebud;Babettes Gaestebud;Babette;Le repas de Babette|329|430
-La cuisinière qui plonge une tortue dans la marmite
+tortue|Le Festin de Babette|Festin de Babette;Le festin de Babeth;Le festin de Babette 1987;Le festin de Babette de Gabriel Axel;Babette's Feast;Babette s Feast;Babettes Gæstebud;Babettes Gaestebud;Babette;Le repas de Babette|182|486
+La tortue qui s’échappe de la marmite
 Une Française réfugiée au Danemark consacre ses gains de loterie à un dîner.
 La soupe à la tortue ouvre le repas offert aux habitants du village.
 Vatel|Le Goût des autres|Les Délices de Tokyo
-0,405 30,388 20,369 5,369 17,339 11,315 48,281 32,262 63,229 99,215 128,218 136,231 151,241 155,267 179,276 198,296 215,295 236,322 258,354 276,368 278,380 296,380 325,397 368,399 393,409 416,430 435,449 467,449 494,451 512,477 516,515 506,536 491,537 492,581 424,590 382,609 367,617 343,596 307,584 282,572 263,556 227,537 217,490 195,465 157,448 89,459 53,476 0,492
+0,281 15,267 33,264 60,266 85,281 99,309 108,343 116,354 131,343 174,353 193,373 221,380 252,396 272,416 299,454 302,480 317,488 326,504 314,525 336,527 347,553 344,577 293,585 256,586 235,599 192,618 161,632 136,670 116,696 54,711 55,680 0,652
 
-machine|L’Aile ou la Cuisse|L'aile ou la cuisse 1976;Aile ou cuisse;L'aile et la cuisse;L'aile ou la cuisse de Claude Zidi;L'aile ou la cuisse de Louis de Funès;L'aile ou la cuisse avec Louis de Funès;L'aile ou la cuisse avec Coluche;The Wing or the Thigh;The Wing and the Thigh;The Wing or Thigh;Wing or Thigh;LAOLC|1445|463
-Le critique aux lunettes rondes et les poulets à la chaîne
+machine|L’Aile ou la Cuisse|L'aile ou la cuisse 1976;Aile ou cuisse;L'aile et la cuisse;L'aile ou la cuisse de Claude Zidi;L'aile ou la cuisse de Louis de Funès;L'aile ou la cuisse avec Louis de Funès;L'aile ou la cuisse avec Coluche;The Wing or the Thigh;The Wing and the Thigh;The Wing or Thigh;Wing or Thigh;LAOLC|1475|388
+Le critique au guide rouge et les poulets sous cloche
 Le directeur d’un guide gastronomique doit affronter l’industriel Tricatel.
-La chaîne de production sort des poulets identiques sous les yeux du critique Duchemin.
+Le guide rouge de Charles Duchemin et les volailles identiques qui sortent de la machine opposent le critique aux usines Tricatel.
 La Zizanie|Le Petit Baigneur|Le Grand Restaurant
-1242,536 1256,505 1298,471 1327,449 1360,434 1392,438 1406,417 1450,401 1484,397 1523,418 1538,446 1524,473 1513,502 1546,480 1558,438 1587,420 1588,391 1625,378 1615,326 1661,311 1672,315 1672,738 1642,728 1590,704 1511,708 1464,692 1409,697 1395,712 1370,695 1347,688 1309,670 1298,650 1280,637 1271,610 1301,587 1327,565 1335,552 1328,541 1297,552 1242,571
+1280,569 1334,549 1356,543 1372,518 1439,501 1392,504 1392,461 1398,413 1360,393 1384,365 1417,345 1418,319 1426,298 1454,278 1486,277 1501,291 1491,273 1499,252 1514,234 1534,228 1584,216 1622,214 1628,263 1671,263 1671,548 1619,591 1610,676 1553,700 1503,681 1494,648 1401,620 1349,611 1284,595
 
-cacao|Le Chocolat|Chocolat;Chocolat 2000;Le chocolat 2000;Chocolat de Lasse Hallström;Le chocolat de Lasse Hallström;Le chocolat avec Juliette Binoche;Chocolat avec Johnny Depp;Chocolat avec Juliette Binoche;Chocolat 2001;Le chocolat 2001;Chocolat Binoche;Chocolat Johnny Depp|183|711
-La femme en rouge qui fait tournoyer le chocolat
+cacao|Le Chocolat|Chocolat;Chocolat 2000;Le chocolat 2000;Chocolat de Lasse Hallström;Le chocolat de Lasse Hallström;Le chocolat avec Juliette Binoche;Chocolat avec Johnny Depp;Chocolat avec Juliette Binoche;Chocolat 2001;Le chocolat 2001;Chocolat Binoche;Chocolat Johnny Depp|359|745
+La confiseuse en rouge qui fait couler un ruban de cacao
 Vianne ouvre sa boutique dans un village français en plein carême.
-La chocolatière devine la gourmandise préférée de chacun de ses clients.
+À la tête de sa boutique, Vianne devine la gourmandise préférée de ses clients. Ici, son voisin vient d’y découvrir un ticket d’or.
 Les Émotifs anonymes|Les Délices de Tokyo|Charlie et la Chocolaterie
-0,495 31,487 61,478 89,461 129,454 163,451 196,470 212,491 219,512 230,553 260,562 289,579 332,596 354,610 369,625 417,598 464,587 502,590 535,606 554,626 575,671 591,718 591,746 568,778 602,785 626,798 645,818 651,838 637,869 620,885 601,941 0,941 0,650 22,631 70,610 37,602 14,584 0,570
-385,753 406,725 420,686 448,666 478,667 494,684 502,711 479,715 453,730 491,719 495,735 447,765 403,765
+114,810 168,779 144,772 142,726 123,705 144,667 164,637 197,624 214,609 276,590 324,581 355,588 365,607 363,564 350,538 371,514 397,505 375,487 387,468 411,456 441,455 460,476 475,484 511,488 536,505 550,549 537,576 518,604 519,617 546,618 600,648 635,652 649,674 651,710 641,722 657,743 663,814 660,879 652,856 644,760 631,752 603,780 565,784 573,815 617,828 637,853 629,891 581,940 239,940 228,887 211,857 160,838
 
-ticket|Charlie et la Chocolaterie|Charlie et la chocolaterie 2005;Charlie et la chocolaterie 1971;Charlie et la chocolaterie de Tim Burton;Charlie et la chocolaterie avec Johnny Depp;Charlie et la chocolaterie de Roald Dahl;Charlie and the Chocolate Factory;Charlie and the Chocolate Factory 2005;Willy Wonka and the Chocolate Factory;Willy Wonka & the Chocolate Factory;Charlie;Charlie et Willy Wonka;Willy Wonka;Charlie and Chocolate Factory;Charlie la chocolaterie;La chocolaterie;Charlie et la fabrique de chocolat;CELC;CATCF;WWATCF|780|733
-Le garçon qui découvre un ticket d’or dans sa tablette
+ticket|Charlie et la Chocolaterie|Charlie et la chocolaterie 2005;Charlie et la chocolaterie 1971;Charlie et la chocolaterie de Tim Burton;Charlie et la chocolaterie avec Johnny Depp;Charlie et la chocolaterie de Roald Dahl;Charlie and the Chocolate Factory;Charlie and the Chocolate Factory 2005;Willy Wonka and the Chocolate Factory;Willy Wonka & the Chocolate Factory;Charlie;Charlie et Willy Wonka;Willy Wonka;Charlie and Chocolate Factory;Charlie la chocolaterie;La chocolaterie;Charlie et la fabrique de chocolat;CELC;CATCF;WWATCF|844|739
+Le garçon qui découvre un billet d’or dans le chocolat
 Cinq enfants remportent une visite de l’usine de Willy Wonka.
 La tablette de Charlie cache le dernier des cinq tickets d’or.
 Wonka|Matilda|Le Bon Gros Géant
-605,941 619,893 642,873 654,836 648,815 679,781 719,769 687,752 669,728 676,692 692,673 704,644 733,628 780,620 813,629 839,656 832,684 822,714 818,751 851,755 888,770 879,732 874,712 851,720 841,683 906,656 919,694 911,697 922,714 915,762 930,793 949,817 955,859 959,873 945,886 921,884 914,941
+661,788 696,793 677,704 754,687 773,770 810,770 806,728 809,692 790,672 781,640 796,616 827,593 871,583 902,588 936,605 966,644 969,674 957,698 927,730 935,741 971,755 988,777 1003,816 1009,897 1004,919 937,923 902,932 855,934 817,913 763,913 734,917 678,901 659,889 663,868 665,849 669,823 683,814
 
-anneau|Peau d’âne|Peau d'ane 1970;Peau d'âne de Jacques Demy;Peau d'âne de Demy;Peau d'âne avec Catherine Deneuve;Peau d'âne de Perrault;Peau d'âne de Charles Perrault;Peau d'âne 1971;Peau d'âne Deneuve;Peau d'âne et le cake d'amour;Donkey Skin;Donkeyskin;Cake d'amour;Le cake d'amour|1235|728
-La jeune femme en peau de bête qui glisse un anneau dans un gâteau
+anneau|Peau d’âne|Peau d'ane 1970;Peau d'âne de Jacques Demy;Peau d'âne de Demy;Peau d'âne avec Catherine Deneuve;Peau d'âne de Perrault;Peau d'âne de Charles Perrault;Peau d'âne 1971;Peau d'âne Deneuve;Peau d'âne et le cake d'amour;Donkey Skin;Donkeyskin;Cake d'amour;Le cake d'amour|1170|692
+Le capuchon aux longues oreilles et la bague qui tombe dans le cake
 Une princesse en fuite prépare un cake d’amour pour un prince.
 Le prince épousera celle dont le doigt entrera dans la bague trouvée dans le gâteau.
 Cendrillon|La Belle et la Bête|Il était une fois
-963,941 966,898 961,864 961,837 945,806 951,783 969,754 947,761 964,734 992,707 1039,673 1074,665 1071,627 1088,602 1125,577 1178,560 1186,522 1201,484 1214,464 1226,478 1239,502 1238,575 1273,563 1325,547 1323,561 1298,586 1265,611 1284,661 1322,681 1354,693 1380,724 1401,735 1408,747 1448,765 1459,785 1501,793 1539,811 1553,833 1552,867 1516,866 1453,895 1417,922 1339,933 1188,919 1130,904 1118,885 1080,898 1063,916 1022,920
+985,762 1007,697 1048,611 1034,591 1040,569 1082,544 1118,520 1133,462 1165,418 1190,411 1196,433 1182,486 1193,485 1252,431 1272,428 1244,488 1227,513 1262,516 1280,534 1285,557 1267,600 1304,612 1346,620 1421,642 1474,659 1503,685 1516,718 1509,737 1512,798 1494,866 1476,881 1494,911 1442,940 1121,940 1078,923 1021,918 1012,874 1006,812

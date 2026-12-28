@@ -1,89 +1,101 @@
-La nuit en plein jour|Théâtre de papier découpé|Le soleil disparaît et les ombres passent la crête. Les voyageurs ont le temps d’une éclipse pour gagner l’autre rive.|#efb646|54 45 1.75
+Le pont des brumes|Théâtre d’ombres en papier découpé|Le pont cède sous la caravane. D’une rive à l’autre, les voyageurs se tiennent par la main et une fileuse tente de raccommoder les cordes.|#61ded2|50 50 1.65
 
-forge|Le Seigneur des anneaux : Les Anneaux de pouvoir|Les Anneaux de pouvoir;Les anneaux du pouvoir;Anneaux de pouvoir;Le Seigneur des anneaux;Seigneur des anneaux;Le Seigneur des Anneaux les anneaux du pouvoir;Le seigneur des anneaux la série;Le seigneur des anneaux série Amazon;Le Seigneur des Anneaux les anneaux de pouvoirs;LSDA;SDA;SDALADP;LADP;LOTR;LOTR ROP;LOTR TROP;ROP;TROP;Lord of the Rings;The Lord of the Rings;The Lord of the Rings The Rings of Power;Lord of the Rings Rings of Power;The Rings of Power;Rings of Power;Les Anneaux de pouvoir 2022|244|135
-La chaîne d’anneaux qui s’élève de la forge
+forge|Le Seigneur des anneaux : Les Anneaux de pouvoir|Les Anneaux de pouvoir;Les anneaux du pouvoir;Anneaux de pouvoir;Le Seigneur des anneaux;Seigneur des anneaux;Le Seigneur des Anneaux les anneaux du pouvoir;Le seigneur des anneaux la série;Le seigneur des anneaux série Amazon;Le Seigneur des Anneaux les anneaux de pouvoirs;LSDA;SDA;SDALADP;LADP;LOTR;LOTR ROP;LOTR TROP;ROP;TROP;Lord of the Rings;The Lord of the Rings;The Lord of the Rings The Rings of Power;Lord of the Rings Rings of Power;The Rings of Power;Rings of Power;Les Anneaux de pouvoir 2022|217|117
+La forge et la volée d’anneaux précieux
 Au Deuxième Âge, un mystérieux Annatar s’invite chez le forgeron Celebrimbor.
-Les sept anneaux destinés aux seigneurs nains sortent des forges d’Eregion.
+Les joyaux quittent la forge comme les premiers anneaux façonnés par les elfes d’Eregion.
 La Roue du temps|House of the Dragon|Les Chroniques de Shannara
-43,176 66,141 91,123 74,110 86,102 75,85 113,99 133,90 147,107 137,128 144,134 170,120 175,94 163,82 170,60 198,72 194,88 183,85 178,124 163,149 168,168 131,175 120,199 132,231 91,224 62,216 55,193
-155,202 169,202 164,172 182,193 193,149 215,128 199,93 199,45 217,30 208,66 233,88 235,49 249,29 254,6 286,2 308,22 282,40 300,64 310,104 294,133 278,172 261,203 292,207 267,226 266,251 169,246
-273,193 298,170 309,181 302,195 328,208 338,165 305,146 304,126 325,110 361,125 352,147 385,153 399,179 397,196 409,202 422,257 373,247 350,250 352,223 325,230 308,205
+50,149 75,108 61,111 67,95 51,92 82,79 58,86 84,66 107,64 98,54 126,57 142,62 136,82 131,87 121,83 118,92 143,110 157,121 155,130 181,133 169,150 179,178 165,180 142,179 135,190 128,183 122,148 108,127 103,162 77,155
+180,176 192,133 200,105 181,92 202,74 214,74 219,67 230,63 234,78 220,83 218,78 211,82 201,93 214,95 231,85 245,82 260,95 245,112 236,113 256,126 267,149 290,116 315,97 290,130 334,101 310,120 331,122 281,152 303,150 273,160 310,169 300,182 285,201 271,220 255,215 242,184 229,162 228,154 247,159 258,164 242,145 221,137 220,165 229,188 225,200 205,185
+325,152 321,141 328,128 342,122 347,115 369,121 374,138 369,154 355,162 337,160
+329,142 336,138 355,143 365,153 351,156 338,151
+402,166 410,154 422,145 434,150 443,159 441,177 430,183 411,180
+409,169 416,163 437,173 431,178 414,175
+462,188 466,177 485,168 495,174 498,189 490,198 475,197
+516,200 520,191 533,188 544,200 542,211 529,212 520,208
 
-eclipse|Shadow and Bone : La Saga Grisha|Shadow and Bone;Shadow & Bone;Shadow Bone;La saga Grisha;Grisha;Grishaverse;Shadow and Bone Grisha;Shadow and Bone Netflix;Shadow and Bone la saga des Grishas;Shadow and Bone 2021;Ombre et os;S&B;SAB|794|174
-La femme qui oppose un rayon de soleil aux ombres ailées
+eclipse|Shadow and Bone : La Saga Grisha|Shadow and Bone;Shadow & Bone;Shadow Bone;La saga Grisha;Grisha;Grishaverse;Shadow and Bone Grisha;Shadow and Bone Netflix;Shadow and Bone la saga des Grishas;Shadow and Bone 2021;Ombre et os;S&B;SAB|1008|129
+La femme en blanc qui repousse la nuée à contre-jour
 Alina Starkov serait capable de détruire le Fold qui coupe la Ravka en deux.
-L’Invocatrice de lumière tient les volcras à distance.
+La lumière d’Alina Starkov perce les ténèbres du Fold et fait reculer les volcras.
 La Roue du temps|The Witcher|Carnival Row
-567,121 590,102 622,102 658,112 627,82 693,104 657,62 733,96 697,44 756,97 763,144 807,118 821,123 823,144 812,149 835,151 849,144 923,92 896,126 958,110 912,140 978,159 895,158 928,200 872,174 870,212 853,163 831,182 848,227 820,231 727,243 681,254 652,235 624,235 611,201 634,184 720,173 678,159 657,155 611,176 622,146 574,153 615,129
-980,35 1010,12 1061,0 1107,0 1082,29 1114,26 1141,5 1135,41 1201,18 1229,0 1260,0 1181,88 1155,103 1243,100 1205,149 1221,158 1188,162 1143,211 1096,221 1122,177 1096,143 1063,147 1052,193 1036,163 1008,159 984,183 1009,134 999,109 1016,100 1063,120 1096,134 1104,94 1077,80 1052,91 1046,53 999,53 1041,41 1017,28
+337,13 394,13 403,43 437,31 415,20 447,18 468,26 476,49 465,42 446,49 478,68 494,46 509,35 502,15 539,22 535,7 545,8 542,35 555,42 573,34 579,20 557,17 586,8 628,10 669,24 639,24 672,54 692,42 691,30 704,37 695,68 679,81 713,76 700,59 742,61 765,52 759,70 717,90 784,85 792,97 816,83 825,100 805,120 783,116 799,130 771,128 728,152 703,141 700,169 708,178 693,173 680,183 663,206 658,186 634,205 601,205 615,179 620,165 572,183 579,205 556,192 526,181 510,175 490,162 501,135 518,117 497,120 486,134 482,102 472,115 441,101 400,134 413,107 391,97 415,87 376,86 347,110 376,70 391,57 372,57 346,66 361,48
+655,0 706,0 849,77 747,0 778,0 850,69 790,0 819,0 870,99 902,99 930,105 972,101 975,95 943,95 928,85 897,84 914,77 949,78 981,82 996,73 1004,70 1019,77 1022,103 1048,103 1044,115 1090,122 1116,121 1131,79 1128,114 1194,40 1146,103 1160,97 1140,120 1158,116 1140,132 1168,150 1136,139 1140,176 1126,143 1121,191 1116,134 1107,136 1083,173 1058,151 1034,146 1074,218 1063,219 1083,249 1078,267 1065,255 1039,286 997,271 947,297 927,289 963,244 900,272 850,228 825,226 841,213 925,210 977,169 935,198 841,180 811,185 789,170 833,161 922,167 919,154 887,159 903,145 947,147 977,123 927,130 883,142 880,112 860,105 811,161 839,121 786,149 820,114 849,107 850,96 812,70
+966,68 960,42 971,18 990,5 1012,3 1038,11 1055,33 1059,61 1043,84 1027,92 1024,73 1000,64 977,79
+1163,94 1192,65 1220,49 1234,56 1201,72 1256,79 1279,72 1285,94 1256,90 1280,111 1249,130 1264,134 1230,164 1254,180 1236,180 1210,167 1189,165 1193,147 1162,134 1162,120 1181,125 1164,98 1186,107
 
-feuille|Les Chroniques de Shannara|The Shannara Chronicles;Shannara Chronicles;Shannara;Les chroniques Shannara;Chroniques de Shannara;Les Chroniques de Shanara;Les chroniques de Shannara 2016;Les Chroniques de Shannara MTV;TSC;Shannara la série|1508|113
-Le dernier feuillage de l’arbre et le démon entre les racines
+feuille|Les Chroniques de Shannara|The Shannara Chronicles;Shannara Chronicles;Shannara;Les chroniques Shannara;Chroniques de Shannara;Les Chroniques de Shanara;Les chroniques de Shannara 2016;Les Chroniques de Shannara MTV;TSC;Shannara la série|1589|223
+L’arbre blanc, la feuille écarlate et le démon dans le tronc
 À chaque feuille perdue par l’Ellcrys, un démon s’échappe.
-La princesse elfe Amberle doit porter une graine jusqu’au Feu de sang.
+Chaque feuille que perd l’Ellcrys libère un démon du royaume interdit.
 The Witcher|Legend of the Seeker|La Roue du temps
-1204,279 1222,244 1244,220 1227,223 1257,195 1235,182 1273,147 1296,135 1314,122 1335,142 1314,154 1323,169 1353,135 1376,119 1353,151 1327,181 1312,201 1334,202 1354,178 1358,214 1332,211 1318,252
-1243,24 1323,0 1371,0 1422,37 1408,0 1459,0 1500,56 1484,0 1518,0 1544,45 1566,0 1615,0 1577,45 1665,1 1668,24 1612,51 1672,87 1672,109 1619,75 1585,82 1599,119 1672,158 1672,212 1639,184 1644,216 1556,228 1511,217 1508,189 1557,147 1517,139 1494,164 1484,221 1453,215 1404,235 1340,246 1370,200 1428,163 1470,129 1496,82 1457,51 1442,95 1437,71 1397,62 1365,115 1352,102 1365,57 1301,88 1336,47 1255,60 1319,34
-1399,125 1420,92 1432,90 1426,124 1409,130
+1321,37 1371,32 1374,17 1350,8 1375,4 1399,26 1392,0 1422,0 1443,27 1466,18 1454,0 1495,0 1510,36 1540,43 1537,0 1573,0 1577,43 1619,0 1641,0 1631,43 1672,1 1672,515 1647,546 1583,519 1558,513 1561,495 1547,477 1541,463 1583,453 1580,430 1568,393 1554,358 1515,373 1476,377 1492,351 1490,322 1447,353 1458,335 1475,316 1510,276 1495,269 1468,266 1451,288 1461,260 1479,251 1515,254 1498,209 1492,154 1474,159 1449,178 1420,174 1377,215 1325,212 1292,246 1314,218 1281,220 1314,200 1354,201 1396,165 1445,139 1485,124 1514,141 1490,99 1447,86 1402,112 1379,150 1358,167 1330,153 1300,174 1308,151 1327,135 1354,155 1398,111 1364,102 1344,113 1343,94 1315,113 1291,121 1285,109 1309,102 1304,84 1279,66 1308,65 1303,49 1333,56 1344,74 1399,54 1432,60 1420,41 1387,43 1358,62 1354,48
+1357,273 1366,253 1358,244 1373,242 1364,232 1388,233 1399,225 1394,241 1397,253 1386,258 1389,273 1377,265
 
-pomme|Once Upon a Time|Once Upon A Time il était une fois;Il était une fois;Once Upon a Time 2011;Once Upon a Time la série;Once Upon A Time ABC;OUAT;Storybrooke;Once upon a time avec Emma Swan|173|396
-La voiture jaune qui sort du livre près d’une pomme rouge
+pomme|Once Upon a Time|Once Upon A Time il était une fois;Il était une fois;Once Upon a Time 2011;Once Upon a Time la série;Once Upon A Time ABC;OUAT;Storybrooke;Once upon a time avec Emma Swan|349|253
+La petite auto jaune qui sort du conte et la pomme rouge
 À Storybrooke, une malédiction a effacé les souvenirs des héros de contes.
-La Coccinelle jaune d’Emma côtoie la pomme de Blanche-Neige.
+La Coccinelle d’Emma et la pomme empoisonnée relient Storybrooke au monde des contes.
 Grimm|La Belle et la Bête|Les Magiciens
-21,448 23,244 45,251 53,231 74,239 94,231 152,250 201,288 255,267 329,261 351,271 361,285 361,404 379,419 367,423 352,411 348,440 363,480 326,484 295,479 252,491 191,477 173,471 155,463 111,466 84,455 49,460
-409,474 413,456 432,453 425,430 439,447 459,440 475,461 454,449 443,461 448,477 439,494 418,490
+0,152 43,155 86,160 120,176 132,197 154,182 183,181 208,190 233,214 259,219 272,226 298,199 321,190 363,191 401,208 415,227 417,256 428,279 435,299 430,312 420,315 423,323 409,323 399,334 384,328 373,307 356,302 346,315 333,315 320,297 320,283 284,261 269,273 255,267 249,255 232,237 214,246 149,327 104,306 74,290 0,286
+425,339 432,324 448,318 456,315 451,302 463,309 473,300 481,298 475,307 467,312 481,316 466,320 476,332 467,352 449,363 431,357
 
-boussole|His Dark Materials : À la croisée des mondes|His Dark Materials;À la croisée des mondes;La croisée des mondes;A la croisee des mondes His Dark Materials;À la croisée des mondes série;La Boussole d'or;Les Royaumes du Nord;His Dark Materials 2019;His Dark Materials HBO;His Dark Materials BBC;HDM;ALCDM;À la croisée des mondes de Philip Pullman|829|361
-La jeune fille à la boussole et l’ours en armure
+boussole|His Dark Materials : À la croisée des mondes|His Dark Materials;À la croisée des mondes;La croisée des mondes;A la croisee des mondes His Dark Materials;À la croisée des mondes série;La Boussole d'or;Les Royaumes du Nord;His Dark Materials 2019;His Dark Materials HBO;His Dark Materials BBC;HDM;ALCDM;À la croisée des mondes de Philip Pullman|593|278
+La voyageuse à la boussole sur l’ours en armure
 Dans le monde de Lyra, l’âme de chacun prend la forme d’un animal.
-L’aléthiomètre révèle la vérité. L’ours en armure rappelle Iorek Byrnison.
+L’aléthiomètre dit la vérité. L’armure de l’ours évoque Iorek Byrnison, allié de Lyra.
 La Roue du temps|Les Chroniques de Shannara|The Witcher
-655,488 675,446 668,446 692,411 678,412 702,384 738,373 707,351 681,357 674,369 682,346 718,320 760,329 740,311 777,306 792,295 818,296 842,277 860,282 847,309 859,333 869,328 864,304 879,285 892,282 891,265 912,259 920,275 910,283 926,296 930,314 918,336 898,345 883,340 865,348 899,349 934,343 962,339 993,355 1022,369 1019,382 1001,395 971,390 941,414 930,444 957,470 976,489 955,490 923,485 901,471 846,492 833,474 842,460 797,462 780,450 796,486 755,480 741,470 726,488
+461,370 479,349 484,322 505,289 540,276 519,270 494,267 512,255 544,258 524,249 500,239 517,236 514,228 527,233 561,246 578,242 571,236 575,220 589,217 595,225 593,239 608,243 615,229 637,224 653,237 659,262 645,275 673,299 688,324 704,330 707,343 732,376 723,383 707,380 702,392 692,389 666,370 656,356 652,371 676,395 684,419 702,431 702,448 690,443 685,451 675,446 668,451 656,438 640,420 629,405 611,404 619,415 614,427 595,424 585,418 578,421 564,404 548,395 532,374 525,357 521,327 503,361 497,382 485,378 479,384
 
-ailes|Carnival Row|Carnival Row 2019;Carnival Row Amazon;Carnival Row Prime Video;Carnival Row série;Carnival Row avec Orlando Bloom;Carnival Row avec Cara Delevingne;Carnival Row la série;Carnival Row 1;Carnaval Row|1296|461
-L’agent de police et la fée aux ailes déchirées
+ailes|Carnival Row|Carnival Row 2019;Carnival Row Amazon;Carnival Row Prime Video;Carnival Row série;Carnival Row avec Orlando Bloom;Carnival Row avec Cara Delevingne;Carnival Row la série;Carnival Row 1;Carnaval Row|435|494
+La fée à l’aile déchirée qui rattrape le policier
 Dans la ville du Burgue, des créatures fantastiques vivent parmi les humains.
-L’inspecteur Philo retrouve Vignette, une fée qu’il a connue pendant la guerre.
+Dans les bas-fonds du Burgue, Vignette et l’inspecteur Philo sont liés par un passé commun.
 Penny Dreadful|Shadow and Bone|Grimm
-1151,517 1178,486 1211,466 1242,444 1267,433 1249,422 1249,390 1257,376 1277,383 1299,409 1289,429 1320,427 1353,405 1367,391 1402,369 1395,368 1367,378 1361,355 1327,317 1377,333 1402,300 1446,278 1442,297 1468,289 1455,318 1488,281 1551,253 1594,253 1542,275 1538,296 1586,297 1546,312 1610,322 1560,336 1550,363 1503,354 1537,396 1480,379 1505,400 1572,414 1596,441 1547,434 1556,450 1535,461 1517,438 1529,481 1482,459 1493,477 1444,439 1406,431 1427,376 1409,379 1368,409 1366,440 1379,461 1372,484 1336,479 1348,443 1357,435 1351,418 1331,445 1308,468 1301,490 1340,497 1344,525 1320,551 1267,552 1204,514 1178,519
+159,370 185,370 227,382 271,403 304,434 351,458 309,420 337,437 376,438 329,422 290,380 257,376 280,368 327,388 342,413 376,434 402,433 375,416 405,424 440,451 459,455 455,442 469,435 489,440 495,446 488,460 508,462 531,478 526,495 514,506 499,499 504,510 527,537 555,563 564,561 574,586 584,585 611,616 620,609 624,589 639,578 653,587 661,607 671,610 656,615 657,627 681,621 706,622 728,604 760,607 786,627 800,656 780,646 750,640 739,670 773,683 753,706 710,686 738,720 749,735 762,729 762,738 750,751 702,706 687,713 712,743 723,770 737,783 729,791 706,779 686,731 665,728 638,746 638,715 610,712 623,691 619,664 595,671 602,645 559,600 569,596 551,576 542,574 545,567 500,539 490,521 474,514 453,534 441,546 475,552 498,566 495,581 503,585 519,645 539,679 508,668 492,646 475,617 466,588 438,575 417,626 399,609 375,647 348,640 310,676 316,654 283,652 326,618 338,588 287,626 299,601 251,609 278,584 340,550 382,531 399,515 340,535 326,551 321,531 300,527 265,553 275,527 251,532 219,529 260,502 216,505 194,485 166,492 188,470 165,471 184,457 252,454 200,430
 
-epees|The Witcher|Witcher;Le Sorceleur;Sorceleur;The Witcher Netflix;The Witcher la série;The Witcher 2019;The Witcher avec Henry Cavill;The Witcher série Netflix;Geralt de Riv;Le sorceleur Netflix;The Witcher Henry Cavill|158|724
-La chasseuse aux deux épées face à la créature des bois
+epees|The Witcher|Witcher;Le Sorceleur;Sorceleur;The Witcher Netflix;The Witcher la série;The Witcher 2019;The Witcher avec Henry Cavill;The Witcher série Netflix;Geralt de Riv;Le sorceleur Netflix;The Witcher Henry Cavill|1474|450
+La chasseuse aux deux épées et le monstre à tête de cerf
 Geralt de Riv gagne sa vie en chassant les monstres du Continent.
-Les deux épées et le crâne de cerf du leshen évoquent un contrat de sorceleur.
+Les deux lames du sorceleur lui seront bien utiles face au leshen des forêts.
 Shadow and Bone|La Roue du temps|Les Anneaux de pouvoir
-0,709 51,690 87,678 106,643 64,650 60,658 27,679 18,628 52,595 103,580 151,588 200,567 224,601 222,628 197,624 187,633 234,652 230,688 245,718 232,747 264,791 310,815 339,839 322,843 360,923 321,908 302,876 250,868 169,886 98,848 32,858 74,780 0,768
-244,675 254,646 285,632 331,644 382,678 400,675 407,648 392,653 379,667 373,646 358,613 344,594 289,611 322,590 258,595 236,572 302,586 269,542 321,574 326,527 346,577 384,584 383,539 361,511 393,532 413,508 404,552 441,526 417,572 471,559 519,540 548,597 523,621 561,645 593,702 581,740 556,779 551,789 476,784 452,813 368,817 354,776 371,727 330,672 301,682 283,704 286,663 256,701 269,656
+1138,498 1161,458 1188,454 1172,438 1158,445 1174,427 1197,410 1181,387 1148,411 1171,370 1205,352 1172,352 1210,327 1260,329 1241,305 1251,306 1268,317 1262,293 1273,279 1274,293 1285,285 1277,308 1296,326 1292,305 1305,328 1311,339 1329,333 1324,320 1314,296 1335,312 1335,281 1345,302 1351,309 1356,295 1365,313 1354,325 1335,342 1347,352 1379,345 1397,356 1398,363 1376,362 1344,370 1349,390 1336,397 1314,368 1304,394 1315,406 1337,411 1369,408 1372,438 1353,429 1329,423 1305,425 1275,411 1247,401 1241,423 1274,431 1304,461 1312,488 1271,463 1253,477 1233,458 1215,486 1210,510 1183,492 1167,507 1159,502
+1374,405 1384,387 1377,378 1390,380 1446,300 1404,385 1412,393 1401,402 1420,405 1430,394 1421,378 1434,363 1455,365 1474,379 1527,379 1551,371 1559,379 1537,386 1565,403 1549,407 1506,394 1471,397 1525,430 1547,417 1577,442 1554,440 1528,452 1484,431 1556,506 1533,514 1505,488 1491,497 1476,468 1462,496 1464,468 1419,453 1417,482 1399,477 1391,506 1373,504 1388,470 1396,439 1446,425 1437,408 1400,415 1385,401
 
-roue|La Roue du temps|The Wheel of Time;Wheel of Time;Roue du temps;La roue du temps Amazon;La Roue du Temps 2021;La Roue du temps de Robert Jordan;WOT;TWOT;LRDT;The Wheel of Time Prime Video;La roue du temps série|706|849
-La fileuse au rouet cerclé d’un serpent
+roue|La Roue du temps|The Wheel of Time;Wheel of Time;Roue du temps;La roue du temps Amazon;La Roue du Temps 2021;La Roue du temps de Robert Jordan;WOT;TWOT;LRDT;The Wheel of Time Prime Video;La roue du temps série|1442|640
+La fileuse et la roue entourée d’un serpent qui se mord la queue
 Moiraine cherche la réincarnation du Dragon parmi les jeunes des Deux-Rivières.
-La Roue tisse la Trame des âges avec les vies humaines pour fils.
+Le serpent sans fin et les fils de la Trame symbolisent le cycle des âges.
 Les Chroniques de Shannara|Le Seigneur des anneaux|The Witcher
-517,887 536,851 576,831 555,788 588,749 617,724 605,692 652,679 677,681 691,709 668,726 692,760 716,729 748,725 777,747 791,713 822,686 868,675 897,695 926,717 933,751 923,792 892,823 905,832 890,849 905,894 858,897 840,890 801,903 734,913 705,927 645,908 583,906 571,891
-840,697 821,711 802,743 811,742 851,748
-865,691 911,719 868,745 854,741
-882,755 916,725 927,761 917,779
-853,773 861,769 890,817 847,829
-882,769 913,790 901,808
+1311,769 1315,747 1323,748 1333,691 1147,662 1112,646 1044,617 1000,607 986,584 1102,628 1209,649 1328,678 1327,657 1146,632 1064,602 1018,587 1012,577 1076,598 1157,623 1325,650 1326,638 1116,604 1097,598 1328,630 1329,619 1191,598 1142,565 1200,595 1329,610 1357,565 1394,534 1411,530 1434,520 1465,530 1466,539 1486,540 1526,572 1545,612 1568,610 1592,604 1603,611 1602,625 1649,638 1672,653 1672,813 1596,815 1522,799 1467,804 1476,790 1423,797 1374,783
+1353,609 1368,586 1395,635 1367,628
+1377,574 1401,556 1424,614 1406,625
+1409,551 1434,554 1431,616 1425,616
+1446,554 1470,561 1444,608
+1485,564 1504,586 1456,618
+1514,598 1523,630 1465,627
+1515,652 1508,679 1477,654
+1509,691 1484,709 1454,667
+1471,715 1445,723 1445,659
+1424,717 1409,707 1426,665
+1398,704 1374,688 1414,660
+1364,675 1356,649 1408,650
 
-elements|Avatar, le dernier maître de l’air|Avatar;Avatar le dernier maitre de l'air;Avatar The Last Airbender;The Last Airbender;Le dernier maître de l'air;Avatar la légende de Aang;Avatar la légende d'Aang;Avatar le dernier maître de l'air 2005;Avatar le dernier maître de l'air 2024;Avatar Netflix;Avatar Nickelodeon;ATLA;A T L A;Avatar TLA;ADLA;Avatar Last Airbender;Avatar le dernier maître de l'air série;Avatar the legend of Aang|1140|653
-La jeune femme qui fait tourner les quatre éléments
+elements|Avatar, le dernier maître de l’air|Avatar;Avatar le dernier maitre de l'air;Avatar The Last Airbender;The Last Airbender;Le dernier maître de l'air;Avatar la légende de Aang;Avatar la légende d'Aang;Avatar le dernier maître de l'air 2005;Avatar le dernier maître de l'air 2024;Avatar Netflix;Avatar Nickelodeon;ATLA;A T L A;Avatar TLA;ADLA;Avatar Last Airbender;Avatar le dernier maître de l'air série;Avatar the legend of Aang|840|868
+La combattante qui réunit eau, terre, feu et air
 Un jeune nomade de l’air sort d’un iceberg après cent ans de sommeil.
-Seul l’Avatar maîtrise à la fois l’eau, la terre, le feu et l’air.
+Les quatre éléments répondent au geste d’une seule personne. C’est le don de l’Avatar.
 La Légende de Korra|Le Prince des dragons|Wakfu
-1030,736 1066,693 1100,672 1121,668 1111,637 1086,647 1077,636 1112,622 1161,591 1142,607 1150,623 1190,607 1202,591 1205,612 1167,630 1156,658 1187,657 1212,641 1231,644 1255,620 1255,599 1216,585 1185,573 1197,569 1180,547 1214,557 1177,534 1179,523 1204,525 1220,536 1240,543 1259,559 1293,583 1297,612 1282,638 1257,653 1277,681 1301,659 1326,637 1313,623 1347,623 1354,648 1378,642 1354,665 1362,681 1346,697 1301,718 1224,729 1187,697 1142,714 1101,704 1061,724
-947,650 963,661 976,641 999,634 1026,614 1053,613 1015,643 1025,659 1064,673 1026,678 1042,693 997,680 976,681
-948,623 972,599 1015,565 1085,554 1143,527 1170,533 1182,562 1172,577 1152,583 1160,565 1120,578 1070,590 1037,592 986,625 956,634
+683,867 707,849 757,857 791,831 843,839 842,818 809,826 774,826 800,808 834,805 792,790 741,818 754,793 783,777 807,783 832,796 843,792 833,782 839,771 860,767 871,781 866,797 888,794 913,784 935,771 942,755 940,777 914,795 890,802 884,809 870,817 865,843 917,854 924,902 945,916 913,916 906,889 875,890 889,869 868,875 861,907 809,918 826,894 796,909 769,894 739,923 724,922 751,889 733,888 750,876 715,868
+563,556 585,539 645,528 686,537 709,550 754,562 817,590 851,612 927,654 975,704 982,768 970,792 938,822 906,845 875,841 897,818 944,791 952,767 937,733 919,697 911,678 844,632 799,594 740,581 681,568 625,547 596,553
+507,748 525,710 548,712 565,735 561,763 545,765
+495,791 529,767 516,789 559,800 574,774 607,775 569,727 604,741 627,761 652,790 727,810 700,817 736,825 677,822 641,843 575,833 531,819 519,809
+765,714 796,695 808,679 847,677 835,657 871,668 896,686 910,700 925,737 895,720 859,718 820,699
+752,773 767,753 797,743 849,746 809,752 788,761
 
-sable|The Sandman|Sandman;Le marchand de sable de Neil Gaiman;The Sandman Netflix;Sandman Netflix;The Sandman 2022;Sandman 2022;The Sandman la série;Sandman la série;The Sandman de Neil Gaiman;Sandman de Neil Gaiman;Morpheus;Dream of the Endless|1276|783
-Le marchand de sable, la dormeuse et les corbeaux
+sable|The Sandman|Sandman;Le marchand de sable de Neil Gaiman;The Sandman Netflix;Sandman Netflix;The Sandman 2022;Sandman 2022;The Sandman la série;Sandman la série;The Sandman de Neil Gaiman;Sandman de Neil Gaiman;Morpheus;Dream of the Endless|154|704
+Le porteur de sable au long heaume, accompagné d’un corbeau
 Après un siècle de captivité, le maître des rêves cherche ses attributs perdus.
-Le sable, le heaume et le corbeau renvoient à Morphée, l’un des Éternels.
+Du sable, un heaume et un corbeau évoquent le royaume des rêves de Morphée.
 Good Omens|Lucifer|American Gods
-1024,919 1034,886 1072,856 1165,816 1160,800 1181,783 1197,752 1236,738 1265,739 1304,790 1275,791 1285,828 1303,809 1332,803 1324,818 1302,828 1293,856 1350,823 1415,814 1452,823 1481,842 1476,824 1516,792 1562,797 1598,830 1566,856 1525,851 1511,883 1462,883 1435,915 1319,927 1135,941 1094,925
-1303,795 1345,779 1394,776 1411,738 1410,701 1442,711 1461,711 1475,719 1473,687 1488,681 1497,706 1491,726 1511,722 1491,742 1464,755 1417,773 1399,803
-1510,645 1546,649 1580,667 1569,691 1518,709 1539,688
-1572,716 1590,720 1578,697 1605,722 1590,737 1560,744
-1595,687 1628,681 1634,650 1651,674 1641,687 1663,701 1626,689
+0,774 53,732 84,667 110,644 93,642 76,660 31,678 58,651 33,658 52,628 82,609 61,585 103,580 123,588 128,606 115,624 112,638 145,628 127,611 155,614 145,585 176,593 199,617 221,657 223,680 199,653 185,643 178,683 214,704 234,707 278,695 291,706 287,722 300,717 352,750 374,786 425,816 459,853 482,879 514,892 526,903 510,922 423,919 327,906 287,892 246,867 215,859 179,827 202,822 219,825 235,803 256,806 286,819 310,807 337,808 312,773 288,762 287,779 262,785 245,770 266,716 249,714 213,817 173,781 161,832 117,859 68,941 0,941

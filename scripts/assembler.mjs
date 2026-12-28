@@ -1,4 +1,5 @@
 import {readFileSync as read, writeFileSync as write,existsSync as exists} from 'node:fs';
+import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {join,dirname} from 'node:path';
 import assert from 'node:assert/strict';
@@ -8,7 +9,6 @@ const dist='public/',cinema=["noce","signal","musee","gouter","souper","glace","
 const games=["canopee","recolte","port","braquage","orbite","sousbois","siege","course","ateliers","manoir","dragons","plage","labo","abysses","torii","ring","desert","brume","ruines","concert"];
 const series=["lucioles","palier","alibi","coffres","parade","promo","remparts","cosmique","lagon","salon","canyon","hopital","friche","banlieue","ravin","tournoi","vitre","festival","archipel","frontiere"];
 const ids=[...cinema,...games,...series];
-const pixelArt=['glace','ville','envol','canopee','course','lucioles'];
 const {locate,hit,identify,tokens}=globalThis.PL;
 // A shortcut may be shared only when the two titles belong to separate scenes.
 const shared={
@@ -81,10 +81,13 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
  const tag=webp.toString('ascii',12,16);
  const w=tag==='VP8X'?webp.readUIntLE(24,3)+1:tag==='VP8L'?(webp.readUInt32LE(21)&16383)+1:webp.readUInt16LE(26)&16383;
  const h=tag==='VP8X'?webp.readUIntLE(27,3)+1:tag==='VP8L'?((webp.readUInt32LE(21)>>>14)&16383)+1:webp.readUInt16LE(28)&16383;
- assert(w===(id==='banlieue'?1671:1672)&&h===941,id+' dimensions '+w+'x'+h);
- assert(exists('public/vignettes/'+id+'.webp'));
+ assert(w>=1500&&h>=840&&Math.abs(w/h-16/9)<.014,id+' dimensions '+w+'x'+h);
+ const thumb=read('public/vignettes/'+id+'.webp');
+ // Keep the masks, full-size illustration and thumbnail in sync across updates.
+ const rev=createHash('sha256').update(webp).update(thumb).digest('hex').slice(0,16);
  const [first,...rest]=read('catalogue/'+id+'.txt','utf8').trim().split(/\r?\n\s*\r?\n/);
  const [title,style,story,tint,cover]=first.trim().split('|');
+ const pixel=/pixel/i.test(style);
  const films=rest.map((raw,i)=>{
   const [label,alt,hint,why,choices,...shapes]=raw.trim().split(/\r?\n/).map(x=>x.trim());
   const [slug,answer,aliases,px,py]=label.split('|');
@@ -97,7 +100,7 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
   const paths=shapes.map(line=>{
     const coords=line.split(/[\s,]+/).map(Number);
     assert(coords.length%2===0&&coords.length>=6&&coords.every((n,i)=>Number.isInteger(n)&&n>=0&&n<=(i%2?h:w)),key+' vérifie '+line.slice(0,40)+' taille '+coords.length);
-    return pixelArt.includes(id)||process.argv.includes('--raw')?coords:soften(coords);
+    return pixel||process.argv.includes('--raw')?coords:soften(coords);
   });
   const val=paths.flat(),x=val.filter((_,i)=>!(i%2)),y=val.filter((_,i)=>i%2);
   const box=[Math.floor(Math.min(...x)),Math.floor(Math.min(...y)),Math.ceil(Math.max(...x)),Math.ceil(Math.max(...y))];
@@ -121,7 +124,7 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
  const [cx,cy,mag]=cover.split(' ').map(Number);
  const total=films.reduce((t,f)=>t+f.paths.reduce((p,r)=>p+r.length/2,0),0);
  console.log(title,w,h,total+' points',films.length+' titres');
- return {id,category,pixel:pixelArt.includes(id),name:title,style,about:story,color:tint,cover:[cx,cy,mag],w,h,src:'art/'+id+'.webp',films};
+ return {id,category,pixel,rev,name:title,style,about:story,color:tint,cover:[cx,cy,mag],w,h,src:'art/'+id+'.webp',films};
 });
 if(!process.argv.includes('--partiel')){
  for(const category of ['cinema','jeux-video','series'])assert.equal(all.filter(s=>s.category===category).length,20);

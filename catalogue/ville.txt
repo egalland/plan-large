@@ -1,75 +1,84 @@
-Le pont de la dernière chance|Pixel art d’arcade|La chaussée vient de céder. Sur la rive, les passants se précipitent pour rattraper tout ce qui dévale le pont.|#ffc85e|45 30 2.45
+Le pont de la dernière chance|Illustration d’arcade|Un bus lancé à pleine vitesse quitte la chaussée. Une main d’acier jaillit du fleuve tandis que la foule dévale les quais.|#ffc85e|51 42 1.8
 
-bus|Speed|Speed 1;Speed 1994;Speed avec Keanu Reeves;Speed de Jan de Bont;Speed le bus;Clanches|739|249
-Le bus lancé au-dessus du vide
+bus|Speed|Speed 1;Speed 1994;Speed avec Keanu Reeves;Speed de Jan de Bont;Speed le bus;Clanches|801|228
+Le bus en plein saut, une bombe fixée sous le châssis
 Une bombe explosera si le compteur passe sous les 50 miles à l’heure.
-Annie prend le volant et doit garder le pied au plancher, même quand il manque un morceau de route.
+Le bus de Los Angeles ne peut plus descendre sous les 50 miles à l’heure. Même avec un trou dans la chaussée, Annie doit garder le pied au plancher.
 Ennemi d’État|Taxi|Une journée en enfer
-506,278 511,277 511,260 517,248 532,237 558,221 584,207 613,190 640,177 703,149 729,137 791,112 826,100 852,94 852,90 862,90 874,83 881,83 883,88 890,84 911,84 912,91 938,98 954,111 956,122 949,126 968,170 978,173 987,192 995,197 1001,218 1000,225 1012,226 1019,242 1014,252 995,253 988,262 953,277 950,291 942,304 928,311 907,311 894,297 855,311 846,325 834,332 800,332 789,323 739,344 730,358 708,365 695,363 660,373 646,390 631,397 609,396 597,382 594,376 534,392 527,376 533,367 524,346 517,327 519,322 511,301 512,291 506,289
+354,370 368,322 381,268 416,256 432,241 591,207 620,188 717,163 738,166 871,135 906,130 994,151 1029,161 1043,181 1042,216 1062,217 1068,249 1058,262 1047,249 1046,313 1055,345 1038,362 962,372 951,397 925,403 899,388 886,373 837,381 815,407 769,411 748,396 723,415 676,421 605,429 591,451 572,459 542,453 529,424 513,424 490,447 459,446 443,429 438,411 351,399
 
-fantome|Ghost|Ghost 1990;Ghost de Jerry Zucker;Ghost avec Patrick Swayze;Mon fantôme d’amour;Le fantôme;Fantôme d’amour|1441|710
-L’apparition qui guide les mains de la potière
+fantome|Ghost|Ghost 1990;Ghost de Jerry Zucker;Ghost avec Patrick Swayze;Mon fantôme d’amour;Le fantôme;Fantôme d’amour|1559|790
+La potière et la silhouette translucide qui l’enlace
 Même après sa mort, Sam veille sur Molly avec l’aide d’une médium.
-L’argile entre leurs mains rappelle la scène du tour de potier avec Demi Moore et Patrick Swayze.
+L’argile du tour et le geste des deux amants renvoient à Molly, la potière, et à Sam, qui veille encore sur elle après sa mort.
 L’Esprit de famille|Pour toujours|Et si c’était vrai…
-1405,533 1405,520 1419,499 1449,489 1476,491 1490,506 1492,535 1510,536 1556,552 1572,578 1583,632 1593,639 1606,679 1605,705 1566,713 1543,727 1540,793 1523,797 1514,760 1464,759 1461,769 1401,770 1397,759 1353,762 1343,845 1326,837 1312,838 1301,866 1293,894 1272,901 1254,896 1258,880 1277,854 1288,837 1263,851 1241,871 1244,842 1254,815 1253,798 1262,766 1276,741 1271,708 1294,694 1303,678 1314,679 1321,654 1310,636 1318,614 1337,608 1361,605 1335,602 1334,591 1357,583 1350,572 1361,566 1376,574 1382,558 1397,549 1421,550 1427,566 1438,566 1433,548 1418,543
+1326,862 1359,849 1381,845 1370,803 1376,760 1391,747 1425,750 1445,765 1451,730 1498,703 1476,672 1450,697 1413,706 1409,734 1397,735 1395,720 1372,752 1380,731 1359,742 1367,729 1352,735 1367,717 1390,709 1435,666 1461,649 1442,604 1460,579 1507,569 1531,588 1538,619 1597,611 1644,631 1672,662 1672,752 1656,775 1634,821 1630,786 1614,773 1626,754 1596,760 1614,787 1606,831 1648,881 1600,882 1604,941 1459,941 1467,887 1327,888
+1310,680 1321,656 1349,647 1371,653 1386,680 1370,715 1349,719 1313,705
+1233,785 1250,746 1297,741 1306,755 1298,799 1261,821
+1091,880 1126,838 1171,835 1194,863 1182,892 1171,909 1134,903 1099,899
 
-tuyau|Piège de cristal|Die Hard;Die Hard 1;Die Hard Piège de cristal;Die Hard 1 Piège de cristal;Piège de cristal 1988;Piège de cristal Die Hard;Le piège de cristal;Le piège en cristal;Piège en cristal;DH1|1237|269
-L’homme pieds nus suspendu au tuyau d’incendie
+tuyau|Piège de cristal|Die Hard;Die Hard 1;Die Hard Piège de cristal;Die Hard 1 Piège de cristal;Piège de cristal 1988;Piège de cristal Die Hard;Le piège de cristal;Le piège en cristal;Piège en cristal;DH1|1433|201
+L’homme pieds nus suspendu à la lance à incendie
 Un policier new-yorkais passe un très mauvais réveillon dans une tour de Los Angeles.
-Le tuyau permet à John McClane d’échapper à l’explosion du toit du Nakatomi Plaza.
+John McClane passe un réveillon de Noël mouvementé au Nakatomi Plaza. Il se sert d’un tuyau d’incendie pour échapper à l’explosion du toit.
 La Tour infernale|Speed|Cliffhanger
-1073,222 1085,221 1080,215 1083,212 1099,222 1148,230 1178,228 1188,226 1175,216 1175,199 1191,187 1212,186 1221,194 1216,207 1234,197 1255,166 1266,142 1262,136 1269,128 1280,128 1309,86 1318,57 1324,35 1348,0 1362,0 1333,42 1325,78 1313,101 1287,134 1289,141 1279,149 1274,195 1259,210 1263,224 1252,219 1242,235 1265,253 1262,261 1289,268 1309,293 1336,300 1340,313 1360,328 1380,343 1383,354 1378,365 1367,359 1353,339 1333,331 1315,332 1285,318 1298,337 1312,346 1314,354 1301,365 1291,365 1285,342 1272,332 1264,336 1238,323 1223,310 1212,278 1197,266 1188,250 1141,247 1097,237 1082,243 1089,235 1072,232 1084,229
+1291,206 1308,209 1352,198 1386,192 1395,187 1381,166 1398,151 1421,156 1425,178 1452,163 1497,139 1505,126 1520,92 1541,68 1612,44 1619,61 1548,76 1528,97 1512,130 1519,134 1515,150 1504,155 1478,216 1496,225 1516,253 1523,269 1568,241 1553,277 1541,283 1586,333 1581,352 1560,347 1553,334 1512,313 1486,303 1450,259 1420,268 1451,290 1445,323 1432,317 1432,300 1407,290 1380,276 1382,252 1419,233 1398,207 1366,215 1327,216 1319,224 1316,215 1295,224 1301,214
+1469,211 1452,178 1495,153
+1541,138 1579,156 1607,120 1650,106 1672,139 1662,188 1643,202 1614,216 1596,203 1564,224 1540,208 1579,185
 
-main|Le Géant de fer|Géant de fer;Le géant en fer;Le géant d’acier;Le géant de métal;The Iron Giant;Iron Giant;Le géant de fer de Brad Bird;The Iron Giant 1999|802|479
-La main géante en métal
+main|Le Géant de fer|Géant de fer;Le géant en fer;Le géant d’acier;Le géant de métal;The Iron Giant;Iron Giant;Le géant de fer de Brad Bird;The Iron Giant 1999|1101|518
+La main d’acier qui rattrape le bus sous les pieds d’un garçon
 Dans le Maine des années 1950, un garçon protège un colosse venu de l’espace.
-La main du géant peut se déplacer toute seule pour rejoindre le reste de son corps.
+Le jeune Hogarth se lie d’amitié avec un robot dont les pièces se rassemblent toutes seules. Même sa main peut se promener sans lui.
 Pacific Rim|Real Steel|Le Robot sauvage
-663,623 677,585 689,550 690,517 671,497 660,475 660,454 667,446 668,426 674,416 675,404 715,376 727,377 741,391 737,411 719,430 720,436 749,436 763,424 786,420 810,372 820,359 830,357 845,357 853,367 845,405 833,425 851,423 861,410 865,390 878,386 885,361 897,350 914,350 923,357 918,379 920,384 928,359 939,342 956,340 967,345 965,357 977,352 990,359 988,404 975,426 969,452 951,465 932,472 918,493 890,506 851,520 820,557 820,611 796,611 779,628 761,627 755,613 743,610 731,617 716,607 706,611 694,622 685,617
+729,438 751,412 776,413 821,431 883,461 834,423 831,406 854,386 883,387 943,416 1011,436 1060,454 991,413 974,380 986,373 1039,383 1087,411 1083,395 1100,399 1163,423 1196,420 1185,395 1151,372 1116,380 1074,360 1060,331 1073,306 1106,305 1144,296 1230,304 1278,329 1306,367 1341,398 1353,453 1388,453 1423,472 1430,447 1412,451 1411,434 1432,401 1421,382 1431,368 1452,366 1469,393 1515,375 1512,397 1476,413 1483,443 1500,487 1544,498 1307,617 1282,630 1171,607 1127,590 1050,579 989,588 894,569 819,537 759,517 755,489 778,483 734,462
+1433,469 1450,457 1472,465 1483,483
 
-tornade|Twister|Twister 1996;Twister de Jan de Bont;Twister 1;Twister avec Helen Hunt;Tornade;Tornade 1996|199|161
-La vache happée par la tornade
+tornade|Twister|Twister 1996;Twister de Jan de Bont;Twister 1;Twister avec Helen Hunt;Tornade;Tornade 1996|337|128
+La vache emportée par la tornade
 Des chasseurs de tornades tentent de déployer les capteurs de Dorothy.
-Une vache passe en volant devant le pare-brise. La même quelques secondes plus tard ?
+Des chasseurs de tornades filent entre les tourbillons. Une vache traverse leur champ de vision, puis une seconde… à moins que ce ne soit la même.
 Le Jour d’après|Geostorm|Into the Storm
-0,0 443,0 435,18 398,56 367,61 367,73 350,83 319,93 280,115 265,132 251,127 221,158 220,172 202,189 205,218 214,232 213,248 234,268 255,269 264,284 248,296 204,274 179,263 164,247 154,217 152,192 142,169 152,140 134,117 119,113 106,99 86,76 78,41 60,29 35,21 0,17
-238,147 245,142 262,141 291,125 339,118 347,122 342,110 349,106 355,110 349,98 354,96 361,104 376,104 377,97 384,101 382,109 390,110 390,116 381,118 384,136 379,142 370,140 369,154 357,154 346,170 333,194 316,200 317,194 325,179 325,168 305,184 294,186 290,180 272,203 260,205 259,198 276,164 251,183 246,179 248,174 276,157 281,140 257,149 238,153
+54,0 690,0 634,36 581,63 550,98 493,118 467,137 427,179 459,191 390,200 351,232 316,264 292,286 261,302 244,254 225,227 231,178 211,138 146,92 70,80
+276,313 309,309 351,305 335,327 295,344
+14,121 65,73 74,99 37,133
+520,139 556,104 570,109 535,147
 
-porte|The Truman Show|Truman Show;Le Truman Show;The Truman Show 1998;Truman;Le Show Truman;Le Show de Truman;Truman Show avec Jim Carrey;The Truman Show de Peter Weir|657|46
-L’escalier et la porte dans le ciel
+porte|The Truman Show|Truman Show;Le Truman Show;The Truman Show 1998;Truman;Le Show Truman;Le Show de Truman;Truman Show avec Jim Carrey;The Truman Show de Peter Weir|864|63
+La porte au bout de l’escalier, derrière le ciel déchiré
 Toute sa vie passe à la télévision. Il est le seul à l’ignorer.
-La porte au bout de l’escalier donne à Truman la possibilité de quitter son décor.
+Au bout de son voyage, Truman trouve un escalier dans le ciel peint de son monde. Franchir la porte lui permet de quitter le plateau.
 Pleasantville|Bienvenue à Gattaca|The Game
-541,132 558,128 558,119 573,114 586,93 584,85 580,87 578,97 567,95 568,84 575,83 578,73 583,68 591,65 591,58 599,55 604,61 600,65 600,73 607,78 607,83 601,82 597,77 594,85 602,89 600,99 607,99 615,89 621,84 632,81 634,77 634,15 679,5 679,77 666,78 653,75 653,85 645,85 645,95 635,95 635,102 630,102 630,109 619,109 619,118 611,118 611,129 598,129 598,140 575,140 575,138 541,143
+742,158 764,143 765,137 785,134 788,124 806,123 806,115 822,111 823,101 833,100 837,81 813,74 809,64 828,49 845,39 866,31 879,36 878,47 888,54 882,8 928,6 928,85 935,86 934,130 890,125
 
-fanfare|Les Blues Brothers|The Blues Brothers;Blues Brothers;Les frères Blues;Les Blues Brothers 1980;Blues Brothers 1;The Blues Brothers de John Landis;Les Blues Brothers de John Landis|522|748
-La voiture au haut-parleur et les musiciens
+fanfare|Les Blues Brothers|The Blues Brothers;Blues Brothers;Les frères Blues;Les Blues Brothers 1980;Blues Brothers 1;The Blues Brothers de John Landis;Les Blues Brothers de John Landis|658|747
+La berline de police, le haut-parleur et les deux musiciens
 Deux frères en mission pour le Seigneur veulent sauver leur orphelinat.
-Les frères utilisent le haut-parleur de leur ancienne voiture de police pour annoncer leur concert.
+Chapeaux noirs et lunettes de soleil, les deux frères font la publicité de leur concert avec l’énorme haut-parleur de la Bluesmobile.
 Les Frères Pétard|Les Commitments|Wayne’s World
-296,763 309,748 333,739 341,724 354,723 365,714 381,706 407,694 419,655 436,641 473,638 480,612 489,601 500,601 500,591 522,583 540,577 584,548 602,522 614,516 628,520 646,544 654,580 651,616 642,628 624,632 600,618 557,618 564,635 594,630 599,641 627,638 646,642 656,653 682,661 703,682 719,697 727,700 721,681 730,672 756,665 768,668 772,683 762,691 768,709 763,715 776,716 779,723 769,746 776,771 769,788 751,792 757,818 752,846 742,866 715,866 710,858 699,867 712,873 710,883 675,879 675,846 602,845 599,866 610,871 606,878 577,875 579,852 562,852 546,875 527,889 494,889 481,880 467,850 443,830 430,839 394,835 370,850 353,836 334,837 335,801 321,788 299,787
-518,618 550,618 557,635 536,636 526,628 518,632
+402,759 419,711 486,705 513,656 486,646 476,610 484,604 505,597 544,594 547,610 518,632 506,636 508,646 555,645 585,651 570,634 561,609 573,569 597,548 630,546 676,584 714,608 730,632 723,658 744,694 779,706 799,765 822,783 805,846 774,863 749,861 706,856 675,886 643,883 618,861 609,843 531,851 456,826 422,823
+526,686 543,664 584,665 591,684 578,678
+610,677 645,684 622,719 592,715
 
-vague|Le Jour d’après|The Day After Tomorrow;Day After Tomorrow;Le jour après;Le lendemain;Le jour d’après de Roland Emmerich;Le jour d’après 2004;TDAT|1110|163
-La vague ourlée de glace
+vague|Le Jour d’après|The Day After Tomorrow;Day After Tomorrow;Le jour après;Le lendemain;Le jour d’après de Roland Emmerich;Le jour d’après 2004;TDAT|1240|148
+La statue de la Liberté prise dans une vague de glace
 À New York, les survivants d’un bouleversement climatique se réfugient dans une bibliothèque.
-La vague qui engloutit Manhattan annonce l’arrivée d’un froid polaire.
+Une immense vague submerge Manhattan avant que la ville ne gèle. Des stalactites pendent déjà à la torche de la statue de la Liberté.
 Deep Impact|2012|La Vague
-972,122 978,106 991,91 1014,77 1023,56 1054,49 1065,32 1094,39 1110,36 1119,19 1145,9 1166,16 1178,32 1204,32 1239,51 1266,85 1304,89 1290,107 1275,125 1265,125 1256,137 1259,147 1245,169 1229,188 1205,181 1187,184 1166,200 1169,225 1119,222 1086,208 1070,212 1067,238 1084,250 1103,242 1147,252 1188,259 1200,275 1170,289 1117,303 1088,294 1061,302 1012,285 1005,265 1023,250 1016,222 1005,213 991,177 1010,181 1031,162 1036,138 1028,119 1008,113 998,140 989,135 985,153 978,152
+1053,207 1108,168 1157,145 1147,109 1133,76 1137,39 1154,23 1175,23 1195,48 1180,93 1195,119 1219,118 1202,94 1240,104 1226,70 1248,99 1266,66 1271,98 1312,50 1382,9 1427,0 1570,0 1564,51 1541,58 1538,39 1515,46 1502,112 1482,130 1431,168 1425,150 1384,146 1375,187 1286,205 1294,234 1362,220 1389,228 1374,251 1335,292 1281,313 1223,295 1194,233 1165,215 1133,251 1090,250 1068,287 1062,272 1078,253 1072,218
 
-landau|Les Incorruptibles|The Untouchables;Untouchables;Les incorruptibles de Brian De Palma;Les incorruptibles 1987;Les incorruptibles de De Palma;Le Cuirassé Potemkine;Cuirassé Potemkine;Battleship Potemkin;Potemkine|130|509
-L’homme qui tente de retenir le landau dans l’escalier
+landau|Les Incorruptibles|The Untouchables;Untouchables;Les incorruptibles de Brian De Palma;Les incorruptibles 1987;Les incorruptibles de De Palma;Le Cuirassé Potemkine;Cuirassé Potemkine;Battleship Potemkin;Potemkine|117|608
+L’homme au chapeau qui se jette vers le landau dans les marches
 À Chicago, Eliot Ness tente de faire tomber Al Capone.
-Dans la gare, De Palma reprend le landau dévalant les marches du Cuirassé Potemkine.
+Dans la gare de Chicago, le landau échappe à la mère au milieu de la fusillade. Brian De Palma rend hommage au Cuirassé Potemkine.
 Il était une fois en Amérique|Les Affranchis|Le Parrain
-16,456 23,445 35,452 47,448 57,442 91,439 112,443 133,463 158,460 161,451 150,445 166,437 166,424 186,416 203,416 210,431 224,436 221,448 210,449 219,462 210,484 219,490 255,488 266,482 287,464 294,471 301,469 304,484 300,497 287,494 278,504 263,504 251,517 215,523 192,517 177,545 193,568 193,594 163,624 149,647 136,648 131,663 149,669 148,683 105,674 103,650 113,644 111,622 133,584 79,603 65,601 52,620 44,617 45,593 83,568 87,549 23,550 23,522 55,495 94,482 107,476 84,466 43,475 23,481
-229,589 252,554 281,528 319,508 359,511 390,528 390,536 353,591 391,613 401,636 362,674 367,702 350,721 325,725 291,744 270,734 257,706 221,718 199,702 194,673 210,647 236,636 228,627
+0,580 34,578 47,550 103,539 161,544 192,525 220,530 232,558 241,573 218,579 222,596 255,613 295,630 338,625 344,639 319,641 342,659 309,648 315,667 298,656 290,646 267,653 225,637 178,624 159,647 202,661 201,670 163,670 155,716 132,747 113,786 105,811 66,811 67,790 80,771 98,701 55,713 0,705
+221,825 232,793 245,788 245,728 258,703 291,687 315,677 355,672 387,688 391,717 384,751 397,767 402,806 371,846 369,881 338,903 314,886 291,890 279,869 273,841 248,857 229,849
 
-avion|La Mort aux trousses|Mort aux trousses;North by Northwest;North by North West;La mort aux trousses de Hitchcock;La mort aux trousses d’Alfred Hitchcock;La mort aux trousses 1959;NXNW;NBNW|961|730
-L’homme à la mallette poursuivi par un avion
+avion|La Mort aux trousses|Mort aux trousses;North by Northwest;North by North West;La mort aux trousses de Hitchcock;La mort aux trousses d’Alfred Hitchcock;La mort aux trousses 1959;NXNW;NBNW|1003|755
+L’homme en costume poursuivi par l’avion jaune
 Un publicitaire pris pour un espion est traqué à travers les États-Unis.
-Dans le film d’Hitchcock, Cary Grant doit échapper à un avion d’épandage en rase campagne.
+Pris pour un espion, Roger Thornhill se retrouve seul sur une route au milieu des champs. Un avion agricole le prend alors pour cible.
 L’Homme qui en savait trop|Vertigo|Bons baisers de Russie
-778,809 799,759 814,750 826,756 830,742 839,731 844,706 877,667 916,658 930,649 968,649 948,638 946,619 957,618 973,604 1015,596 1022,614 1033,624 1024,638 1028,654 1022,665 1049,663 1061,690 1107,703 1120,710 1132,703 1156,697 1168,708 1154,713 1166,725 1159,735 1141,728 1129,738 1117,738 1114,746 1054,734 1017,724 1013,801 979,802 962,882 970,891 972,908 939,926 936,940 908,940 911,901 912,862 887,875 873,877 856,911 840,909 838,884 861,849 867,830 906,820 896,795 875,796 868,789 844,849 824,846 781,819
-1056,632 1065,626 1180,600 1199,600 1191,607 1183,608 1186,631 1201,628 1205,635 1164,652 1169,665 1162,671 1153,666 1156,655 1126,662 1127,671 1118,673 1115,663 1072,668 1072,661 1085,657 1078,636 1060,639
+816,605 826,590 866,588 1002,612 1037,592 1060,582 1083,587 1099,602 1128,598 1149,616 1144,640 1284,661 1301,678 1206,672 1205,694 1116,668 1111,698 1097,704 1090,667 1040,659 1016,680 1001,695 997,667 1027,650 967,641 859,630 859,617
+884,810 910,769 935,777 954,750 896,755 908,740 939,732 962,738 1009,709 1038,712 1042,693 1064,692 1094,712 1106,734 1087,752 1068,758 1104,774 1100,785 1053,773 1042,759 1023,784 1054,811 1047,839 1021,862 1024,883 1006,887 1005,861 1020,827 978,886 980,903 933,905 932,890 980,821 959,797 941,849

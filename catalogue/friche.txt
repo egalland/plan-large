@@ -1,85 +1,80 @@
-Le dernier convoi|Gravure sur bois|Après des années de silence, un train siffle dans la vallée. Les derniers habitants de la gare ont quelques secondes pour rejoindre le quai.|#fbc05b|57 44 1.65
+Le dernier convoi|Gravure à deux encres et noir|La horde a percé la clôture. Une enfant s’élance au-dessus des rails, guidée par deux mains tendues depuis le marchepied.|#ffb457|53 65 1.8
 
-orbite|Les 100|The 100;Les Cent;The Hundred;The One Hundred;One Hundred;The100;Les100;100;The 100 les cent;Cent;The 100 les 100|209|188
-La capsule sous trois parachutes
+orbite|Les 100|The 100;Les Cent;The Hundred;The One Hundred;One Hundred;The100;Les100;100;The 100 les cent;Cent;The 100 les 100|407|158
+La capsule qui descend sous les trois parachutes
 Depuis l’Arche, on envoie des mineurs détenus vérifier si la Terre est à nouveau habitable.
-Un premier groupe d’adolescents descend de sa station spatiale. Exactement cent passagers pour cette mission à haut risque.
+La Terre est-elle habitable après la guerre nucléaire ? La capsule porte le nombre exact de jeunes détenus envoyés par l’Arche.
 Perdus dans l’espace|Terra Nova|The Society
-48,68 55,36 79,11 111,0 143,4 167,17 177,37 182,62 162,111 146,141 151,163 166,152 174,140 203,96 175,32 164,9 171,0 259,0 264,14 260,26 245,33 210,94 235,135 258,149 269,157 264,137 232,73 244,44 271,27 305,22 332,36 348,59 355,74 342,103 277,153 274,174 298,241 294,253 265,273 216,285 160,278 114,256 105,241 117,203 142,167 140,144 56,93
-68,91 108,76 139,71 174,62 143,135
-185,41 210,35 239,36 207,84
-246,79 293,83 331,100 272,147
-153,168 200,166 269,174 273,183 240,174 155,174
-175,143 203,99 194,134
-213,104 230,137 217,135
+195,79 199,54 217,23 245,0 324,0 342,17 354,0 459,0 493,29 506,49 532,51 554,68 566,107 548,134 503,125 468,150 514,174 502,185 490,214 447,211 387,218 348,208 291,187 272,169 292,130 199,87
+212,88 291,128 328,77
+341,71 307,127 360,118 381,115 348,53
+368,66 393,115 437,65
+451,88 474,65 404,118 458,146
+488,117 497,123 475,138
 
-tripode|La Guerre des mondes|Guerre des mondes;La guerre des mondes la série;War of the Worlds;The War of the Worlds;War of Worlds;War of the Worlds 2019;La Guerre des mondes 2019;La guerre des mondes 1988;La Guerre des mondes 1897;WOTW|1339|63
-Le tripode au-dessus de la ville
+tripode|La Guerre des mondes|Guerre des mondes;La guerre des mondes la série;War of the Worlds;The War of the Worlds;War of Worlds;War of the Worlds 2019;La Guerre des mondes 2019;La guerre des mondes 1988;La Guerre des mondes 1897;WOTW|1011|54
+La machine à trois pattes qui incendie la montagne
 Dans le roman de H. G. Wells, les envahisseurs observent la Terre depuis Mars.
-Les trois jambes de la machine et le rayon de chaleur évoquent les envahisseurs de Wells, notamment dans l’adaptation de la BBC.
+Trois longues jambes articulées et un rayon de chaleur. Les machines de guerre des Martiens dominent le paysage imaginé par H. G. Wells.
 Falling Skies|Invasion|V
-1233,81 1245,72 1298,46 1330,41 1382,45 1398,56 1392,67 1363,76 1375,85 1407,91 1421,106 1440,146 1436,151 1416,112 1402,100 1371,91 1356,76 1339,79 1347,115 1345,173 1340,173 1338,115 1335,101 1325,147 1328,170 1322,170 1320,148 1332,83 1315,103 1284,126 1246,202 1242,201 1277,124 1307,99 1318,86 1301,91 1292,88 1171,217 1110,184 1267,89 1243,89
+923,53 929,34 961,16 1005,4 1047,11 1072,37 1065,55 1110,81 1147,134 1142,144 1093,93 1038,74 1084,156 1062,154 1022,85 1011,86 1011,174 1002,175 1001,89 971,66 936,89 890,159 868,212 860,221 876,160 913,96 963,58
 
-rame|Snowpiercer|Snow Piercer;Le Transperceneige;Le Transperce Neige;Transperceneige;Snowpiercer Le Transperceneige;Snowpiercer la série;Snowpiercer 2020;Le transperceneige Snowpiercer|1127|367
-Le train blindé qui sort du col enneigé
+rame|Snowpiercer|Snow Piercer;Le Transperceneige;Le Transperce Neige;Transperceneige;Snowpiercer Le Transperceneige;Snowpiercer la série;Snowpiercer 2020;Le transperceneige Snowpiercer|1097|365
+Le chasse-neige et l’immense convoi dans la montagne
 Mille et un wagons. Tout au bout de la rame, les passagers préparent une révolte.
-Quand le monde gèle, une rame qui ne s’arrête jamais devient le dernier refuge de l’humanité.
+Le dernier refuge du monde gelé est un train en mouvement perpétuel. La locomotive est aussi inaccessible que les privilèges de la première classe.
 Into the Night|Silo|L’Effondrement
-509,393 558,375 645,353 742,334 798,319 887,296 964,280 1034,259 1078,256 1105,267 1145,287 1184,332 1187,346 1285,372 1274,416 1205,382 1240,456 1193,468 1066,456 1019,455 987,445 1002,416 998,399 984,404 970,403 950,407 932,421 915,411 881,416 888,393 851,408 826,405 806,413 790,402 765,397 744,414 708,420 683,405 661,420 635,406 621,415 580,403 540,408 521,405
-519,379 532,353 570,336 581,315 605,283 631,284 645,298 671,292 663,269 684,241 707,234 730,245 746,242 778,253 807,238 835,261 852,272 863,295 727,333 615,355
+921,306 956,274 1057,254 1217,224 1216,263 1156,266 1121,279 1016,286 976,299 1106,306 1129,323 1206,299 1207,471 1179,496 1089,479 1082,463 1054,433 1054,395 1041,379 984,361 929,335
 
-grille|The Walking Dead|Walking Dead;TWD;The Walking Dead TWD;The Walkin Dead;The Walking Deads;The Walking Dead original;The Walking Dead 2010|183|433
-Les rôdeurs qui franchissent la grille
+grille|The Walking Dead|Walking Dead;TWD;The Walking Dead TWD;The Walkin Dead;The Walking Deads;The Walking Dead original;The Walking Dead 2010|110|464
+La horde derrière la grille et le chapeau de shérif
 Un shérif adjoint reprend connaissance à l’hôpital. La plupart des vivants ont déjà déserté les lieux.
-Les morts avancent sans relâche, comme les hordes de rôdeurs qui menacent les refuges de Rick Grimes.
+La foule des rôdeurs a percé la clôture. Il reste sur le quai le chapeau de Rick Grimes, le shérif adjoint qui s’est réveillé après la catastrophe.
 Z Nation|Black Summer|Fear the Walking Dead
-51,524 63,489 54,459 60,427 77,399 115,381 128,370 141,370 153,384 144,409 128,422 141,449 135,466 122,441 117,471 140,492 143,502 137,534 150,550 134,553 118,541 120,501 97,475 74,521 85,536 58,544 48,538
-145,437 160,411 194,379 210,360 221,355 237,365 229,392 219,392 210,422 202,453 191,444 201,462 208,490 207,516 218,526 203,535 191,524 185,480 161,519 169,531 140,531 145,500 164,450 151,470 140,466
-210,465 224,428 252,404 263,391 279,387 289,402 282,419 271,421 270,439 289,462 285,484 277,481 275,464 256,457 267,481 260,509 272,518 251,518 250,475 223,525 215,516 217,495
+0,261 39,271 57,233 89,228 81,276 121,308 106,378 151,335 153,406 199,436 221,429 244,445 233,460 296,454 284,477 267,470 230,487 291,483 329,472 367,488 426,491 407,514 458,517 389,550 377,578 348,529 333,504 288,497 220,506 163,535 95,606 82,658 13,687 0,666
+231,881 260,857 278,837 319,836 334,848 378,851 350,884 259,904 232,897
 
-spirale|Silo|The Silo;Silo Apple TV;Silo la série;Silo série;Silo 2023;Wool|1023|615
-La personne en combinaison blanche dans l’escalier circulaire
+spirale|Silo|The Silo;Silo Apple TV;Silo la série;Silo série;Silo 2023;Wool|302|327
+La combinaison blanche qui nettoie l’objectif
 Sous terre, dire qu’on veut sortir revient à se porter volontaire pour le nettoyage.
-Une combinaison étanche et un chiffon attendent les condamnés. Une fois dehors, ils sont censés nettoyer l’objectif de la caméra.
+Ceux qui demandent à quitter le silo souterrain reçoivent une combinaison et une dernière mission. Nettoyer la caméra extérieure, sous les yeux des autres.
 Fallout|Ascension|Snowpiercer
-737,532 748,497 770,483 799,480 823,493 855,526 883,561 898,563 905,545 972,540 979,555 991,550 1004,529 1026,522 1047,529 1058,555 1057,571 1075,563 1094,554 1107,532 1123,529 1132,541 1139,562 1195,578 1223,600 1205,625 1182,641 1156,687 1124,709 1026,717 904,700 822,675 782,647 778,625 757,599 740,576
+136,284 139,243 157,224 202,221 227,256 242,329 262,330 258,310 275,291 278,262 306,264 320,283 355,286 321,269 351,242 428,241 440,256 436,280 419,306 397,313 397,370 460,392 457,445 420,454 347,456 261,437 200,420 195,358 168,341 152,315
+324,337 353,317 373,307 371,357 313,347
 
-abri|Fallout|Fall Out;Fallout TV;Fallout la série;Fallout 2024;Fallout Prime Video;Fallout 33;Fallout Vault;FO|1373|422
-Les évacuées aux bracelets électroniques devant la porte dentée
+abri|Fallout|Fall Out;Fallout TV;Fallout la série;Fallout 2024;Fallout Prime Video;Fallout 33;Fallout Vault;FO|567|577
+Le voyageur en bleu avec son écran au poignet
 Après deux siècles sous terre, une habitante de l’abri 33 part à la recherche de son père.
-La porte d’abri en forme d’engrenage, les combinaisons bleues et les ordinateurs de poignet évoquent le monde de Vault-Tec.
+Le 33 dans le dos du voyageur est le numéro de l’abri de Lucy. Son ordinateur de poignet et la porte dentée viennent de la même technologie.
 Silo|Twisted Metal|The Last of Us
-1291,435 1302,417 1307,391 1332,376 1320,364 1325,341 1340,330 1359,326 1378,351 1392,344 1400,316 1394,310 1402,284 1417,286 1419,271 1406,262 1421,249 1431,250 1441,236 1431,225 1445,209 1456,218 1468,199 1462,187 1485,177 1494,187 1505,185 1507,175 1524,172 1544,168 1598,160 1637,169 1660,192 1672,234 1672,478 1640,480 1611,493 1597,515 1554,518 1523,508 1520,527 1491,525 1478,533 1466,503 1474,464 1455,464 1453,447 1460,429 1451,406 1436,397 1446,419 1449,454 1441,467 1428,466 1424,440 1418,431 1414,409 1397,405 1393,429 1412,458 1422,488 1458,531 1423,532 1391,501 1356,518 1348,548 1313,550 1315,513 1340,483 1330,435 1313,457 1298,454
-1400,375 1439,271 1468,240 1519,217 1508,247 1531,259 1534,339 1521,380 1505,380 1515,367 1504,353 1489,344 1466,344 1454,362 1467,379 1450,394 1419,373
+368,941 406,895 426,881 439,842 419,810 429,790 401,762 415,733 452,703 485,690 527,699 539,676 518,672 536,657 520,630 491,639 501,616 465,634 455,631 433,644 476,610 469,588 440,584 383,625 382,575 399,557 462,528 491,515 540,514 569,520 563,497 599,469 630,458 663,474 677,499 666,507 676,535 661,550 665,564 685,597 693,640 746,635 763,691 810,705 794,724 798,748 762,757 747,721 703,744 659,718 633,707 680,746 676,806 665,826 625,808 633,842 588,913 558,911 556,855 528,862 543,892 502,941
+510,418 513,391 537,389 558,350 585,344 586,324 610,324 617,342 636,325 664,327 664,360 680,351 708,385 700,401 725,395 737,435 718,443 740,466 738,498 724,491 715,549 677,534 693,484 661,450 632,454 586,457 559,493 562,517 511,491 510,461 535,460 533,432
 
-spores|The Last of Us|Last of Us;TLOU;The Last of Us HBO;The Last of Us la série;The Last of Us Part I;The Last of Us 2023;The Last Of Us série;The Last of Us 1;The Last of Us 2;Last of Us HBO;The Last Us|143|652
-Le voyageur et l’infecté à la tête couverte de champignons
+spores|The Last of Us|Last of Us;TLOU;The Last of Us HBO;The Last of Us la série;The Last of Us Part I;The Last of Us 2023;The Last Of Us série;The Last of Us 1;The Last of Us 2;Last of Us HBO;The Last Us|238|598
+Le musicien infecté qui agrippe le voyageur
 Joel doit escorter une adolescente qui résiste au Cordyceps.
-Le champignon envahit jusqu’au visage de ses hôtes. Le voyageur vient de croiser la route d’un claqueur.
+Le Cordyceps finit par masquer le visage des claqueurs. La guitare usée renvoie à celle que Joel apprend à jouer à Ellie.
 The Walking Dead|The Girl Before|The Strain
-0,709 36,682 10,683 6,666 26,643 56,615 95,618 116,632 99,612 114,589 150,570 164,569 147,563 174,546 215,537 254,548 286,585 282,603 250,599 274,621 276,648 244,638 228,673 185,707 204,715 258,704 287,685 308,669 331,671 331,680 313,680 301,695 334,687 345,697 344,703 320,698 309,719 326,728 320,735 292,725 265,736 250,750 242,744 230,772 202,788 192,812 164,791 141,812 145,846 173,890 189,941 0,941
-210,927 226,899 247,886 227,860 234,837 218,810 228,797 236,800 234,786 246,783 266,792 273,828 291,777 322,743 354,739 363,715 380,691 383,679 410,665 444,662 462,690 468,717 456,727 508,752 537,773 561,814 558,849 539,835 516,807 485,795 500,821 504,861 526,884 524,908 503,930 472,941 228,941
+0,941 0,696 44,686 95,662 96,624 126,587 140,586 153,566 169,566 167,545 208,516 269,519 291,511 332,518 345,548 369,578 355,593 346,581 351,604 329,628 325,652 289,661 313,676 279,700 310,708 358,692 390,698 450,662 486,625 488,636 481,656 513,639 483,664 528,659 493,671 525,687 491,681 440,701 392,731 354,808 357,760 321,767 274,821 253,821 206,860 234,929 268,941
 
-ramures|Sweet Tooth|Sweettooth;Sweet Tooth le garçon cerf;Sweet Tooth Netflix;Sweet Tooth la série;Sweet Tooth 2021;Le Garçon cerf|682|754
-L’enfant aux bois de cerf qui serre sa peluche
+ramures|Sweet Tooth|Sweettooth;Sweet Tooth le garçon cerf;Sweet Tooth Netflix;Sweet Tooth la série;Sweet Tooth 2021;Le Garçon cerf|967|552
+L’enfant aux bois de cerf qui saute dans le train
 Depuis le Grand Effondrement, les nouveau-nés sont à moitié humains et à moitié animaux.
-Un enfant hybride et sa peluche courent vers l’inconnu, comme Gus, le petit garçon aux bois de cerf.
+Les bois et les oreilles de faon rappellent les enfants hybrides nés après le Grand Effondrement. Gus aussi emporte un chien en peluche.
 His Dark Materials|Les Chroniques de Spiderwick|The Society
-507,742 530,716 555,706 588,715 602,692 661,684 628,678 611,652 638,650 621,642 603,651 587,645 613,636 573,621 580,614 599,622 589,598 596,595 613,619 606,595 598,576 608,574 611,589 647,569 619,594 649,589 653,596 623,606 632,629 650,642 652,620 665,640 672,637 661,612 681,611 664,584 673,580 695,600 707,593 701,616 682,631 704,637 711,649 706,682 690,691 707,699 723,685 746,695 739,716 747,721 730,732 744,746 729,764 733,784 711,794 705,786 689,787 708,812 693,815 720,862 722,886 743,877 745,899 714,928 703,924 688,881 665,841 652,831 627,854 596,850 582,874 565,869 570,837 593,821 609,833 617,816 588,819 576,804 617,767 548,785 563,755
+748,853 748,802 800,777 854,746 833,732 840,701 797,688 796,672 817,651 890,620 893,596 834,636 795,623 763,644 782,610 807,584 849,599 882,574 827,588 856,564 897,566 908,556 873,556 890,545 852,538 864,518 902,512 871,503 877,492 920,505 936,505 900,466 916,477 925,446 925,483 936,478 949,456 943,483 952,494 983,486 957,456 985,466 963,443 992,453 995,480 1010,457 1006,489 1025,499 1019,524 1040,524 1067,518 1106,487 1115,517 1080,546 1069,567 1028,584 1036,620 1007,641 1038,650 1054,695 1072,695 1081,715 1108,705 1118,720 1063,771 1050,752 1032,712 1005,689 978,740 943,747 893,743 879,767 833,783 793,805 766,864
 
-aveugles|See|See Apple TV;See la série;See 2019;See Apple;SEE Jason Momoa;See série|399|528
-Les voyageurs aux yeux bandés qui avancent au bâton
+aveugles|See|See Apple TV;See la série;See 2019;See Apple;SEE Jason Momoa;See série|1421|435
+Les deux femmes aux yeux bandés dans l’embrasure
 Baba Voss protège des jumeaux dotés d’un pouvoir fabuleux dans ce monde, celui de voir.
-Deux voyageurs à tâtons, armés de bâtons et couverts de fourrures, traversent un monde où l’humanité a perdu la vue.
+L’humanité a perdu la vue. Les guerriers se déplacent à l’oreille et au toucher dans le monde de Baba Voss.
 Into the Badlands|The 100|La Roue du temps
-298,562 336,501 343,471 354,433 375,407 397,383 423,375 433,378 448,365 472,350 484,342 503,344 510,354 514,379 504,392 535,423 526,451 541,476 551,442 561,446 553,476 560,489 552,505 543,506 520,651 534,664 517,678 487,668 486,636 477,593 453,622 443,655 477,661 463,666 426,657 386,666 320,667 331,644 313,641 303,622 331,586 318,583 329,563
-521,509 538,510 520,623 509,593
+1103,575 1142,546 1119,534 1124,527 1169,519 1220,477 1241,452 1229,419 1220,370 1253,338 1286,324 1306,302 1336,316 1332,347 1350,351 1366,311 1339,287 1323,250 1334,218 1395,182 1422,173 1469,207 1448,236 1478,229 1485,169 1503,107 1521,114 1511,148 1519,175 1544,216 1518,244 1520,291 1577,267 1620,327 1637,422 1594,448 1535,439 1494,474 1453,538 1464,564 1397,593 1329,603 1267,686 1260,615 1204,623 1153,642 1090,672 1061,661 1107,630 1081,612 1148,618 1165,579 1186,551 1136,581
 
-scene|Station Eleven|Station 11;Station Onze;Station eleven la série;La Station onze;Station11;Station Eleven HBO|1434|747
-La roulotte de théâtre qui fuit avec les voyageurs
+scene|Station Eleven|Station 11;Station Onze;Station eleven la série;La Station onze;Station11;Station Eleven HBO|1490|729
+La musicienne aux deux masques et au portrait
 La Symphonie itinérante joue Shakespeare vingt ans après une pandémie.
-Sur la route, musiciens et comédiens répètent encore Hamlet. Pour cette troupe, survivre ne suffit pas.
+Un violon, deux masques et un portrait de Shakespeare. La Symphonie itinérante joue de ville en ville vingt ans après la pandémie.
 Sweet Tooth|The Leftovers|Y, le dernier homme
-888,808 902,760 911,742 905,712 926,725 936,709 948,723 983,715 1028,730 1060,766 1088,771 1137,757 1163,740 1170,704 1178,680 1164,685 1186,646 1223,617 1248,575 1279,557 1310,558 1318,576 1357,546 1376,548 1378,568 1381,545 1416,530 1451,540 1494,529 1564,534 1576,550 1630,559 1669,570 1672,941 1334,941 1290,913 1247,941 1207,941 1218,909 1192,888 1169,941 1145,941 1124,909 1117,941 1077,941 1087,902 1039,895 1033,941 1016,941 997,908 967,920 954,941 932,941 949,908 964,879 956,853 920,829 895,837
-938,806 951,783 961,798 966,821 951,841 927,825
-1031,773 1107,781 1151,761 1165,749 1164,803 1123,794 1091,788
+1225,941 1232,809 1298,711 1307,672 1371,604 1417,602 1473,570 1478,533 1500,482 1537,447 1597,452 1623,469 1655,501 1664,552 1620,608 1653,592 1637,732 1640,900 1589,941
+1475,0 1671,0 1671,475 1647,441 1608,197 1545,120 1541,111 1492,95
