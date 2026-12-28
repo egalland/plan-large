@@ -1,4 +1,4 @@
-/* Plan Large — cinéma, jeux vidéo et séries, dix titres par fresque. */
+/* Plan Large — cinéma, jeux vidéo, séries et animation, dix titres par fresque. */
 (() => {
  'use strict';
  const scenes=globalThis.PL_SCENES, E=globalThis.PL, $=id=>document.getElementById(id);
@@ -29,28 +29,35 @@
  const categories={
   cinema:{label:'Cinéma',unit:'film',plural:'films',symbol:'album',items:scenes.filter(s=>s.category==='cinema')},
   'jeux-video':{label:'Jeux vidéo',unit:'jeu',plural:'jeux',symbol:'pad',items:scenes.filter(s=>s.category==='jeux-video')},
-  series:{label:'Séries',unit:'série',plural:'séries',symbol:'tv',items:scenes.filter(s=>s.category==='series')}
+  series:{label:'Séries',unit:'série',plural:'séries',symbol:'tv',items:scenes.filter(s=>s.category==='series')},
+  animation:{label:'Animation',long:'Dessins animés et animés',unit:'dessin animé',plural:'dessins animés',symbol:'paint',items:scenes.filter(s=>s.category==='animation')}
  };
  const whole={label:'Général',unit:'titre',plural:'titres',symbol:'trophy',items:scenes};
  const info=key=>categories[key]||whole;
  let category='cinema';
  const edition=()=>categories[category];
- const unit=()=>edition().unit;
+ const isAnime=()=>category==='animation'&&scene?.anime;
+ const unit=()=>isAnime()?'animé':edition().unit;
  const album=()=>edition().symbol;
  const foundWord=()=>category==='series'?'trouvée':'trouvé';
- const titleLabel=()=>category==='series'?'Titre de la série':'Titre du '+unit();
+ const titleLabel=()=>category==='series'?'Titre de la série':isAnime()?'Titre de l’animé':'Titre du '+unit();
  function nextCategory(){
   const keys=Object.keys(categories),i=keys.indexOf(category);
   return [...keys.slice(i+1),...keys.slice(0,i)].find(k=>{
    const {found,max}=categoryScore(k);return found<max;
   });
  }
- const collectionTitle=()=>'Mes '+edition().plural;
- const howMany=(n,key=category)=>n+' '+(n>1?info(key).plural:info(key).unit);
+ const collectionTitle=()=>category==='animation'?'Mes titres':'Mes '+edition().plural;
+ const howMany=(n,key=category,art=null)=>{
+  if(key==='animation'&&art?.anime)return n+(n>1?' animés':' animé');
+  if(key==='animation'&&!art)return n+(n>1?' titres':' titre');
+  return n+' '+(n>1?info(key).plural:info(key).unit);
+ };
  const inGroup=(items,id)=>items.find(s=>s.id===id);
  const categoryScore=(key=category,boards=progress.boards)=>E.summary(boards,scenes,key);
  function route(){
   const target=(window.location?.hash||'').slice(1).split('/');
+  if(['animes','dessins-animes','dessins-animes-et-animes'].includes(target[0]))target[0]='animation';
   if(!Object.hasOwn(categories,target[0]))return null;
   return {key:target[0],id:target[1]};
  }
@@ -72,7 +79,7 @@
  function tabs(key,action,all=false){
   const options=all?['all',...Object.keys(categories)]:Object.keys(categories);
   return '<div class="editions switcher" role="group" aria-label="Catégorie">'+options.map(k=>
-   '<button type="button" data-act="'+action+'" data-id="'+k+'" aria-pressed="'+(k===key)+'">'+icon(info(k).symbol)+'<span>'+info(k).label+'</span></button>').join('')+'</div>';
+   '<button type="button" data-act="'+action+'" data-id="'+k+'" title="'+(info(k).long||info(k).label)+'" aria-pressed="'+(k===key)+'">'+icon(info(k).symbol)+'<span>'+info(k).label+'</span></button>').join('')+'</div>';
  }
  const points=n=>n.toLocaleString('fr-FR')+' pts';
  const txt=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -91,7 +98,7 @@
   toastTimer=setTimeout(()=>{node.hidden=true},3500);
  }
  const answerFor=f=>answers[f.id]||{};
- const titleOf=f=>answerFor(f).title||(category==='series'?'Série trouvée':category==='cinema'?'Film trouvé':'Jeu trouvé');
+ const titleOf=f=>answerFor(f).title||(category==='series'?'Série trouvée':category==='cinema'?'Film trouvé':isAnime()?'Animé trouvé':category==='animation'?'Dessin animé trouvé':'Jeu trouvé');
  function soundState(){
   const b=$('sound');
   b.innerHTML=icon(sound?'sound':'mute');
@@ -163,12 +170,12 @@
  const entrance=$('entrance'),start=$('start'),alias=$('alias'),cookie=$('cookie'),startError=$('startError'),play=$('play');
  const nameRule='Utilise 3 à 20 caractères, avec au moins une lettre. Essaie un autre pseudo si ce nom est réservé.';
  function poster(){
-  const link=route()||initialLink;
+  const link=route()||initialLink||(!offline&&!pref('derniere')?{key:'animation'}:null);
   const s=link?lastScene(link.key,link.id):inGroup(scenes,progress.scene)||scenes[0];
   const cat=info(s.category);
   document.body.dataset.category=s.category;
   $('entry-art').style.setProperty('--poster','url("'+s.src+'")');
-  $('entry-edition').textContent=cat.label+'  ·  '+num(cat.items.indexOf(s)+1)+' / '+cat.items.length;
+  $('entry-edition').textContent=(cat.long||cat.label)+'  ·  '+num(cat.items.indexOf(s)+1)+' / '+cat.items.length;
   $('entry-scene').textContent=s.name;
   document.title='Plan Large — '+cat.label;
  }
@@ -247,7 +254,7 @@
    else{
     await api({action:'begin',nickname,cookieAccepted});
     const result=await api({action:'register',nickname,cookieAccepted});
-    activate(result.profile);
+    activate(result.profile,route()||{key:'animation'});
    }
   }catch(e){
    if(!player){checkEntry();startError.textContent=e.message}
@@ -323,7 +330,7 @@
  function covers(key=category){
   return info(key).items.map((s,i)=>{
    const b=progress.boards[s.id],n=b.done.length,all=n===s.films.length;
-   return '<button class="cover'+(s===scene?' current':'')+'" data-act="scene" data-id="'+s.id+'" style="--color:'+s.color+'" '+(scene===s?'aria-current="true"':'')+' aria-label="'+txt(s.name+', '+howMany(n,key)+' sur 10, '+points(E.score(b)))+'">'+
+   return '<button class="cover'+(s===scene?' current':'')+'" data-act="scene" data-id="'+s.id+'" style="--color:'+s.color+'" '+(scene===s?'aria-current="true"':'')+' aria-label="'+txt(s.name+', '+howMany(n,key,s)+' sur 10, '+points(E.score(b)))+'">'+
     '<span class="art-crop"><img loading="lazy" decoding="async" src="'+txt(s.preview||s.src)+'" alt=""><span class="chip">'+(all?icon('check'):'')+n+' / 10</span></span>'+
     '<span class="cover-foot"><span>'+num(i+1)+'</span>'+txt(s.name)+'</span><span class="style">'+txt(s.style)+'<em>'+points(E.score(b))+'</em></span></button>';
   }).join('');
@@ -332,8 +339,8 @@
   if(!coverBuilt&&getComputedStyle($('shelf')).display!=='none'){
    $('covers').innerHTML=covers();coverBuilt=true;
   }
-  $('shelfTitle').textContent=edition().label;
-  $('total').textContent=count()+' / '+maximum()+' '+edition().plural;
+  $('shelfTitle').textContent=edition().long||edition().label;
+  $('total').textContent=count()+' / '+maximum()+' '+(category==='animation'?'titres':edition().plural);
  }
  function score(){
   const n=board.done.length;
@@ -354,7 +361,7 @@
  function shineUI(){
   const btn=$('shine');
   $('shineText').textContent=done()?'Terminé':show?'Masquer':'Éclairer';
-  btn.title=done()?'Les dix '+edition().plural+' sont '+foundWord()+'s':show?'Masquer les zones restantes':'Éclairer les zones restantes';
+  btn.title=done()?'Les dix '+(isAnime()?'animés':edition().plural)+' sont '+foundWord()+'s':show?'Masquer les zones restantes':'Éclairer les zones restantes';
   btn.setAttribute('aria-label',btn.title);
   btn.setAttribute('aria-pressed',String(show&&!done()));
   btn.disabled=done();
@@ -496,7 +503,7 @@
   shapes.setAttribute('width',s.w);shapes.setAttribute('height',s.h);
   loadPicture();outlines();
   size(true);score();
-  save();say(s.name+'. '+howMany(board.done.length)+' sur dix.');
+  save();say(s.name+'. '+howMany(board.done.length,category,s)+' sur dix.');
   window.scrollTo({top:0,behavior:'instant'});
  }
  let clickPoint=null,byKeys=false;
@@ -644,7 +651,7 @@
  }
  function gallery(key=category){
   const totals=categoryScore(key);
-  openDialog('gallery','Les fresques',tabs(key,'filter-series')+'<div class="headline">'+icon(info(key).symbol)+'<span><strong>'+totals.found+' / '+totals.max+'</strong> '+info(key).plural+'</span><strong>'+points(totals.points)+'</strong></div><div class="covers">'+covers(key)+'</div>');
+  openDialog('gallery',info(key).long||'Les fresques',tabs(key,'filter-series')+'<div class="headline">'+icon(info(key).symbol)+'<span><strong>'+totals.found+' / '+totals.max+'</strong> '+(key==='animation'?'titres':info(key).plural)+'</span><strong>'+points(totals.points)+'</strong></div><div class="covers">'+covers(key)+'</div>');
  }
  function collection(){
   const found=board.done.map(findFilm);
@@ -654,16 +661,16 @@
   });
   const left=10-list.length;
   openDialog('collection',collectionTitle(),'<div class="headline"><span>'+txt(scene.name)+' · <strong>'+found.length+' / 10</strong></span><strong>'+points(E.score(board))+'</strong></div><ol class="list">'+list.join('')+'</ol>'+
-   (left?'<p class="missing">'+howMany(left)+' à découvrir</p>':'')+
+   (left?'<p class="missing">'+howMany(left,category,scene)+' à découvrir</p>':'')+
    '<div class="chooser">'+act('ranking',offline?'Mon score':'Classement','trophy','ghost')+act('gallery','Fresques','grid','accent')+'</div>');
  }
  function help(){
   const line=(i,t,p)=>'<div class="guide-line">'+icon(i)+'<div><strong>'+t+'</strong>'+p+'</div></div>';
-  openDialog('help','Comment jouer ?',line('spark','10 '+edition().plural+' par fresque',usingTouch?'Touche une silhouette. Pince pour zoomer.':'Clique sur un détail lumineux et saisis le titre. Molette pour zoomer, glisser pour se déplacer.')+
+  openDialog('help','Comment jouer ?',line('spark',howMany(10,category,scene)+' par fresque',usingTouch?'Touche une silhouette. Pince pour zoomer.':'Clique sur un détail lumineux et saisis le titre. Molette pour zoomer, glisser pour se déplacer.')+
   line('pen','Les petites fautes sont permises.','Les sigles, les titres courts et les titres originaux sont souvent acceptés.')+
   line('star','100 points par '+unit(),'−10 par erreur, −20 pour l’indice et −40 pour les quatre choix. Une aide se paie une seule fois. Essais illimités, minimum zéro.')+
   line('check','Déjà '+foundWord(),'Un fin liseré vert marque les zones résolues. Touche le compteur pour revoir tes titres.')+
-  line('trophy','60 000 points en jeu',offline?'Ton score reste dans ce navigateur.':'Le classement général additionne tes points des trois catégories. Chacune peut rapporter 20 000 points.')+
+  line('trophy',(maxAll*100).toLocaleString('fr-FR')+' points en jeu',offline?'Ton score reste dans ce navigateur.':'Le classement général additionne tes points des quatre catégories. Chacune peut rapporter 20 000 points.')+
   act('modal-close','Jouer','arrow','accent wide'));
  }
  const siteUrl='https://plan-large.emmanuel-galland117.chatgpt.site';
@@ -728,7 +735,7 @@
    if(!modal.open||modal.dataset.view!=='ranking'||ticket!==rankingRequest)return;
    const row=a=>'<li class="rank-line'+(a.nickname===player?.nickname?' me':'')+'"><span>'+a.place+'</span><strong>'+txt(a.nickname)+'</strong><span>'+a.found+'/'+max+'</span><b>'+points(a.points)+'</b></li>';
    const mine=r.mine&&!r.rows.some(p=>p.nickname===r.mine.nickname);
-   const intro=r.mine?'':'<p class="note">Trouve '+(key==='series'?'ta première série':'ton premier '+info(key).unit)+' pour entrer au classement.</p>';
+   const intro=r.mine?'':'<p class="note">Trouve '+(key==='series'?'ta première série':key==='animation'?'ton premier titre':'ton premier '+info(key).unit)+' pour entrer au classement.</p>';
    const pages=(page||r.more)?'<div class="chooser">'+act('rpage','Précédent','left','ghost','data-page="'+(page-1)+'" '+(!page?'disabled':''))+act('rpage','Suivant','right','ghost','data-page="'+(page+1)+'" '+(!r.more?'disabled':''))+'</div>':'';
    body.innerHTML=filters+(r.rows.length?'<ol class="ranks">'+r.rows.map(row).join('')+'</ol>':'<div class="empty-rank">'+icon('trophy')+'<strong>La première place est libre.</strong></div>')+
     (mine?'<ol class="ranks personal">'+row(r.mine)+'</ol>':'')+pages+intro+

@@ -1,0 +1,94 @@
+La dernière passerelle|Sable coloré ratissé|Devant le feu, toute la vallée se précipite sur le seul passage encore intact. Un coup de patte de trop et le tronc se fend au-dessus du torrent.|#ffb347|50 49 1.65
+
+lisiere|Bambi|Bambi Disney;Bambi 1942;Bambi 1;Bambi et Panpan|86|191
+Le faon, le lapin et la mouffette à la lisière du brasier
+Un petit prince de la forêt apprend à marcher, puis à parler, sous les yeux de Panpan.
+Le faon Bambi fuit le feu avec les deux compagnons de son enfance, Panpan le lapin et Fleur la mouffette.
+Rox et Rouky|Les Rebelles de la forêt|Prince des glaces
+8,225 26,207 48,183 41,173 58,175 69,167 109,178 116,171 100,163 98,145 117,152 118,140 137,155 151,159 161,181 149,188 141,184 123,206 125,216 151,242 145,251 126,231 146,258 133,252 101,219 81,214 66,211 39,234 29,231 45,211 34,213
+152,244 158,230 171,216 192,207 173,199 166,188 172,183 191,201 182,185 195,185 204,204 218,218 210,231 200,229 225,255 219,261 200,249 190,236 176,244 155,241
+227,234 239,214 218,218 245,205 226,204 250,194 237,184 267,191 261,180 294,199 302,227 321,231 336,230 353,244 344,256 331,253 349,273 335,272 329,278 300,264 275,260 252,267 273,247 271,233 255,225 230,239
+
+bride|Spirit, l’étalon des plaines|Spirit;Spirit l’étalon des plaines;L’étalon des plaines;Spirit Stallion of the Cimarron;Stallion of the Cimarron;Spirit 1;Spirit l’étalon;Spirit le cheval|565|180
+Le mustang qui laisse derrière lui une selle et une corde rompue
+Un jeune Lakota et un cheval sauvage ont la même idée en tête, échapper à la cavalerie américaine.
+La robe couleur de miel, les crins noirs et la selle vide évoquent le mustang qui refuse de se laisser dompter.
+La Ferme se rebelle|Le Roi et l’Oiseau|Le Petit Cheval bossu
+296,186 350,167 317,166 361,146 343,138 369,132 396,127 439,142 467,142 487,162 511,153 552,154 494,129 524,130 498,116 545,113 525,102 594,106 576,91 614,94 644,89 670,100 683,117 694,112 690,128 715,166 709,182 699,182 673,168 659,159 633,181 623,193 659,194 665,203 659,234 631,252 635,235 646,223 648,207 638,209 617,234 592,244 602,230 622,211 547,224 509,211 469,225 417,260 402,257 466,209 403,243 367,247 379,232 409,227 428,206 453,202 465,177 484,162 447,168 418,189 370,191 354,184 324,189
+358,264 392,263 419,262 451,264 481,244 494,250 513,283 529,304 500,299 483,289 454,302 431,286 406,294 389,279 367,282
+502,250 516,263 563,248 594,258 609,262 622,259 617,267 627,273 614,275 622,287 599,281 584,263 552,256 515,268 505,263
+
+gland|L’Âge de glace|Age de glace;L’age de glace 1;Age de glace 1;Ice Age;Ice Age 1;L’âge de glace le film;LADG;ADG;L’age de glace Scrat|810|200
+Le mammouth dans le lac gelé et le minuscule écureuil au gland
+Il suffit que ce petit animal tente de faire ses réserves pour provoquer une catastrophe géologique.
+Pendant que Manny guide le groupe à travers les glaces, l’écureuil Scrat s’obstine à récupérer son gland.
+Les Croods|Dinosaure|Frère des ours
+705,218 716,196 742,166 786,154 814,151 844,143 872,152 883,167 902,212 914,194 906,182 923,193 922,213 900,228 886,222 886,240 860,256 844,231 809,249 783,231 759,252 713,233 730,195
+889,250 915,259 921,242 940,228 935,217 948,211 965,217 968,228 978,213 987,212 985,223 994,235 993,256 980,271 958,270 948,260 920,275 919,262 898,263
+877,204 888,216 881,200 877,191
+
+chaine|Rio|Rio 1;Rio 2011;Rio Blu;Rio le film;Blu et Perla|1229|112
+Deux aras bleus reliés par une chaînette au-dessus d’une statue
+Le dernier mâle de son espèce a grandi dans le Minnesota. Mauvaise nouvelle pour sa compagne, il ne sait pas voler.
+Les braconniers ont attaché Blu à Perla. Les deux aras doivent traverser Rio de Janeiro ensemble pour retrouver leur liberté.
+Le Voyage de Ricky|Drôles d’oiseaux|Les Trois Caballeros
+1077,95 1123,70 1143,79 1180,106 1206,115 1182,95 1153,78 1165,71 1142,57 1154,50 1130,36 1151,34 1132,18 1154,23 1140,4 1173,12 1192,25 1224,36 1242,51 1247,73 1272,63 1289,60 1306,76 1302,94 1276,102 1235,123 1271,146 1308,138 1337,114 1290,122 1290,111 1333,96 1310,52 1321,47 1306,29 1323,33 1310,16 1326,20 1320,4 1334,17 1338,5 1373,39 1384,73 1408,65 1424,74 1427,95 1416,91 1383,108 1348,117 1316,140 1276,152 1251,149 1223,134 1196,136 1177,158 1133,167 1158,149 1133,145 1154,130 1108,145 1136,120 1083,146 1102,114 1075,128 1114,99
+1376,151 1385,146 1387,142 1398,144 1399,148 1409,149 1406,154 1399,155 1399,173 1386,177 1387,155
+
+falaise|Le Roi Lion|Roi Lion;The Lion King;Lion King;Le roi lion 1;Le Roi Lion Disney;Le Roi Lion 1994;Lion King 1994;LRL;Simba|1582|149
+Le singe au museau coloré qui agrippe le petit fauve
+Son père lui promet que tout ce que touche la lumière sera un jour à lui.
+Le sage Rafiki présente le lionceau Simba aux animaux de la savane depuis le rocher des Lions.
+Kimba, le lion blanc|Le Livre de la jungle|Mufasa, le roi lion
+1352,248 1371,240 1384,246 1395,260 1403,256 1410,242 1452,211 1441,201 1457,192 1476,179 1503,175 1503,191 1520,177 1536,149 1522,137 1526,111 1547,82 1565,81 1586,101 1610,104 1646,131 1668,175 1660,210 1641,222 1588,223 1564,223 1584,190 1582,173 1518,222 1483,236 1457,258 1456,272 1434,287 1410,282 1409,305 1402,313 1393,297 1397,271 1383,264 1376,250 1354,257
+1493,205 1499,213 1519,200 1548,188 1556,170 1520,199
+
+plume|Dumbo|Dumbo Disney;Dumbo l’éléphant;Dumbo 1941;Dumbo l’éléphant volant;L’éléphant volant|306|389
+L’éléphanteau aux oreilles déployées et à la plume noire
+La petite souris du cirque le laisse croire qu’il a besoin d’une plume pour décoller.
+Moqué à cause de ses oreilles, Dumbo découvre qu’elles peuvent lui servir d’ailes. La plume l’aide à prendre confiance.
+Horton|Babar, le film|L’Éléphant bleu
+34,536 63,488 104,442 43,375 87,346 130,320 168,305 207,299 238,315 249,331 296,307 351,323 373,348 377,387 399,367 431,344 375,327 344,302 372,304 363,292 408,297 435,329 435,343 446,342 459,366 450,372 456,383 443,380 429,364 402,409 405,441 342,483 370,504 367,524 337,541 312,533 307,508 300,541 279,552 255,546 236,519 195,527 153,561 110,544 141,502 77,546 57,538 48,553
+346,434 376,432 357,443
+
+brindille|Kung Fu Panda|KungFu Panda;Kungfupanda;Kung Fu Panda 1;Kung Fu Panda Po;KFP;KFP1;Koung fou panda|685|442
+Le coup de patte en plein vol et le panier de raviolis
+Fils d’un vendeur de nouilles, il est choisi contre toute attente pour devenir le Guerrier Dragon.
+Maître Shifu utilise les raviolis pour entraîner Po. La branche cassée trahit les progrès du panda.
+Les Cinq Légendes|Panda Petit Panda|Karaté Mouton
+506,440 510,407 536,375 568,361 585,364 583,384 559,397 591,392 596,355 580,343 581,322 603,311 618,319 649,315 659,304 676,307 679,320 696,345 694,355 722,360 774,375 841,342 876,324 895,332 908,351 899,378 836,419 764,494 719,514 691,540 695,557 656,559 630,566 627,546 642,526 646,488 609,459 594,441 540,445
+434,505 445,480 473,458 504,449 535,460 534,477 523,497 544,491 558,499 570,533 550,549 494,563 477,543 451,541
+538,486 545,470 563,467 578,482 570,500 554,495
+565,516 573,501 589,496 602,504 603,519 594,537 575,535
+597,542 606,526 619,522 628,538 624,554 613,559
+683,260 714,250 772,293 756,258 783,274 796,293 832,301 802,262 833,274 842,302 869,310 847,292 861,289 890,309 913,319 948,335 974,315 1006,309 1021,280 1057,267 1093,236 1081,262 1102,255 1066,286 1132,264 1155,271 1134,282 1101,277 1073,294 1083,301 1044,300 1074,315 1081,350 1054,332 1042,304 1005,317 969,340 981,364 967,388 949,369 942,395 931,367 922,369 917,341 888,322 832,318 813,336 762,337 791,317 829,313 763,302 734,330 719,325 740,305 682,305 702,290 741,282 761,296 734,273
+935,401 950,395 944,404 912,437
+874,419 884,440 845,481 858,443
+894,479 922,473 902,494 878,505
+
+caisse|Madagascar|Madagascar 1;Madagascar 2005;Madagascar Dreamworks;Madagascar le film;Madagascar les animaux du zoo|1187|460
+Les manchots qui poussent une caisse où se serrent un zèbre et une girafe
+Partis du zoo de Central Park, quatre amis échouent sur une île de l’océan Indien.
+Marty le zèbre et Melman la girafe sont expédiés en caisse. Les manchots, eux, prennent le contrôle du navire.
+The Wild|Les Pingouins de Madagascar|La Ferme se rebelle
+958,525 972,508 1009,385 1082,379 1117,336 1162,275 1213,246 1193,226 1214,224 1216,207 1242,214 1267,199 1281,212 1303,210 1314,221 1291,231 1311,236 1302,245 1261,256 1224,304 1175,355 1191,382 1224,329 1236,305 1231,297 1254,292 1275,280 1306,278 1328,275 1334,287 1314,300 1329,308 1328,317 1300,314 1274,327 1274,361 1292,364 1299,379 1316,376 1320,427 1348,428 1344,416 1324,406 1343,404 1370,394 1377,412 1401,422 1392,414 1379,391 1406,397 1436,417 1460,417 1435,401 1465,400 1486,406 1524,455 1516,466 1479,472 1464,468 1445,481 1420,477 1404,488 1370,488 1347,495 1325,495 1307,505 1083,537 1060,533 1052,498 1029,530
+1326,445 1349,449 1367,478 1328,493
+1399,441 1415,454 1427,469 1412,475
+1451,432 1471,436 1488,461 1471,465
+
+nageur|Le Voyage d’Arlo|Voyage d’Arlo;Arlo;Le voyage de Arlo;The Good Dinosaur;Le bon dinosaure;Arlo et Spot;Le voyage d’Arlo Pixar|447|662
+Le petit humain accroché à la tête d’un dinosaure vert
+Dans ce monde, l’astéroïde qui devait faire disparaître les dinosaures a manqué la Terre.
+Arlo, un jeune apatosaure emporté par une rivière, tente de rentrer chez lui avec Spot, un petit garçon sauvage.
+Le Petit Dinosaure et la Vallée des merveilles|Dinosaure|Dino et la machine à remonter le temps
+68,828 93,788 149,753 244,727 320,743 354,729 384,690 404,641 374,623 345,665 332,670 325,681 311,683 319,651 308,649 282,663 274,682 257,683 259,665 275,647 296,641 304,611 288,616 306,593 346,575 363,571 340,550 379,529 395,522 424,534 432,550 423,585 414,594 452,616 484,613 507,601 527,604 537,624 519,642 537,636 540,645 523,671 482,693 447,727 418,816 436,868 402,867 363,887 300,877 207,877 217,835 138,855 95,846
+400,622 419,611 444,624 428,638
+
+radeau|Zootopie|Zootopia;Zootropolis;Zootopie Disney;Zootopie 1;Zootopia 1;Zootopie 2016;Zootopie Judy Hopps|1175|657
+La lapine en uniforme, le renard à cravate et la glace en forme de patte
+La première lapine de la police municipale a quarante-huit heures pour retrouver une loutre disparue.
+Judy Hopps surprend le renard Nick Wilde en pleine revente de glaces en forme de patte. La carotte est un clin d’œil au stylo enregistreur de la policière.
+Tous en scène|Les Bad Guys|Robin des Bois
+889,865 912,819 946,816 946,796 979,777 1041,786 1081,775 1109,737 1116,702 1061,662 1029,693 1017,685 1048,647 977,615 1011,615 1056,622 1072,634 1083,649 1124,664 1138,661 1125,635 1134,627 1121,611 1144,603 1160,581 1195,548 1205,557 1212,582 1237,556 1259,551 1268,562 1250,604 1213,632 1214,661 1201,674 1221,689 1246,712 1269,756 1262,778 1293,765 1279,729 1260,723 1277,696 1313,679 1353,664 1326,605 1365,623 1411,618 1431,594 1436,642 1461,672 1450,681 1426,679 1441,694 1429,700 1467,690 1494,702 1496,723 1477,737 1464,731 1412,761 1452,785 1469,803 1479,803 1466,780 1467,750 1492,734 1504,742 1523,740 1538,770 1522,807 1586,810 1621,849 1583,865 1434,880 1356,878 1284,876 1190,933 1132,904 1146,883 997,890 943,874
+1220,736 1237,748 1246,774 1211,779
+1123,814 1163,804 1193,819 1112,827

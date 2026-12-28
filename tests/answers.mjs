@@ -4,8 +4,8 @@ import assert from 'node:assert/strict';
 const {PL:E}=globalThis,all=scenes.flatMap(s=>s.films);
 const ts=Date.now();
 let explicit=0,aliasCount=0,shortCount=0;
-assert.equal(new Set(all.map(f=>f.id)).size,600);
-const groups=Object.fromEntries(['cinema','jeux-video','series'].map(type=>[type,scenes.filter(s=>s.category===type).flatMap(s=>s.films)]));
+assert.equal(new Set(all.map(f=>f.id)).size,800);
+const groups=Object.fromEntries(['cinema','jeux-video','series','animation'].map(type=>[type,scenes.filter(s=>s.category===type).flatMap(s=>s.films)]));
 for(const items of Object.values(groups)){
  assert.equal(items.length,200);
  assert.equal(new Set(items.map(f=>f.title)).size,200);
@@ -40,13 +40,45 @@ for(const [token,ids] of Object.entries(shortcuts)){
  assert.deepEqual(hits.map(f=>f.id).sort(),[...ids].sort());
  assert.equal(new Set(hits.map(f=>f.id.split('-')[0])).size,hits.length);
 }
-for(const type of ['jeux-video','series'])for(const f of groups[type]){
+for(const type of ['jeux-video','series','animation'])for(const f of groups[type]){
  for(const o of groups[type])if(f!==o)assert(!E.accepts(f,o.title),f.title+' accepte '+o.title);
 }
-for(const f of groups.series)for(const alt of f.aliases){
- for(const other of groups.series)if(other!==f)assert(!E.accepts(other,alt),other.title+' accepte '+alt+' ('+f.title+')');
+for(const type of ['series','animation'])for(const f of groups[type])for(const alt of f.aliases){
+ for(const other of groups[type])if(other!==f)assert(!E.accepts(other,alt),other.title+' accepte '+alt+' ('+f.title+')');
 }
 const cases={
+ 'riso-famille':['Spy x Family','Spy × Family','spy family','SXF'],
+ 'riso-seau':['Ranma 1/2','Ranma ½','Ranma un demi'],
+ 'riso-pyramide':['YGO','Yu Gi Oh'],
+ 'boiseries-tampon':['Astérix','Astérix et Obélix','les douze travaux','12 travaux'],
+ 'batik-bains':['Chihiro','Spirited Away'],
+ 'neons-egouts':['TMNT','Tortues ninja'],
+ 'laque-cle':['Sakura','Cardcaptor Sakura','CCS'],
+ 'cyan-banane':['Steins;Gate','Steins Gate','SG'],
+ 'cyan-prise':['Evangelion','NGE'],
+ 'argile-cercle':['FMA','FMAB','Full metal alchemist'],
+ 'argile-tour':['Sword Art Online','S.A.O.'],
+ 'argile-plat':['Gloutons et Dragons','Dungeon Meshi'],
+
+ 'feutrine-pupitre':['inside out','Vice-vérsa','le dessin animé vice versa'],
+ 'feutrine-portes':['monstres & cie','monstres et compagnie','Monsters Inc.'],
+ 'feutrine-pousse':['WALL•E','Walle','Wall-E','wall.e'],
+ 'bronze-perles':['D.B.Z.','le manga dragon ball','l’animé Dragon Ball Z','DragonballZ'],
+ 'bronze-spirale':['Naruto','Naruto Shippuuden','Naruto Shipudden'],
+ 'bronze-canne':['HxH','H × H','Hunter X Hunter','Hunter Hunter'],
+ 'bronze-bandeau':['jjk','Jujutsu Kaisen','Jujutsu kaisen'],
+ 'bronze-etoile':['Jojo','JJBA','jojo’s bizarre adventure'],
+ 'cristal-givre':['frozen','Reine des neiges','La reine des neiges !'],
+ 'cristal-lampe':['aladin','Aladdin'],
+ 'cristal-rouet':['Sleeping Beauty','La belle au bois dorman'],
+ 'confettis-traineau':['monsieur Jack','l’étrange Noël de Mr Jack','Nightmare Before Christmas'],
+ 'confettis-secours':['BH6','Big Hero Six','les nouveaux héros'],
+ 'confettis-spirale':['Vaïana','Moana','Vaiana la légende du bout du monde'],
+ 'confettis-flamme':['encanto','la famille madrigal'],
+ 'sables-bride':['Spirit','Spirit l’étalon des plaines'],
+ 'sables-gland':['L age de glace','Ice Age'],
+ 'sables-radeau':['Zootopia','zootopie','zootropolis'],
+
  'lucioles-faille':['Stranger Thigns','Stranger things','Stranger Thing','ST','la série stranger things'],
  'lucioles-archet':['Wednesday','Mercredi Addams','mercerdi'],
  'lucioles-grimoire':['Charmde','charmed'],
@@ -178,7 +210,7 @@ for(const g of negatives){
  const matched=E.identify(scenes.slice(0,6).flatMap(s=>s.films),g);
  if(matched){console.log('Faux positif',g,'→',matched.id);issues++}
 }
-for(const [id,wrong] of [['orbite-feu','The Outer Worlds'],['recolte-livraisons','Payday'],['braquage-masques','Hay Day'],['canopee-tuyau','Mario Kart'],['desert-carton','GTA'],['palier-parapluie','HIMYF'],['palier-parapluie','How I Met Your Father'],['lagon-jurassique','Westworld'],['vitre-atelier','The Lost World'],['hopital-standard','HPI'],['lucioles-passage','Ozark'],['lucioles-archet','Jeudi'],['friche-grille','Fear the Walking Dead'],['archipel-reportage','The Adventures of Sinbad']]){
+for(const [id,wrong] of [['patchwork-carte','Daria la série'],['graffiti-crayon','Dora la série'],['neons-projecteur','X Men The Animated Series'],['neons-ondes','Batman The Animated Series'],['neons-toile','Les aventures de Peter Pan'],['cristal-crochet','Les Aventures de Spider-Man'],['feutrine-pousse','Wallace et Gromit'],['bronze-perles','DBX'],['bronze-bandeau','JJB'],['bronze-spirale','Boruto'],['cristal-givre','Frozen 2'],['sables-chaine','Rio 2'],['orbite-feu','The Outer Worlds'],['recolte-livraisons','Payday'],['braquage-masques','Hay Day'],['canopee-tuyau','Mario Kart'],['desert-carton','GTA'],['palier-parapluie','HIMYF'],['palier-parapluie','How I Met Your Father'],['lagon-jurassique','Westworld'],['vitre-atelier','The Lost World'],['hopital-standard','HPI'],['lucioles-passage','Ozark'],['lucioles-archet','Jeudi'],['friche-grille','Fear the Walking Dead'],['archipel-reportage','The Adventures of Sinbad']]){
  assert.equal(E.accepts(all.find(f=>f.id===id),wrong),false,id+' refuse '+wrong);
 }
 console.log('Titres et variantes',aliasCount,'tests explicites',explicit,'refus attendus',negatives.length,'sigles exacts',shortCount,'durée',Date.now()-ts,'ms');

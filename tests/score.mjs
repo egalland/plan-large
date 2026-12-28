@@ -109,7 +109,7 @@ test('un score plancher à zéro laisse le film et la fresque accessibles',async
  assert.equal((await a.ranking()).d.mine.found,1);
 });
 
-test('les 600 titres peuvent être résolus avec 60 000 points et les 1 800 mauvaises propositions sont refusées',async t=>{
+test('les 800 titres peuvent être résolus avec 80 000 points et les 2 400 mauvaises propositions sont refusées',async t=>{
  const a=session(database(t));await a.create('Projection');
  let n=0;
  for(const scene of films)for(const f of scene.films){
@@ -123,11 +123,11 @@ test('les 600 titres peuvent être résolus avec 60 000 points et les 1 800 mauv
   n++;
  }
  const data=(await a.ranking()).d;
- assert.equal(data.mine.points,60000);assert.equal(data.mine.found,n);assert.equal(n,600);
+ assert.equal(data.mine.points,80000);assert.equal(data.mine.found,n);assert.equal(n,800);
  const saved=(await a.call()).d.profile;
- assert.equal(E.total(saved.boards),60000);
- assert.deepEqual(saved.last,{cinema:'envol','jeux-video':'concert',series:'frontiere'});
- for(const key of ['cinema','jeux-video','series']){
+ assert.equal(E.total(saved.boards),80000);
+ assert.deepEqual(saved.last,{cinema:'envol','jeux-video':'concert',series:'frontiere',animation:'argile'});
+ for(const key of ['cinema','jeux-video','series','animation']){
   const board=(await a.ranking(0,key)).d;
   assert.equal(board.mine.found,200);assert.equal(board.mine.points,20000);
   assert.deepEqual(board.rows,[board.mine]);
@@ -180,12 +180,12 @@ test('l’ancienne partie cinéma reste intacte quand on rejoint la série jeux 
  const current=(await a.call()).d.profile;
  assert.equal(current.scene,'canopee');assert.deepEqual(current.boards[first.id],movie);
  assert.equal(current.answers[film.id].title,film.title);assert.equal(current.answers[firstGame.id].title,firstGame.title);
- assert.deepEqual(current.last,{cinema:'noce','jeux-video':'canopee',series:'lucioles'});
+ assert.deepEqual(current.last,{cinema:'noce','jeux-video':'canopee',series:'lucioles',animation:'feutrine'});
 });
 
 test('ni les anciennes commandes ni un score fourni par le navigateur ne donnent accès aux réponses',async t=>{
  const db=database(t),a=session(db),s=films.find(s=>s.id==='lucioles'),f=s.films[0];
- const forged={scene:s.id,film:f.id,move:'answer',guess:f.title,boards:{[s.id]:{done:s.films.map(f=>f.id)}},points:60000,nickname:'Fictif'};
+ const forged={scene:s.id,film:f.id,move:'answer',guess:f.title,boards:{[s.id]:{done:s.films.map(f=>f.id)}},points:80000,nickname:'Fictif'};
  for(const active of [false,true]){
   if(active)assert.equal((await a.create('SérieLocale')).status,201);
   for(const action of ['free','restoreFree','anonymous','reset']){
@@ -217,6 +217,8 @@ test('les anciennes colonnes et la sauvegarde restent intactes à la migration',
  const row=db.prepare('SELECT * FROM players').get();
  db.exec(sql[2]);
  assert.deepEqual({...db.prepare('SELECT * FROM players').get()},{...row,series_found:0,series_points:0});
+ db.exec(sql[3]);
+ assert.deepEqual({...db.prepare('SELECT * FROM players').get()},{...row,series_found:0,series_points:0,animation_found:0,animation_points:0});
 });
 test('trois classements indépendants et un score général, y compris pour un profil v4',async t=>{
  const db=database(t),a=session(db),b=session(db);
@@ -236,10 +238,45 @@ test('trois classements indépendants et un score général, y compris pour un p
  assert.equal((await b.play('answer','Wednesday',tv.films[1],tv)).d.result.delta,100);
  const restored=(await a.call()).d.profile;
  assert.deepEqual(restored.boards.noce,oldMovie);assert.deepEqual(restored.boards.canopee,oldGame);
- assert.deepEqual(restored.last,{cinema:'noce','jeux-video':'canopee',series:'lucioles'});
+ assert.deepEqual(restored.last,{cinema:'noce','jeux-video':'canopee',series:'lucioles',animation:'feutrine'});
  assert.deepEqual(await read(a,'all'),{nickname:'Historique',place:1,found:3,points:230});
  assert.deepEqual(await read(a,'series'),{nickname:'Historique',place:2,found:1,points:80});
  assert.equal((await read(a,'cinema')).points,90);assert.equal((await read(a,'jeux-video')).points,60);
  assert.equal((await read(b,'series')).place,1);assert.equal((await read(b,'all')).place,2);
  assert.equal(await read(b,'jeux-video'),null);assert.equal(await read(b,'cinema'),null);
+});
+
+test('les 600 titres d’une sauvegarde v6 restent acquis quand le joueur entre au classement Animation',async t=>{
+ const db=database(t),a=session(db),b=session(db);
+ await a.create('Ancien cadre');await b.create('Pinceau');
+ const previous=films.slice(0,60),old=E.restore(null,previous);
+ for(const s of previous)old.boards[s.id].done=s.films.map(f=>f.id);
+ old.scene='frontiere';
+ old.last={cinema:'souper','jeux-video':'concert',series:'frontiere'};
+ await db.prepare('UPDATE players SET boards=?,points=60000,found=600,game_points=20000,game_found=200,series_points=20000,series_found=200 WHERE nickname=?').bind(JSON.stringify(old),'Ancien cadre').run();
+ const mine=async(p,cat)=>(await p.ranking(0,cat)).d.mine;
+ const restored=(await a.call()).d.profile;
+ assert.deepEqual(restored.last,{...old.last,animation:'feutrine'});
+ assert.equal(restored.scene,'frontiere');
+ for(const s of previous)assert.deepEqual(restored.boards[s.id],old.boards[s.id]);
+ assert.equal(Object.keys(restored.boards).length,80);
+ assert.equal(Object.keys(restored.answers).length,600);
+ assert.deepEqual(await mine(a,'all'),{nickname:'Ancien cadre',place:1,found:600,points:60000});
+ assert.equal(await mine(a,'animation'),null);
+ const board=films.find(s=>s.id==='bronze'),target=board.films.find(f=>f.id==='bronze-perles');
+ assert.equal((await a.play('hint','',target,board)).d.result.delta,-20);
+ assert.equal((await a.play('answer','ABC',target,board)).d.result.delta,-10);
+ assert.equal((await a.play('answer','D.B.Z.',target,board)).d.result.delta,70);
+ assert.equal((await b.play('answer','Dragon Ball',target,board)).d.result.delta,100);
+ assert.deepEqual(await mine(a,'animation'),{nickname:'Ancien cadre',place:2,found:1,points:70});
+ assert.deepEqual(await mine(b,'animation'),{nickname:'Pinceau',place:1,found:1,points:100});
+ for(const c of ['cinema','jeux-video','series']){
+  assert.deepEqual(await mine(a,c),{nickname:'Ancien cadre',place:1,found:200,points:20000});
+  assert.equal(await mine(b,c),null);
+ }
+ assert.deepEqual(await mine(a,'all'),{nickname:'Ancien cadre',place:1,found:601,points:60070});
+ const after=(await a.call()).d.profile;
+ assert.deepEqual(after.last,{...old.last,animation:'bronze'});
+ for(const s of previous)assert.deepEqual(after.boards[s.id],old.boards[s.id]);
+ assert.equal(Object.keys(after.answers).length,601);
 });

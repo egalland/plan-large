@@ -8,7 +8,9 @@ process.chdir(join(dirname(fileURLToPath(import.meta.url)), '..'));
 const dist='public/',cinema=["noce","signal","musee","gouter","souper","glace","vague","bal","lune","parc","gare","ouest","foret","cuisine","paris","ville","tokyo","rome","enluminure","envol"];
 const games=["canopee","recolte","port","braquage","orbite","sousbois","siege","course","ateliers","manoir","dragons","plage","labo","abysses","torii","ring","desert","brume","ruines","concert"];
 const series=["lucioles","palier","alibi","coffres","parade","promo","remparts","cosmique","lagon","salon","canyon","hopital","friche","banlieue","ravin","tournoi","vitre","festival","archipel","frontiere"];
-const ids=[...cinema,...games,...series];
+const animation=["feutrine","bronze","arabesques","sables","riso","neons","batik","bobine","cristal","cyan","boiseries","patchwork","pastels","confettis","volutes","ceramique","laque","perles","graffiti","argile"];
+const japanese=new Set(['bronze','riso','batik','cyan','pastels','volutes','laque','argile']);
+const ids=[...cinema,...games,...series,...animation];
 const {locate,hit,identify,tokens}=globalThis.PL;
 // A shortcut may be shared only when the two titles belong to separate scenes.
 const shared={
@@ -23,6 +25,12 @@ shared.ff2=shared.ff;
 shared.sc1=shared.sc2=shared.sc;
 export const shortcuts=Object.freeze(shared);
 const exclusions={
+ 'patchwork-carte':['Daria la série'],
+ 'graffiti-crayon':['Dora la série'],
+ 'neons-projecteur':['X-Men The Animated Series','X-Men Animated Series','X-Men la série animée'],
+ 'neons-ondes':['Batman The Animated Series','Batman Animated Series','Batman la série animée'],
+ 'neons-toile':['Les Aventures de Peter Pan','Aventures de Peter Pan'],
+ 'cristal-crochet':['Les Aventures de Spider-Man','Aventures de Spider-Man'],
  'palier-parapluie':['How I Met Your Father','HIMYF','H.I.M.Y.F.'],
  'archipel-roc':['The Adventures of Tintin','Adventures of Tintin'],
  'archipel-reportage':['The Adventures of Sinbad','Adventures of Sinbad','The Adventures of Sindbad','Adventures of Sindbad','The Adventures of Merlin','Adventures of Merlin'],
@@ -76,7 +84,7 @@ function soften(r){
 }
 const keys=new Set(),titles=new Set(),vocab=new Map();
 const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/'+id+'.txt')).map(id=>{
- const category=series.includes(id)?'series':games.includes(id)?'jeux-video':'cinema';
+ const category=animation.includes(id)?'animation':series.includes(id)?'series':games.includes(id)?'jeux-video':'cinema';
  const webp=read('public/art/'+id+'.webp');
  const tag=webp.toString('ascii',12,16);
  const w=tag==='VP8X'?webp.readUIntLE(24,3)+1:tag==='VP8L'?(webp.readUInt32LE(21)&16383)+1:webp.readUInt16LE(26)&16383;
@@ -124,11 +132,11 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
  const [cx,cy,mag]=cover.split(' ').map(Number);
  const total=films.reduce((t,f)=>t+f.paths.reduce((p,r)=>p+r.length/2,0),0);
  console.log(title,w,h,total+' points',films.length+' titres');
- return {id,category,pixel,rev,name:title,style,about:story,color:tint,cover:[cx,cy,mag],w,h,src:'art/'+id+'.webp',films};
+ return {id,category,...(japanese.has(id)?{anime:true}:{}),pixel,rev,name:title,style,about:story,color:tint,cover:[cx,cy,mag],w,h,src:'art/'+id+'.webp',films};
 });
 if(!process.argv.includes('--partiel')){
- for(const category of ['cinema','jeux-video','series'])assert.equal(all.filter(s=>s.category===category).length,20);
- assert.equal(titles.size,600);
+ for(const category of ['cinema','jeux-video','series','animation'])assert.equal(all.filter(s=>s.category===category).length,20);
+ assert.equal(titles.size,800);
  if(!process.argv.includes('--raw')){
   const visuals=all.map(s=>({...s,films:s.films.map(({id,subject,anchor,box,paths})=>({id,subject,anchor,box,paths}))}));
   const keys=all.map(({id,category,films})=>({id,category,films:films.map(({id,title,aliases,hint,why,others,reject})=>({id,title,aliases,hint,why,others,reject}))}));

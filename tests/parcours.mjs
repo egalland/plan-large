@@ -105,7 +105,7 @@ for(const withChoices of [false,true]){
    g.click(x,y);
    assert.equal(g.doc.activeElement.id,'title');
    assert(g.html().includes('id="guess"'));
-   assert(g.html().includes(j>=40?'Titre de la série':j>=20?'Titre du jeu':'Titre du film'));
+   assert(g.html().includes(j>=60?s.anime?'Titre de l’animé':'Titre du dessin animé':j>=40?'Titre de la série':j>=20?'Titre du jeu':'Titre du film'));
    assert(!g.html().includes(esc(f.hint)));
    assert(!g.html().includes(esc(f.why)));
    g.type(s.films.find(o=>o.id!==f.id).title);
@@ -135,17 +135,19 @@ for(const withChoices of [false,true]){
    assert.equal(g.save().boards[s.id].done.length,i+1);
    if(i!==9)g.act('close');
   }
-  assert(g.html().includes(j===59?'600 / 600':j%20===19?'200 / 200':'10 / 10'));
+  assert(g.html().includes(j===79?'800 / 800':j%20===19?'200 / 200':'10 / 10'));
   const player=g.save().boards[s.id];
   assert.equal(player.hints.length,withChoices?10:0);
   assert.equal(player.assisted.length,withChoices?10:0);
-  if(j<59)g.act(j%20===19?'other-category':'continue');
+  if(j<79)g.act(j%20===19?'other-category':'continue');
  }
- assert.equal(Number(g.node('points').textContent.replace(/\s/g,'')),withChoices?0:48000);
+ assert.equal(Number(g.node('points').textContent.replace(/\s/g,'')),withChoices?0:64000);
  const again=game(g.snapshot());
  assert.equal(again.node('count').textContent,'10 / 10');
- again.act('collection');assert(again.node('modalBody').innerHTML.includes('MacGyver'));
+ again.act('collection');assert(again.node('modalBody').innerHTML.includes(esc(g.scenes.at(-1).films.at(-1).title)));
  assert(!again.node('modalBody').innerHTML.includes('Recommencer'));
+ assert.equal(again.save().boards.argile.done.length,10);
+ assert.equal(again.save().boards.feutrine.done.length,10);
  assert.equal(again.save().boards.concert.done.length,10);
  assert.equal(again.save().boards.frontiere.done.length,10);
  assert.equal(again.save().boards.envol.done.length,10);
@@ -197,4 +199,33 @@ third.act('prev');assert.equal(third.save().scene,'frontiere');third.act('catego
 assert.equal(third.save().scene,'envol');third.act('category','series');assert.equal(third.save().scene,'frontiere');
 assert.equal(game(null,false,false,'',null,'series').node('name').textContent,g.scenes[40].name);
 assert.equal(game(third.snapshot(),false,false,'#series/canopee').node('name').textContent,g.scenes[59].name);
-console.log('Deux parties terminées à 600 / 600, '+rejects+' refus contrôlés. Pseudo obligatoire, reprise, effacement, zoom tactile, clavier et stockage désactivé validés.');
+const earlier=third.save();
+delete earlier.last.animation;
+for(const s of g.scenes.slice(60))delete earlier.boards[s.id];
+const fourth=game(JSON.stringify(earlier),false,false,'',null,'animation');
+assert.equal(fourth.node('name').textContent,g.scenes[59].name);
+fourth.act('category','animation');assert.equal(fourth.save().scene,'feutrine');
+assert.equal(fourth.save().boards.noce.done.length,1);
+fourth.act('prev');assert.equal(fourth.save().scene,'argile');fourth.act('next');
+assert.equal(fourth.location.hash,'#animation/feutrine');
+fourth.act('next');assert.equal(fourth.save().scene,'bronze');
+fourth.click(...g.scenes[61].films[0].anchor);
+assert(fourth.html().includes('Quel animé ?'));
+fourth.type('DBZ');assert.equal(fourth.node('count').textContent,'1 / 10');
+fourth.act('category','cinema');assert.equal(fourth.save().scene,'envol');
+fourth.act('category','animation');assert.equal(fourth.save().scene,'bronze');
+assert.equal(fourth.node('count').textContent,'1 / 10');
+assert.equal(game(null,false,false,'',null,'animation').node('name').textContent,g.scenes[60].name);
+for(const hash of ['#animes','#dessins-animes','#animation','#dessins-animes-et-animes']){
+ const guarded=game(null,false,false,hash+'/cristal',null,undefined,false);
+ assert.equal(guarded.node('app').inert,true);
+ guarded.click(...g.scenes[68].films[0].anchor);assert.equal(guarded.snapshot(),null);
+ await guarded.register('Cartoon');
+ assert.equal(guarded.save().scene,'cristal');
+ assert.equal(guarded.location.hash,'#animation/cristal');
+ guarded.click(...g.scenes[68].films[0].anchor);
+ assert(guarded.html().includes('Quel dessin animé ?'));
+ guarded.type('Frozen');assert.equal(guarded.node('count').textContent,'1 / 10');
+}
+assert.equal(rejects,5600);
+console.log('Deux parties terminées à 800 / 800, '+rejects+' refus contrôlés. Pseudo obligatoire, reprise, effacement, zoom tactile, clavier et stockage désactivé validés.');

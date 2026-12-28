@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#111216">
-  <meta name="description" content="Explore 60 fresques et trouve 200 films, 200 jeux vidéo et 200 séries. Chaque titre te rapporte jusqu’à 100 points au classement.">
-  <title>Plan Large — Cinéma, jeux vidéo et séries</title>
+  <meta name="description" content="Explore 80 fresques et retrouve 200 films, 200 jeux vidéo, 200 séries et 200 dessins animés et animés. Chaque titre te rapporte jusqu’à 100 points au classement.">
+  <title>Plan Large — Cinéma, jeux vidéo, séries et animation</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=6.0">
-  <link rel="stylesheet" href="layout.css?v=6.0">
-  <link rel="stylesheet" href="cinema.css?v=6.0">
-  <link rel="stylesheet" href="categories.css?v=6.0">
-  <link rel="stylesheet" href="entree.css?v=6.0">
-  <meta property="og:title" content="Plan Large — Cinéma, jeux vidéo et séries">
-  <meta property="og:description" content="60 fresques, 600 titres à retrouver et un classement par pseudo.">
-  <meta property="og:image" content="https://plan-large.emmanuel-galland117.chatgpt.site/art/noce.webp?v=6.0">
-  <script defer src="icons.js?v=6.0"></script>
-  <script defer src="films.js?v=6.0"></script>
-  <script defer src="engine.js?v=6.0"></script>
-  <script defer src="game.js?v=6.0"></script>
+  <link rel="stylesheet" href="style.css?v=7.0">
+  <link rel="stylesheet" href="layout.css?v=7.0">
+  <link rel="stylesheet" href="cinema.css?v=7.0">
+  <link rel="stylesheet" href="categories.css?v=7.0">
+  <link rel="stylesheet" href="entree.css?v=7.0">
+  <meta property="og:title" content="Plan Large — Cinéma, jeux vidéo, séries et animation">
+  <meta property="og:description" content="80 fresques, 800 titres à retrouver et un classement par pseudo.">
+  <meta property="og:image" content="https://plan-large.emmanuel-galland117.chatgpt.site/art/feutrine.webp?v=7.0">
+  <script defer src="icons.js?v=7.0"></script>
+  <script defer src="films.js?v=7.0"></script>
+  <script defer src="engine.js?v=7.0"></script>
+  <script defer src="game.js?v=7.0"></script>
 </head>
 <body class="at-entrance">
   <div id="ambience" aria-hidden="true"></div>
@@ -35,7 +35,7 @@
         </svg>
         <span>Plan<span>Large</span></span>
       </h1>
-      <p class="bill"><span><i data-icon="album"></i>Cinéma</span><span><i data-icon="pad"></i>Jeux vidéo</span><span><i data-icon="tv"></i>Séries</span></p>
+      <p class="bill"><span><i data-icon="album"></i>Cinéma</span><span><i data-icon="pad"></i>Jeux vidéo</span><span><i data-icon="tv"></i>Séries</span><span title="Dessins animés et animés"><i data-icon="paint"></i>Animation</span></p>
       <div id="connecting" role="status">Ouverture du jeu…</div>
       <button class="action accent wide" type="button" id="reconnect" hidden>Réessayer <i data-icon="replay"></i></button>
       <form id="start" novalidate hidden>
@@ -67,6 +67,7 @@
           <button type="button" id="cat-cinema" data-act="category" data-id="cinema" aria-label="Cinéma" aria-pressed="true" title="Cinéma"><i data-icon="album"></i><span>Cinéma</span></button>
           <button type="button" id="cat-jeux-video" data-act="category" data-id="jeux-video" aria-label="Jeux vidéo" aria-pressed="false" title="Jeux vidéo"><i data-icon="pad"></i><span>Jeux vidéo</span></button>
           <button type="button" id="cat-series" data-act="category" data-id="series" aria-label="Séries" aria-pressed="false" title="Séries"><i data-icon="tv"></i><span>Séries</span></button>
+          <button type="button" id="cat-animation" data-act="category" data-id="animation" aria-label="Animation · Dessins animés et animés" aria-pressed="false" title="Dessins animés et animés"><i data-icon="paint"></i><span>Animation</span></button>
         </div>
       </div>
       <nav class="selector" aria-label="Fresques">

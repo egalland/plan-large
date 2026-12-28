@@ -31,6 +31,10 @@
 .bill svg{width:1.16em;height:1.16em;color:var(--cinema)}
 .bill span:nth-child(2) svg{color:var(--pad)}
 .bill span:nth-child(3) svg{color:var(--tv)}
+.bill span:nth-child(4) svg{color:var(--paint)}
+.bill{display:grid;grid-template-columns:repeat(2,max-content);gap:.65rem 2rem}
+.bill span{gap:.65em}
+.bill svg{flex-shrink:0}
 #start,#connecting{margin-top:clamp(32px,6.8dvh,68px)}
 #start>label:first-child{display:block;font-size:1.18rem;letter-spacing:-.02em;font-weight:720}
 .alias-field{
@@ -85,6 +89,9 @@
  .wordmark{font-size:clamp(2rem,10vw,2.95rem);text-shadow:0 2px 9px #0e0f16}
  .bill{font-size:clamp(.81rem,3.8vw,1rem);gap:1em;margin-top:1rem}
  #start,#connecting{margin-top:clamp(25px,4.7dvh,40px)}
+}
+@media(max-width:760px) and (orientation:portrait){
+ .bill{column-gap:2rem;row-gap:.64rem;font-size:.97rem}
 }
 @media(max-width:355px){
  #privacy{font-size:.81rem}

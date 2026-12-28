@@ -1,7 +1,7 @@
 {
   "name": "plan-large",
-  "version": "6.0.0",
-  "description": "Soixante fresques pour retrouver 200 séries, 200 films et 200 jeux vidéo, en français.",
+  "version": "7.0.0",
+  "description": "80 fresques et 800 titres de cinéma, de jeux vidéo, de séries et d’animation à retrouver en français.",
   "type": "module",
   "private": true,
   "author": "egalland",

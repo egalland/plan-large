@@ -1,0 +1,90 @@
+L’heure de la crue|Batik javanais · Cire sur soie|Le fleuve est sorti de son lit. Jusque dans les bains, on se penche pour voir les pêcheurs recueillir un dernier passager.|#ffc573|47 47 1.65
+
+bains|Le Voyage de Chihiro|Chihiro;Le Voyage de Chihiro de Miyazaki;Voyage de Chihiro;Spirited Away;Sen to Chihiro no Kamikakushi;Sen et Chihiro;Sen to Chihiro;Le Voyage de Chihiro Ghibli|1494|533
+Les thermes de la rive, le pont rouge et les deux cochons aux bols de nouilles
+Yubaba donne du travail à la fillette. En échange, elle lui prend son nom.
+Derrière le pont rouge, les bains accueillent les esprits. Les parents trop gourmands sont changés en cochons.
+Le Royaume des chats|Les Contes de Terremer|Le Garçon et le Héron
+1193,430 1211,435 1222,442 1250,414 1261,442 1289,414 1314,420 1312,397 1326,394 1333,414 1390,407 1449,399 1480,378 1551,376 1565,367 1558,348 1595,342 1627,328 1672,310 1672,641 1631,630 1584,613 1539,612 1481,609 1449,591 1447,578 1395,568 1383,558 1341,539 1298,524 1253,531 1201,547 1194,521 1169,528 1171,511 1180,484 1141,483 1151,472 1168,460 1135,450 1157,432
+1136,516 1136,507 1154,498 1166,505 1162,520 1169,534 1196,538 1189,546 1151,542
+1090,477 1084,466 1097,450 1105,454 1107,471 1114,493 1101,495 1092,489
+1083,536 1066,526 1072,509 1080,495 1091,499 1096,516 1116,519 1134,534
+
+fourneau|Le Château ambulant|Château ambulant;Le Chateau qui marche;Howl's Moving Castle;Howls Castle;Hauru no Ugoku Shiro;Hauru no Ugoku Shiroo;Le Château de Hurle;Chateau de Hauru|1486|181
+La forteresse à pattes de métal et la poêle d’œufs au bacon dans son ventre
+La sorcière des Landes a changé Sophie en vieille dame. Un magicien lui offre un toit.
+Dans la cuisine de Hauru, Calcifer cuit les œufs et le bacon. Son feu fait aussi marcher le château.
+Le Vent se lève|Le Château de Cagliostro|Les Contes de Terremer
+1202,422 1208,406 1223,391 1249,384 1262,346 1286,306 1283,288 1298,287 1321,273 1291,259 1280,222 1277,268 1264,262 1254,235 1234,225 1222,254 1217,224 1235,210 1241,188 1257,170 1281,160 1286,138 1309,135 1314,121 1288,86 1310,71 1323,62 1331,44 1348,47 1363,63 1389,62 1398,29 1402,0 1434,0 1438,37 1445,51 1455,44 1458,75 1480,75 1490,52 1490,19 1524,21 1497,34 1498,55 1517,43 1542,65 1542,20 1556,22 1556,86 1570,89 1570,61 1581,57 1583,88 1604,93 1590,70 1596,59 1615,79 1635,63 1647,77 1626,92 1649,109 1640,120 1616,102 1624,135 1646,157 1654,145 1662,171 1650,197 1637,195 1627,233 1605,254 1552,281 1511,284 1528,338 1545,342 1557,362 1516,371 1488,375 1493,348 1510,348 1491,300 1476,274 1463,292 1455,318 1445,295 1418,291 1370,289 1357,308 1359,325 1364,343 1359,371 1367,391 1341,396 1334,376 1345,369 1332,327 1342,317 1344,293 1301,316 1273,382 1302,392 1311,413 1280,399 1262,435 1255,402 1220,433 1221,410
+1219,197 1221,188 1232,184 1235,202 1210,215
+
+racines|Le Château dans le ciel|Château dans le ciel;Laputa;Laputa le château dans le ciel;Laputa Castle in the Sky;Castle in the Sky;Tenkū no Shiro Rapyuta;Tenkuu no Shiro Laputa;Tenku no Shiro Raputa;Le Chateau de Laputa|1160|126
+L’île suspendue aux racines d’un arbre et son cristal bleu
+Un pendentif bleu ralentit la chute de Sheeta. Avec Pazu, elle cherche une cité disparue.
+Sous l’arbre de Laputa, une pierre de lévitation maintient la forteresse en plein ciel.
+Patéma et le monde inversé|Les Enfants qui poursuivaient les étoiles|Le Château de Cagliostro
+1041,109 1056,99 1087,92 1084,75 1105,67 1070,67 1050,59 1061,52 1090,43 1110,26 1128,23 1148,9 1193,2 1225,5 1241,19 1277,33 1293,55 1264,58 1222,51 1201,52 1187,67 1210,64 1225,79 1228,87 1251,71 1252,91 1272,102 1275,112 1246,122 1228,139 1230,127 1201,148 1180,165 1166,176 1162,195 1155,175 1145,168 1118,151 1111,135 1106,149 1099,133 1072,128 1073,139
+
+arret|Mon voisin Totoro|Totoro;Mon voisin Totoro Ghibli;Tonari no Totoro;My Neighbor Totoro;My Neighbour Totoro;Le voisin Totoro;Mon ami Totoro;Mon voisin Totoro de Miyazaki|520|768
+Les deux passagères au parapluie, les glands germés et le bus à moustaches
+Satsuki et Mei viennent d’emménager tout près d’un camphrier habité.
+Le parapluie prêté à l’arrêt de bus, les glands qui germent et les moustaches du véhicule évoquent les amis de la forêt.
+Pompoko|Panda Petit Panda|Le Garçon et le Héron
+69,717 85,691 109,664 137,656 151,648 179,648 199,654 234,660 268,677 292,699 264,700 233,723 211,722 239,727 244,754 276,785 302,767 316,768 311,780 278,799 281,832 297,837 296,849 278,847 281,887 253,897 180,893 150,897 107,889 103,835 90,783 93,740
+263,764 265,739 284,714 328,711 360,704 423,701 439,674 452,662 466,669 490,700 533,706 561,685 573,702 575,733 591,754 599,794 625,790 606,803 628,809 604,813 626,824 569,831 504,822 466,809 385,830 374,819 349,829 317,821 293,815 286,803 318,783 321,764 302,762 281,775
+302,890 300,877 313,862 315,851 302,840 309,821 324,826 328,844 337,836 350,839 335,852 325,849 324,860 337,871 336,890
+345,866 352,841 372,825 385,837 396,843 396,860 382,885 363,887
+393,934 384,913 389,896 405,884 399,861 404,852 414,861 414,878 423,858 439,853 438,869 424,868 417,884 430,901 426,927
+446,862 469,863 462,849 446,848 445,829 462,824 471,836 480,820 492,827 490,843 478,847 476,859 493,866 508,886 515,910 490,927 468,924 454,906 438,893
+
+meute|Princesse Mononoké|Mononoké;La Princesse Mononoké;Mononoke Hime;Princess Mononoke;Mononoké Hime;Princesse Mononoke de Miyazaki;Princesse Mononoke Ghibli|404|447
+Les louveteaux, le grand loup blanc, le sanglier aux lianes sombres et le visage sous les bois
+Aux forges de dame Eboshi, Ashitaka cherche à réconcilier la forêt et les hommes.
+La louve Moro a élevé San. Les sangliers maudits et le dieu-cerf peuplent la même forêt.
+Le Garçon et la Bête|Les Enfants loups, Ame et Yuki|Les Contes de Terremer
+227,540 236,519 253,513 259,485 281,469 295,464 302,480 292,494 310,492 327,484 338,492 325,519 348,480 323,460 313,475 296,462 285,446 304,432 319,401 341,370 339,402 373,382 414,391 446,416 463,449 483,454 501,480 532,505 556,536 523,522 497,500 475,484 486,507 448,494 418,484 391,502 375,530 349,519 341,538 323,546 275,535
+0,352 38,350 38,329 21,312 5,329 5,310 31,298 50,314 79,315 111,333 85,355 107,348 154,365 144,347 196,380 209,402 241,404 237,423 266,446 255,473 230,482 222,504 202,489 171,491 191,509 215,514 225,533 206,548 194,530 157,521 117,537 61,519 28,537 0,524
+451,383 510,342 538,333 502,314 489,283 463,268 492,277 501,285 517,248 515,280 528,304 539,302 550,268 550,308 577,317 569,292 600,309 607,287 591,266 615,277 632,255 618,285 641,284 614,305 594,325 607,345 602,361 609,375 626,373 637,383 632,405 651,408 665,439 638,429 644,457 627,493 600,501 578,493 558,515 537,487 504,476 501,431 486,454 474,425 510,389 479,398
+
+livraison|Kiki la petite sorcière|Kiki;Kiki petite sorcière;Kiki la sorcière;Kiki's Delivery Service;Kikis Delivery;Majo no Takkyūbin;Majo no Takkyuubin;Le service de livraison de Kiki|1008|272
+Le livreur au balai, son colis noué et un chat noir près des baguettes
+À treize ans, une apprentie quitte sa famille avec son chat Jiji et s’installe au-dessus d’une boulangerie.
+Ici, le boulanger remplace la jeune livreuse sur son balai. Jiji veille toujours sur les colis.
+Mary et la Fleur de la sorcière|Aya et la Sorcière|Le Royaume des chats
+807,352 813,328 830,313 851,310 839,302 894,299 924,276 938,260 943,258 936,244 919,232 925,213 942,199 976,192 1002,179 1026,185 1028,198 1037,174 1053,168 1052,191 1069,162 1082,167 1079,192 1099,173 1103,189 1093,201 1105,208 1098,249 1078,247 1096,265 1112,254 1110,264 1121,247 1132,239 1131,251 1166,223 1161,235 1187,221 1180,237 1205,230 1197,248 1216,249 1203,270 1213,278 1189,299 1158,297 1113,288 1126,309 1109,337 1099,338 1096,366 1086,371 1076,356 1049,364 1024,348 1010,370 1003,360 962,362 952,347 914,364 903,359 912,349 968,331 981,304 955,301 924,320 911,313 880,317 894,326 879,373
+
+seau|Ponyo sur la falaise|Ponyo;Ponyo de la falaise;Gake no ue no Ponyo;Ponyo on the Cliff by the Sea;Ponyo on the Cliff;Ponyo sur la falaise Ghibli;Ponyo le petit poisson|834|486
+Le petit poisson rouge qui saute vers le seau vert des pêcheurs
+Sôsuke promet de prendre soin d’un petit poisson qui rêve d’être humain.
+Le seau vert de Sôsuke attend le poisson rouge. Dans la tempête, les vagues elles-mêmes prennent la forme de poissons.
+Les Enfants de la mer|La Tortue rouge|Lou et l’Île aux sirènes
+677,417 700,386 730,375 757,371 738,346 763,343 779,352 791,373 815,379 828,396 834,413 821,418 794,414 785,427 781,413 758,397 745,414 762,441 735,427 716,469 704,436 715,406 700,414
+626,503 639,487 652,482 639,473 670,461 705,464 728,479 734,498 751,516 777,491 788,465 786,441 804,429 840,424 871,427 891,443 875,510 894,532 898,484 921,473 954,482 983,501 973,514 995,514 982,533 983,547 957,544 968,581 879,593 858,545 838,523 795,512 779,537 764,567 816,567 838,552 864,584 824,593 759,610 729,605 683,616 659,605 657,559 666,544 684,530 653,518 633,531
+511,619 543,598 561,600 568,563 590,550 604,558 616,544 635,543 654,565 650,587 624,591 645,611 672,620 724,615 750,616 774,611 766,619 775,630 746,631 729,641 658,648 626,679 602,698 590,682 544,681 522,660 531,641
+
+planeur|Nausicaä de la Vallée du Vent|Nausicaä;Nausica;Nausicaa la vallée du vent;La Vallée du vent;Nausicaä of the Valley of the Wind;Kaze no Tani no Naushika;Kaze no Tani no Nausicaa;Nausicaa Miyazaki|832|741
+L’aile blanche dans les spores et la carapace aux nombreux yeux bleus
+La princesse tente de comprendre une forêt toxique que les hommes veulent brûler.
+Le planeur blanc file entre les spores. Les yeux bleus du gigantesque insecte annoncent qu’il est calme.
+Origine|Le Vent se lève|Le Roi cerf
+552,263 561,244 589,216 650,181 724,136 790,105 891,60 943,41 1037,6 1098,4 1049,27 990,64 925,103 864,148 842,163 866,221 876,238 718,256 704,252 707,241 730,159 679,196 647,205 624,228 605,232 575,253
+815,113 835,159 804,157 790,152 796,136 804,116
+717,241 744,161 754,177 746,199 752,212 740,219 725,243
+784,163 809,165 833,169 840,193 808,193 800,182 785,178
+856,186 877,177 888,181 905,152 930,133 946,137 924,148 903,173 901,187 938,160 963,174 941,176 896,203 877,211 866,206
+637,779 650,752 676,723 708,702 741,705 771,689 822,675 875,688 888,702 930,692 973,699 1008,723 1013,750 1037,735 1054,736 1083,760 1099,799 1085,797 1078,767 1058,749 1044,748 1012,784 1044,781 1078,793 1072,811 1046,795 1012,799 1025,829 1007,819 978,813 955,819 945,852 922,816 908,829 913,869 900,854 884,809 870,812 869,839 855,813 845,802 828,797 815,818 809,790 775,798 772,815 759,802 721,823 694,851 675,854 682,832 646,851 650,832 628,842 632,813
+
+de|Arrietty, le petit monde des chapardeurs|Arrietty;Arietty;Le Petit Monde des chapardeurs;Les Chapardeurs;Arrietty le monde des chapardeurs;The Secret World of Arrietty;The Borrower Arrietty;Karigurashi no Arrietty;Karigurashi no Arietti|1362|879
+La famille dans un dé à coudre avec une aiguille, un sucre et une pince à linge
+Sous le plancher de la maison où séjourne Shô, une famille vit de minuscules emprunts.
+Les chapardeurs n’emportent qu’un morceau de sucre. À leur échelle, il est aussi grand qu’une valise.
+Le Royaume des chats|Pompoko|Souvenirs de Marnie
+1164,938 1258,822 1243,829 1266,786 1254,774 1256,762 1304,743 1315,741 1348,709 1367,705 1373,713 1363,728 1337,745 1347,757 1365,749 1384,716 1431,716 1468,737 1475,749 1484,724 1504,713 1516,718 1564,651 1583,658 1578,670 1596,670 1599,680 1554,742 1576,754 1540,752 1532,763 1550,791 1564,816 1544,885 1512,892 1474,882 1455,904 1432,903 1383,918 1346,910 1319,925 1274,911 1279,836 1176,938
+
+bambou|Le Conte de la princesse Kaguya|Kaguya;Princesse Kaguya;La Princesse Kaguya;Le Conte de Kaguya;Kaguya-hime no Monogatari;Kaguya Hime;The Tale of the Princess Kaguya;The Tale of Princess Kaguya;Le Conte de la princesse Kaguya de Takahata|213|202
+La coupeuse de bambou qui découvre un bébé sous la pleine lune
+Un couple de paysans élève une petite fille que la Lune finira par réclamer.
+Dans le conte adapté par Isao Takahata, le coupeur de bambou découvre une minuscule princesse au creux d’une tige lumineuse.
+Les Contes de Terremer|Le Château solitaire dans le miroir|Si tu tends l’oreille
+48,290 64,228 58,196 69,164 87,137 108,119 121,111 119,89 130,73 150,67 157,80 177,81 192,106 180,137 166,158 149,137 143,157 151,181 189,149 201,148 229,106 248,127 255,175 261,193 254,265 257,301 230,298 211,294 172,283 164,254 146,241 154,286 130,304 106,289 96,301
+249,87 259,55 276,31 313,11 339,9 366,20 392,48 401,75 398,99 384,127 359,145 331,155 300,147 275,129 258,110

@@ -1,0 +1,90 @@
+La valse du dégel|Verre soufflé de Murano|Au premier rayon de soleil, la glace cède dans la cour du palais. La cloche sonne. Une embarcation remonte le courant pour recueillir les derniers invités.|#65d6ed|51 47 1.65
+
+givre|La Reine des neiges|Reine des neiges;La reine des neiges 1;Frozen;Frozen 1;La reine des neiges Disney;Reine des glaces;Frozen Disney;La Reine des Neiges Libérée Délivrée;LRDN|791|303
+La souveraine au gant envolé et le cristal de glace
+Le jour de son couronnement, la nouvelle reine plonge tout son royaume dans l’hiver.
+Le gant cache les pouvoirs d’Elsa. Quand elle le perd, sa magie s’échappe et Arendelle se retrouve sous la neige en plein été.
+Le Royaume de glace|Les Cinq Légendes|Raya et le Dernier Dragon
+312,451 328,439 352,444 392,409 423,397 462,402 528,396 556,385 599,324 600,315 561,305 521,284 516,252 501,227 510,225 524,241 515,215 520,211 529,229 527,209 537,211 539,236 546,215 553,218 548,257 569,261 570,270 549,278 588,282 636,289 667,283 689,266 724,267 732,277 737,227 717,203 742,212 740,157 751,187 765,134 769,181 791,133 784,198 807,157 798,203 830,171 810,215 831,240 834,264 809,279 853,304 851,327 888,339 923,334 954,295 963,302 950,318 978,301 982,306 967,324 991,311 995,316 973,328 991,327 991,336 965,338 986,346 982,352 955,345 923,364 897,378 887,442 865,466 902,517 865,519 808,548 775,589 743,587 715,594 704,544 675,529 637,536 621,553 572,545 501,541 460,571 420,590 382,555 342,548 332,512 343,498 319,481
+418,174 430,151 447,152 497,193 493,202 482,198 495,216 490,221 475,209 480,224 468,218 462,201 460,213 454,207 448,190
+862,228 886,232 881,216 894,223 903,244 937,254 931,223 947,230 935,196 950,207 953,173 968,188 962,206 975,196 965,246 990,237 997,219 1010,216 1008,231 1057,216 1034,236 1053,247 1021,245 1002,262 1014,276 1042,287 1028,292 1042,308 1017,302 1015,314 972,279 977,296 971,299 961,291 949,293 938,311 937,282 878,323 883,305 875,307 886,293 914,278 893,269 908,255
+
+fourchette|La Petite Sirène|Petite sirène;The Little Mermaid;Little Mermaid;La petite sirene Disney;Ariel la petite sirène;Ariel;La petite sirène 1989|287|687
+La nageuse aux écailles turquoise, sa fourchette et le crabe
+Une mouette lui a expliqué qu’à terre, on se sert de cet objet pour se coiffer.
+Ariel collectionne les objets des humains. Sa fourchette devenue peigne et Sébastien, le crabe, la trahissent.
+Ponyo sur la falaise|Le Monde de Dory|Luca
+0,718 37,726 65,707 69,677 101,666 135,672 157,641 215,640 255,613 295,610 324,635 358,692 338,705 326,739 392,749 449,745 517,727 527,730 512,741 545,737 546,746 517,750 534,758 531,763 512,757 528,775 523,778 491,758 452,770 353,792 332,850 284,873 174,908 148,916 220,941 0,941
+
+lampe|Aladdin|Aladin;Aladdin Disney;Aladin Disney;Aladdin 1992;Aladdin et la lampe merveilleuse;Aladin et la lampe magique|223|73
+Le passager du tapis et la lampe qui fume
+Un garçon des rues d’Agrabah se fait passer pour un prince grâce à trois vœux.
+La fumée sort de la lampe du Génie. Le tapis volant permet à Aladdin et Jasmine de survoler la ville.
+Sinbad, la Légende des sept mers|Le Prince d’Égypte|Kirikou et la Sorcière
+0,113 42,86 97,94 65,77 77,42 115,30 177,47 201,16 151,33 99,18 55,18 36,31 41,57 28,80 0,71 10,52 29,44 28,19 49,0 238,0 266,25 271,55 251,67 254,84 234,94 263,90 277,104 253,106 294,122 333,125 360,144 397,130 402,136 381,148 411,148 416,154 392,156 407,165 403,169 389,165 400,177 396,180 380,169 388,182 382,186 355,162 340,169 316,163 280,176 286,203 302,227 293,244 268,235 275,208 241,220 191,201 145,206 132,268 104,263 93,240 121,226 127,203 82,192 0,241
+273,98 299,84 313,78 293,66 303,38 325,25 369,38 350,15 359,0 391,0 422,13 430,39 410,50 409,34 396,21 370,16 387,40 375,53 331,40 301,58 328,69 319,88 278,101
+
+plateau|La Princesse et la Grenouille|Princesse et Grenouille;La princesse grenouille;La princesse et le crapaud;La princesse et la grenouille Disney;The Princess and the Frog;Princess and Frog;Tiana;LPELG|1152|380
+La pâtissière, son plateau de beignets et le petit prince couronné
+À La Nouvelle-Orléans, une serveuse économise pour ouvrir son propre restaurant.
+Le baiser de Tiana au prince Naveen transformé en grenouille a un effet inattendu. Les beignets sont sa spécialité.
+Ratatouille|Anastasia|Wish, Asha et la Bonne Étoile
+785,603 810,563 855,526 900,526 913,498 966,470 1026,466 956,453 925,461 921,455 942,448 907,445 909,440 934,439 905,434 912,430 928,432 918,425 943,426 968,444 1038,439 1039,419 1067,403 1093,403 1081,384 1055,390 1046,379 1024,368 1020,345 1042,307 1079,279 1108,277 1130,293 1132,324 1156,349 1180,365 1197,393 1186,406 1167,411 1170,436 1193,473 1202,486 1227,464 1188,454 1194,435 1205,428 1203,378 1206,368 1218,368 1222,361 1232,363 1232,386 1252,398 1261,417 1288,410 1298,425 1321,433 1317,451 1334,454 1325,465 1254,468 1225,522 1198,539 1173,533 1184,585 1238,639 1207,668 1137,693 1100,703 1072,701 1055,664 1026,656 899,677 890,686 881,648 859,620 823,602
+
+rouet|La Belle au bois dormant|Belle au bois dormant;Sleeping Beauty;La belle aux bois dormant;La belle au bois dormant Disney;Aurore;La belle au bois dormant 1959|1393|331
+La dormeuse en robe rose contre le rouet fleuri
+Trois bonnes fées l’ont cachée dans la forêt jusqu’à ses seize ans.
+La princesse Aurore se pique au fuseau d’un rouet. La malédiction de Maléfique plonge alors le château dans un profond sommeil.
+Blanche-Neige et les Sept Nains|Raiponce|La Belle et la Bête
+1187,315 1198,285 1234,272 1268,291 1274,262 1300,251 1331,256 1347,276 1382,278 1412,271 1452,300 1475,287 1480,251 1515,211 1552,198 1585,204 1598,187 1619,192 1626,218 1663,234 1672,277 1664,344 1649,378 1672,380 1672,417 1644,417 1622,434 1576,425 1546,420 1509,440 1478,433 1420,446 1431,425 1384,423 1375,443 1359,427 1353,414 1300,421 1289,406 1263,412 1241,384 1246,342 1204,332
+1510,244 1539,230 1571,212 1605,223 1633,259 1634,300 1613,342 1597,342 1589,367 1541,322 1508,298
+1601,394 1619,377 1631,384 1630,399 1612,406
+1544,268 1561,261 1557,235 1579,230 1582,255 1600,239 1615,261 1592,274 1623,279 1624,296 1602,298 1616,319 1603,329 1584,308 1589,339 1577,345 1565,306 1555,324 1541,313 1551,294 1515,295 1514,276 1540,280 1520,260 1535,249
+
+fusee|Mulan|Mulan 1998;Mulan Disney;Hua Mulan;Mou Lan;Fa Mulan|181|409
+La combattante en armure rouge, son éventail et la fusée
+Pour épargner son père malade, elle se fait passer pour un soldat du nom de Ping.
+L’éventail sert à désarmer Shan-Yu. La fusée rappelle le feu d’artifice qui conclut le combat sur le toit du palais.
+Kubo et l’Armure magique|Le Conte de la princesse Kaguya|Raya et le Dernier Dragon
+0,670 25,618 66,548 94,529 112,490 148,479 157,448 130,460 95,483 70,491 43,555 25,566 9,548 42,490 80,475 95,452 55,467 15,459 12,450 30,442 58,455 92,418 139,383 167,375 163,360 127,362 108,351 98,374 100,400 88,376 104,328 103,302 117,285 142,289 154,303 186,294 202,311 211,349 192,351 187,366 233,358 259,365 282,351 262,304 317,285 337,294 354,278 346,270 403,248 392,276 382,275 353,303 367,332 369,378 355,403 307,362 277,384 272,428 228,452 264,488 337,551 321,565 355,613 323,617 243,579 222,594 192,601 117,624 77,620 29,667 35,677 1,677
+411,266 421,246 417,214 431,234 451,221 437,242 463,268 440,263 446,289 426,270 409,299
+385,216 387,197 397,217 405,207 404,231 392,245 359,228 384,232 369,209
+77,609 48,619 44,640 63,630
+
+crochet|Peter Pan|Peter Pan Disney;Peter Pan 1953;Peterpan;Les aventures de Peter Pan;Peter Pan et Wendy|1480|705
+Le crocodile qui fait tic-tac, le tricorne et le crochet
+Au Pays imaginaire, un seul bruit fait perdre tous ses moyens au capitaine des pirates.
+Le crocodile a avalé la main du capitaine Crochet et un réveil. Le tic-tac prévient le pirate de son approche.
+La Fée Clochette|Les Pirates ! Bons à rien, mauvais en tout|La Planète au trésor
+1332,755 1336,730 1363,734 1399,686 1433,642 1428,609 1401,628 1405,581 1421,552 1452,547 1476,565 1497,592 1536,619 1565,603 1612,640 1672,661 1672,808 1639,800 1598,828 1558,820 1526,793 1484,800 1427,808 1374,785
+1338,578 1344,555 1384,536 1395,539 1403,521 1389,513 1373,522 1369,516 1383,504 1408,511 1414,532 1401,549 1380,587 1367,595
+1439,518 1457,485 1488,468 1504,486 1503,502 1524,512 1539,480 1594,460 1645,468 1667,508 1651,529 1635,512 1606,503 1543,529 1579,544 1613,583 1573,590 1519,574 1466,541
+
+cloche|Le Bossu de Notre-Dame|Bossu de Notre Dame;Le bossu de notre dame de Paris;The Hunchback of Notre Dame;Hunchback of Notre Dame;Notre Dame de Paris;Notre Dame;Quasimodo;Le bossu de Notre Dame Disney;Le bossu de Notre-Dame 1996|623|228
+Le sonneur suspendu entre deux gargouilles
+Le jour de la fête des Fous, il descend enfin des tours de sa cathédrale.
+Les cloches de Notre-Dame sont le domaine de Quasimodo. Ses trois amis de pierre lui donnent le courage de rejoindre la foule.
+Le Prince et le Pauvre|Les Misérables|La Belle et la Bête
+569,181 577,167 594,157 623,174 637,177 660,147 677,120 640,121 626,103 634,82 659,48 669,0 750,0 764,44 779,101 769,120 727,131 692,125 676,163 674,214 656,228 678,268 665,279 628,286 602,281 613,254 584,236 583,206 570,201
+444,68 454,49 473,49 498,36 494,62 520,46 520,30 564,47 578,77 566,84 549,66 535,87 542,120 547,134 479,138 460,107 465,78 449,81
+829,59 844,38 880,28 891,47 916,40 934,33 955,40 947,59 952,73 929,72 942,101 920,93 921,130 851,135 868,93 858,75 828,98
+
+feuilles|Pocahontas, une légende indienne|Pocahontas;Pocahontas une legende indienne;Pocahontas Disney;Pocahontas 1995;Une légende indienne;Pocahontas 1|671|598
+Le canoë, le raton laveur et les feuilles d’automne
+Sa confidente est un vieux saule et elle entend le vent lui parler.
+Le raton laveur Meeko accompagne Pocahontas au fil de l’eau. Les feuilles portées par le vent rappellent les couleurs qu’elle apprend à voir à John Smith.
+Frère des ours|Vaiana|Spirit, l’étalon des plaines
+470,726 484,700 468,697 513,666 547,657 523,651 504,661 516,636 476,647 503,608 543,599 512,583 479,606 487,588 525,571 551,577 514,551 578,550 622,557 636,540 666,532 697,541 709,571 707,602 746,590 774,599 789,611 818,608 858,624 880,659 879,697 925,684 1023,662 1050,668 1063,685 1062,732 1043,792 1023,810 934,824 837,858 764,849 687,880 645,881 592,862 563,843 546,819 476,904 446,908 436,900 457,878 424,858 437,842 458,822 495,818 587,764 558,771 554,754 546,733 513,719
+365,835 396,859 409,842 415,871 445,878 424,907 359,923 360,902 316,879 357,875 347,853 370,869
+383,662 405,637 396,611 407,616 413,594 427,607 447,592 441,614 467,620 445,631 458,658 414,643
+567,928 591,906 602,888 615,898 645,882 632,912 609,919
+642,936 652,913 673,909 690,888 684,914 724,911 714,928 693,931 693,941 652,941
+389,713 406,694 437,688 430,709 409,711 399,731
+
+colonne|Hercule|Hercules;Hercule Disney;Hercules Disney;Hercule 1997;Herakles;Héraclès;Les travaux d’Hercule|1363|107
+L’athlète à la peau de lion et le cheval ailé
+Élevé parmi les mortels, ce fils de Zeus veut retrouver sa place sur l’Olympe.
+La peau de lion renvoie aux travaux d’Hercule. Pégase est le compagnon que Zeus lui a offert à sa naissance.
+Les Douze Travaux d’Astérix|Jason et les Argonautes|Atlantide, l’empire perdu
+1083,269 1121,217 1106,213 1127,185 1152,181 1214,70 1244,0 1363,0 1335,46 1333,72 1355,62 1353,39 1372,13 1408,13 1448,58 1451,103 1433,160 1475,194 1487,232 1458,227 1459,252 1414,257 1387,224 1367,234 1300,235 1293,206 1275,208 1259,252 1233,257 1244,240 1218,225 1188,259 1163,247 1130,270
+1439,151 1450,117 1467,118 1496,136 1493,110 1475,85 1457,106 1456,82 1484,57 1508,87 1522,64 1483,38 1492,21 1526,21 1541,7 1571,36 1559,81 1631,39 1667,0 1672,106 1633,129 1609,135 1645,150 1654,180 1643,214 1627,206 1621,188 1614,181 1591,187 1575,187 1539,198 1527,163 1483,144 1465,134 1444,164

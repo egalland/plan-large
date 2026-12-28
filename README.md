@@ -1,19 +1,21 @@
 # Plan Large
 
-**[Séries](https://plan-large.emmanuel-galland117.chatgpt.site/#series) · [Jeux vidéo](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video) · [Cinéma](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema)**
+**[Animation](https://plan-large.emmanuel-galland117.chatgpt.site/#animation) · [Séries](https://plan-large.emmanuel-galland117.chatgpt.site/#series) · [Jeux vidéo](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video) · [Cinéma](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema)**
 
-60 fresques  ·  600 titres à retrouver  ·  60 000 points
+80 fresques  ·  800 titres à retrouver  ·  80 000 points
 
-[![La faille du bal, un enfant à vélo tente d’échapper à une forêt inversée](public/art/lucioles.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#series/lucioles)
+[![Le train de minuit, une scène en laine cardée](public/art/feutrine.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/feutrine)
 
-Un enfant à vélo tente de franchir une faille au milieu du bal. Au laboratoire, une canalisation cède et les chercheurs se retrouvent emportés avec leurs expériences. Sur la Riviera, un ballon s’envole avec le marié. **Chaque fresque réunit dix titres dans une même scène.**
+**Chaque fresque réunit dix titres dans une même scène.** Survole un détail, clique sur la silhouette qui s’éclaire et donne le titre de l’œuvre.
 
-Les 60 illustrations de la version 6 ont été recomposées. Les 600 zones suivent les nouveaux dessins. Une même réponse peut éclairer plusieurs éléments reliés par l’action. Les titres, les raccourcis et les identifiants restent les mêmes. Tu retrouves tes découvertes et tes points en reprenant une partie.
+La version 7 ajoute 20 fresques de dessins animés et d’animés, dont des scènes en verre soufflé, en laque et en perles de verre. Les 200 titres d’Animation ont leur propre classement et comptent aussi dans le total général.
+
+[Le souper des ombres](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/souper) retrouve le noir et le vermillon de sa première gravure. La chute du photographe et les plis de la nappe gardent la composition de la peinture. Les dix réponses, leurs raccourcis et les points obtenus restent acquis.
 
 ## Comment jouer
 
 1. Choisis un pseudo. Sur le site, accepte le cookie qui garde ton profil sur ce navigateur. Si ton profil est reconnu, tu reprends directement ta partie.
-2. Choisis « Cinéma », « Jeux vidéo » ou « Séries ». Le nom du tableau ouvre la galerie des vingt fresques de chaque catégorie.
+2. Choisis « Cinéma », « Jeux vidéo », « Séries » ou « Animation ». Le nom du tableau ouvre la galerie des vingt fresques de chaque catégorie.
 3. Survole le dessin ou touche une silhouette. Clique sur la zone qui s’éclaire et saisis le titre. Le jeu accepte les petites fautes, beaucoup de sigles et les titres originaux.
 4. Si tu bloques, demande un indice ou quatre propositions. Le coût de chaque aide s’affiche avant son utilisation.
 5. Les silhouettes trouvées gardent un fin contour vert. Clique dessus pour retrouver le titre et lire « Le clin d’œil ». Le compteur affiche tes découvertes sur la fresque.
@@ -31,7 +33,7 @@ La molette ou le pincement permettent de zoomer. Glisse pour te déplacer. Au cl
 
 Les essais sont illimités. Le score de chaque titre s’arrête à zéro. Une aide déjà demandée peut être relue gratuitement. Dix bonnes réponses rapportent jusqu’à 1 000 points par tableau.
 
-Les trois catégories rapportent chacune jusqu’à 20 000 points. Le classement général additionne les scores des trois catégories. Les filtres permettent de comparer les joueurs dans une seule catégorie. Le rang dépend des points, puis du nombre de titres trouvés. Les joueurs à égalité partagent leur rang.
+Les quatre catégories rapportent chacune jusqu’à 20 000 points. Le classement général additionne les scores des quatre catégories. Les filtres permettent de comparer les joueurs dans une seule catégorie. Le rang dépend des points, puis du nombre de titres trouvés. Les joueurs à égalité partagent leur rang.
 
 ## Pseudo et sauvegarde
 
@@ -49,7 +51,7 @@ Avec Node.js 22.13 ou une version plus récente, depuis la racine du dépôt, la
 node scripts/local.mjs
 ```
 
-Ouvre [le jeu local](http://127.0.0.1:8787). Aucun paquet tiers à installer. L’adaptateur local crée une base SQLite dans `.local/`. Cette base est indépendante du classement en ligne et exclue de Git. Les migrations sont appliquées automatiquement au démarrage. Ce changement d’illustrations ne nécessite aucune migration supplémentaire.
+Ouvre [le jeu local](http://127.0.0.1:8787). Aucun paquet tiers à installer. L’adaptateur local crée une base SQLite dans `.local/`. Cette base est indépendante du classement en ligne et exclue de Git. Les migrations sont appliquées automatiquement au démarrage. La migration `0003_animation.sql` met à zéro les deux nouveaux compteurs d’Animation. Elle préserve les anciens profils, leurs découvertes et leurs scores.
 
 ### Vérifier le jeu et produire le fichier autonome
 
@@ -59,9 +61,38 @@ npm test
 npm run offline
 ```
 
-La commande d’export crée `exports/Plan-Large.html`. Ce fichier réunit les 60 tableaux, les vignettes, les tracés, les polices et les sons. Ouvre-le directement dans un navigateur. Sur un nouvel appareil, cette édition s’ouvre sur les séries. Elle demande un pseudo et garde la partie dans le navigateur si le stockage local est autorisé. Le classement partagé reste sur le site.
+La commande d’export crée `exports/Plan-Large.html`. Ce fichier réunit les 80 tableaux, les vignettes, les tracés, les polices et les sons. Ouvre-le directement dans un navigateur. Sur un nouvel appareil, cette édition s’ouvre sur la catégorie Animation. Elle demande un pseudo et garde la partie dans le navigateur si le stockage local est autorisé. Le classement partagé reste sur le site.
 
-Les tests vérifient les 1 704 tracés et leur séparation au pixel près, les 600 titres et leurs variantes, les 1 800 mauvaises propositions et deux parties complètes. Ils couvrent aussi le pseudo obligatoire, le zoom, le clavier, les liens directs, la reprise des anciennes parties, les classements et les accès concurrents.
+Les tests vérifient les 2 382 tracés et leur séparation au pixel près, les 800 titres et leurs variantes, les 2 400 mauvaises propositions et deux parties complètes. Ils couvrent aussi le pseudo obligatoire, le zoom, le clavier, les liens directs, la reprise des anciennes parties, les classements et les accès concurrents.
+
+## Dessins animés et animés
+
+Le petit train prend le virage trop vite, le bocal se renverse et les passagers cherchent comment freiner. Dans la cour du temple, un coup de gong fait pleuvoir les tuiles. Chaque tableau raconte une histoire dans une technique différente.
+
+| N° | Ouvrir la fresque | Direction artistique |
+| ---: | --- | --- |
+| 01 | [Le train de minuit](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/feutrine) | Laine cardée et feutrage à l’aiguille |
+| 02 | [L’écho du gong](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/bronze) | Bas-relief en bronze patiné |
+| 03 | [Un penalty pour la fête](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/arabesques) | Art nouveau · Lithographie à arabesques |
+| 04 | [La dernière passerelle](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/sables) | Sable coloré ratissé |
+| 05 | [Le vol sous la verrière](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/riso) | Risographie fluo à quatre encres |
+| 06 | [Une rame en suspens](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/neons) | Fresque en tubes de néon |
+| 07 | [L’heure de la crue](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/batik) | Batik javanais · Cire sur soie |
+| 08 | [La course prend l’eau](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/bobine) | Cartoon noir et blanc sur pellicule |
+| 09 | [La valse du dégel](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/cristal) | Verre soufflé de Murano |
+| 10 | [L’aiguillage des étoiles](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/cyan) | Cyanotype bleu de Prusse |
+| 11 | [Le bal des bagages](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/boiseries) | Marqueterie · Érable, noyer et bois précieux |
+| 12 | [Panique au passage à niveau](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/patchwork) | Patchwork de coton et de laine |
+| 13 | [Livraison sur la touche](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/pastels) | Pastels gras en sgraffito |
+| 14 | [La rue des boulettes](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/confettis) | Piñatas en crépon et papier mâché |
+| 15 | [Le quai des promesses](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/volutes) | Quilling · Papier sur tranche |
+| 16 | [La grande éclaboussure](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/ceramique) | Céramique pop au pochoir |
+| 17 | [L’escorte de la lune](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/laque) | Laque noire et or en maki-e |
+| 18 | [Le torrent de verre](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/perles) | Perles de verre · Chaquira mexicaine |
+| 19 | [Le canon à bonbons](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/graffiti) | Graffiti à la bombe sur brique |
+| 20 | [Le banquet du donjon](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/argile) | Terre cuite inspirée des haniwa |
+
+[![Les combattants et le gong fendu en bronze](public/art/bronze.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#animation/bronze)
 
 ## Séries
 
@@ -117,6 +148,8 @@ Les tests vérifient les 1 704 tracés et leur séparation au pixel près, les 6
 
 ## Cinéma
 
+[![Le souper des ombres en noir et vermillon](public/art/souper.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/souper)
+
 [![L’œil de la vague, un sauvetage au large du mont Fuji](public/art/vague.webp)](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/vague)
 
 | N° | Ouvrir la fresque | Direction artistique |
@@ -125,7 +158,7 @@ Les tests vérifient les 1 704 tracés et leur séparation au pixel près, les 6
 | 02 | [Les cinq lumières](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/signal) | Gouache et encres de science-fiction |
 | 03 | [Minuit à la rotonde](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/musee) | Gouache des années soixante |
 | 04 | [La brèche en pain d’épices](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/gouter) | Théâtre de poupées · Bois sculpté |
-| 05 | [Le souper des ombres](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/souper) | Huile en clair-obscur |
+| 05 | [Le souper des ombres](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/souper) | Gravure victorienne · Noir et vermillon |
 | 06 | [Le gala dérape](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/glace) | Pixel art alpin |
 | 07 | [L’œil de la vague](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/vague) | Estampe japonaise à l’indigo |
 | 08 | [Ça swingue sous l’averse](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/bal) | Impressionnisme · Huile au couteau |
@@ -146,10 +179,10 @@ Les tests vérifient les 1 704 tracés et leur séparation au pixel près, les 6
 
 La version publiée s’appuie sur un Worker et une base D1. Cette édition du dépôt contient la même interface, les mêmes règles et le même gestionnaire de requêtes. Le serveur local les relie à SQLite, sans identifiant de déploiement.
 
-- `site/index.html` et `public/` contiennent l’interface, les 60 illustrations WebP en format panoramique, les vignettes et les sons.
+- `site/index.html` et `public/` contiennent l’interface, les 80 illustrations WebP en format panoramique, les vignettes et les sons.
 - `lib/engine.js` gère les variantes de titres, les coordonnées, le zoom et les points. Le script d’assemblage en produit une copie dans `public/`.
 - `lib/game-server.mjs` traite les réponses, les pseudos et le classement. Les migrations SQL se trouvent dans `drizzle/`.
 - `catalogue/` contient les textes et sommets des contours. Le script `scripts/assembler.mjs` sépare les silhouettes du jeu des solutions côté serveur. **Ces fichiers et les tests dévoilent les réponses.**
 - L’assemblage calcule une empreinte `rev` à partir de chaque dessin et de sa vignette. Le navigateur recharge les images modifiées avec leurs nouveaux contours. Le fichier autonome embarque les images directement.
 
-Les illustrations originales ont été créées avec ImageGen. Chaque zone a été délimitée sur le dessin final. Le décor et les actions des personnages donnent des indices sur les films, les séries et les jeux. Les deux bruitages sont des créations Sound. Les licences SIL Open Font License des polices Bricolage Grotesque et Archivo Black figurent dans `public/type/`.
+Les illustrations originales ont été créées avec ImageGen. Chaque zone a été délimitée sur le dessin final. Le décor et les actions des personnages donnent des indices sur les films, les séries, les jeux vidéo et les œuvres d’animation. Les deux bruitages sont des créations Sound. Les licences SIL Open Font License des polices Bricolage Grotesque et Archivo Black figurent dans `public/type/`.

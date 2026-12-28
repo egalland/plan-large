@@ -1,15 +1,18 @@
-Le souper des ombres|Huile en clair-obscur|Une cuillère tinte. Le photographe bascule, entraîne la nappe et tout le dîner glisse vers le gouffre.|#ef9976|51 55 1.8
+Le souper des ombres|Gravure victorienne · Noir et vermillon|Une cuillère tinte. Le photographe bascule, entraîne la nappe et tout le dîner glisse vers le gouffre.|#ff7764|51 55 1.8
 
 eclair|Frankenstein|Frankenstein 1931;Le monstre de Frankenstein;La créature de Frankenstein;Frankenstein de James Whale;Frankenstien|1175|322
-Le maître d’hôtel foudroyé, le bras encore levé
+Le maître d’hôtel frappé par la foudre et les bobines électriques
 Un savant rassemble des morceaux de corps. Un orage lui permet de tester sa théorie.
 L’orage alimente les électrodes du laboratoire. Les deux boulons au cou du serveur évoquent la créature réanimée par le docteur en 1931.
 Docteur Jekyll et M. Hyde|Le Golem|Re-Animator
-1040,458 1054,421 1085,382 1094,346 1093,322 1110,292 1145,273 1149,261 1133,258 1132,248 1144,247 1137,222 1148,202 1163,194 1186,202 1194,228 1188,242 1198,241 1199,254 1187,255 1190,264 1224,254 1235,254 1231,220 1223,198 1190,181 1164,173 1168,165 1185,161 1181,147 1199,131 1204,120 1229,129 1237,151 1257,152 1271,176 1265,186 1241,185 1251,213 1266,248 1264,277 1230,309 1236,359 1202,370 1167,387 1120,405 1132,357 1107,398 1072,446 1064,473 1042,470
-964,413 961,389 970,383 957,367 972,354 973,331 964,320 982,316 990,329 980,343 982,356 998,364 1015,357 1034,367 1031,342 1043,338 1038,327 1057,320 1074,327 1069,342 1068,393 1065,400 1054,414
+1037,456 1050,428 1085,382 1094,346 1093,322 1110,292 1145,273 1149,261 1133,258 1132,248 1144,247 1137,222 1148,202 1163,194 1186,202 1194,228 1188,242 1198,241 1199,254 1187,255 1190,264 1224,254 1235,254 1231,220 1223,198 1190,181 1164,173 1168,165 1185,161 1181,147 1199,131 1204,120 1229,129 1237,151 1257,152 1271,176 1265,186 1241,185 1251,213 1266,248 1264,277 1230,309 1236,359 1202,370 1167,387 1120,405 1132,357 1107,398 1072,446 1064,473 1042,470
+964,412 961,393 969,383 957,370 975,353 975,330 965,326 967,318 988,317 993,326 982,330 982,355 1001,363 1018,355 1038,365 1035,337 1042,334 1038,326 1054,319 1070,324 1075,334 1068,337 1071,394 1065,400 1055,413
+996,326 1035,311 1065,311 1088,286 1088,279 1108,266 1130,245 1127,238 1105,260 1083,276 1082,286 1062,305 1035,305 994,320
+1202,226 1228,236 1227,241 1207,234
+1256,216 1270,192 1285,195 1298,178 1329,167 1331,172 1302,184 1287,202 1274,200 1262,225
 
 vol|Les Oiseaux|Oiseaux;The Birds;Les oiseaux d Hitchcock;Les oiseaux de Alfred Hitchcock;Les oiseaux de Hitchcock;The Birds Hitchcock|954|106
-La nuée qui brise le vitrail
+La nuée qui traverse la verrière en éclats
 Dans une petite ville de la côte californienne, le ciel devient dangereux.
 Les corbeaux et les goélands franchissent la verrière comme ceux qui attaquent Bodega Bay dans le film d’Hitchcock.
 Psychose|The Crow|Les Corbeaux
@@ -34,7 +37,7 @@ Poltergeist|Conjuring|La Malédiction
 ailes|Dracula|Bram Stoker's Dracula;Dracula de Bram Stoker;Le comte Dracula;Dracula de Coppola;Dracula 1992;Dracula de Francis Ford Coppola|1380|320
 Le convive en cape noire qui se change en chauves-souris
 Un comte de Transylvanie met le cap sur l’Angleterre.
-La cape doublée de rouge se défait en chauves-souris. Le comte de Bram Stoker peut prendre la forme de cet animal.
+La doublure vermillon s’ouvre sur un vol de chauves-souris. Le comte de Bram Stoker peut prendre la forme de cet animal.
 Entretien avec un vampire|Vampire, vous avez dit vampire ?|Une nuit en enfer
 1088,463 1116,417 1148,394 1209,378 1223,393 1226,378 1204,374 1245,362 1255,341 1281,322 1278,301 1317,284 1304,263 1323,259 1313,238 1321,217 1349,202 1373,211 1382,231 1373,255 1416,249 1455,299 1450,329 1472,364 1520,396 1517,441 1526,467 1507,494 1497,540 1460,579 1431,587 1432,511 1424,444 1397,408 1360,394 1320,399 1291,426 1245,425 1186,414 1146,438
 1373,182 1399,176 1416,193 1434,183 1447,193 1422,199 1416,215 1405,198
@@ -45,7 +48,7 @@ Entretien avec un vampire|Vampire, vous avez dit vampire ?|Une nuit en enfer
 porte|Shining|The Shining;Le Shining;Shinning;Shining l'enfant lumière;L'enfant lumière;Shining de Kubrick;The Shining 1980|1593|300
 La hache dans la porte et le tricycle sur la moquette
 Un écrivain s’installe avec sa famille dans un hôtel fermé pour l’hiver.
-Les motifs de la moquette de l’Overlook, le tricycle de Danny et la hache de Jack partagent ici le même coin de couloir.
+Dans les couloirs de l’Overlook, Danny longe cette moquette en tricycle. La hache fichée dans la porte annonce le danger qui le guette.
 Misery|Massacre à la tronçonneuse|Fenêtre secrète
 1538,185 1560,150 1596,104 1593,183 1609,134 1619,256 1633,326 1609,384 1620,479 1595,491 1586,405 1556,424 1578,369 1546,348 1582,312 1545,256 1551,226
 1479,586 1493,567 1513,574 1524,551 1519,538 1554,532 1569,543 1590,537 1595,518 1576,512 1520,509 1528,498 1576,505 1608,495 1614,507 1602,520 1611,564 1635,580 1638,605 1627,626 1601,637 1578,626 1568,603 1551,620 1517,614 1497,623 1479,611
@@ -69,9 +72,9 @@ Scream|Bal de l’horreur|Suspiria
 273,482 293,461 279,504 287,534 278,558 266,518
 
 taille|Edward aux mains d’argent|Edward;Edward Scissorhands;Edouard;Édouard aux mains d’argent;Edward aux mains d’argent;Edward mains d'argent;Edouard aux mains d argent;Edward au main d argent;Edward aux mains de ciseaux;Edward ciseaux;Edward aux mains d argent de Tim Burton|1330|484
-Le jardinier aux doigts de métal qui tente de retenir la nappe
+Le jardinier qui tente de saisir la nappe avec ses cisailles
 Un inventeur meurt avant d’avoir terminé les mains de sa créature.
-Le cygne de buis témoigne de son adresse à tailler les haies. Ses longues lames à la place des doigts rendent la nappe plus difficile à saisir.
+Le cygne de buis témoigne de son adresse à tailler les haies. Avec des cisailles en guise de mains, il risque surtout de mettre la nappe en pièces.
 Big Fish|Sweeney Todd|Beetlejuice
 967,635 1053,559 1080,505 1108,480 1146,447 1167,425 1190,419 1222,433 1296,435 1322,405 1364,399 1400,422 1421,455 1423,495 1417,514 1430,552 1413,597 1416,653 1456,668 1502,722 1575,831 1594,879 1538,857 1497,858 1468,839 1420,868 1385,875 1384,859 1304,817 1268,800 1282,758 1311,740 1316,708 1294,699 1243,731 1252,708 1261,673 1318,658 1364,680 1375,708 1367,751 1404,728 1376,662 1345,647 1313,651 1249,669 1241,709 1232,752 1165,711 1145,684 1098,698 1156,658 1031,631 1163,635 1153,602 1166,547 1200,487 1173,476 1136,494 1115,537 1087,544 1071,574 1019,644 1044,588
 1224,910 1255,885 1241,816 1249,805 1307,821 1381,866 1362,894 1320,917 1328,938 1270,938
@@ -82,12 +85,12 @@ Deux jeunes Américains s’écartent du chemin dans la lande anglaise. La plein
 La tour de Big Ben situe le dîner à Londres. Le visage qui s’allonge et les griffes qui percent le costume rappellent la transformation de David.
 La Mouche|Wolfman|La Féline
 397,306 425,293 458,287 496,300 537,319 546,347 531,338 534,370 550,364 547,342 603,354 644,405 674,439 686,481 723,515 727,545 707,526 691,516 694,551 680,524 666,521 668,549 651,519 644,548 632,551 630,517 616,542 609,540 618,499 634,490 609,465 575,409 574,466 609,525 568,531 509,497 453,441 411,394 390,388 403,355 404,338 410,323
-188,329 203,151 222,97 211,85 207,65 216,49 242,41 263,56 272,79 260,99 233,108 257,180 243,282 233,327
+191,324 195,183 216,160 225,107 210,92 201,72 207,54 224,42 243,40 263,54 270,76 257,102 236,107 241,137 255,175 245,183 249,270 234,323
 
 cuillere|Get Out|Getout;Get Out de Jordan Peele;Fuis;Get out 2017|452|736
 La tasse, la cuillère et le photographe qui s’enfonce dans le sol
 Un jeune photographe rencontre sa belle-famille. Sa belle-mère lui propose une séance d’hypnose.
-Le tintement d’une cuillère contre de la porcelaine suffit à envoyer le photographe de Jordan Peele dans le gouffre.
+La cuillère de Missy tinte contre la tasse. Sous hypnose, Chris, le photographe, s’enfonce dans le vide sans pouvoir appeler à l’aide.
 Us|Nope|Midsommar
 0,352 51,296 109,292 154,321 188,354 198,397 189,444 207,464 191,484 194,528 165,556 95,589 114,634 161,588 207,594 232,612 245,653 232,675 239,721 283,727 299,744 293,756 305,775 261,794 203,788 176,766 202,758 199,720 228,720 223,675 202,692 165,678 146,710 174,734 168,777 133,827 104,882 75,941 0,941
 283,721 285,714 313,724 270,696 275,687 311,701 284,668 292,661 333,690 310,652 324,648 346,695 356,701 346,673 360,641 394,624 431,626 460,654 475,684 522,695 583,740 624,784 661,723 691,713 728,730 764,709 790,727 791,779 749,876 716,894 710,821 673,923 619,941 456,937 412,929 376,841 357,818 363,781 326,747
