@@ -1,6 +1,6 @@
 {
   "name": "plan-large",
-  "version": "7.0.0",
+  "version": "8.0.0",
   "description": "80 fresques et 800 titres de cinéma, de jeux vidéo, de séries et d’animation à retrouver en français.",
   "type": "module",
   "private": true,
@@ -13,7 +13,8 @@
   "scripts": {
     "start": "node scripts/local.mjs",
     "build": "node scripts/assembler.mjs",
-    "test": "node tests/answers.mjs && node tests/geometry.mjs && node tests/parcours.mjs && node --test tests/score.mjs",
+    "test": "node tests/answers.mjs && node tests/geometry.mjs && node tests/parcours.mjs && node --test tests/score.mjs tests/pages.mjs",
+    "pages": "node scripts/assembler.mjs && node scripts/pages.mjs",
     "offline": "node scripts/assembler.mjs && node scripts/export.mjs"
   }
 }

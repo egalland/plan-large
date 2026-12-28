@@ -5,6 +5,32 @@
  const {icon}=window, NS='http://www.w3.org/2000/svg';
  const app=$('app'),stage=$('stage'),view=$('viewport'),world=$('world'),picture=$('picture'),shapes=$('shapes'),details=$('details'),panel=$('answer'),modal=$('modal'),body=$('modalBody');
  const offline=!!globalThis.PL_OFFLINE;
+ const siteUrl='https://plan-large.emmanuel-galland117.chatgpt.site';
+ const pages=!offline&&window.location?.origin==='https://egalland.github.io';
+ const endpoint=(pages?siteUrl:'')+'/api/game';
+ // Normal play uses HttpOnly cookies. A browser that refuses partitioned
+ // cookies can opt into a separate, short-lived profile for this tab.
+ const tabKey='plan-large.onglet.v1';
+ let tabToken='',temporary=false;
+ if(pages){
+  $('pagesLinks').hidden=false;
+  try{
+   const saved=sessionStorage.getItem(tabKey);
+   if(/^[a-f0-9]{64}$/.test(saved||''))tabToken=saved;
+  }catch{}
+ }
+ function forgetTab(){
+  if(!tabToken)return;
+  tabToken='';
+  try{sessionStorage.removeItem(tabKey)}catch{}
+ }
+ function newTab(){
+  tabToken=Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join('');
+  try{sessionStorage.setItem(tabKey,tabToken)}catch{
+   tabToken='';
+   throw Error('Ce navigateur bloque le stockage. Ouvre Plan Large sur ChatGPT pour jouer.');
+  }
+ }
  // The portable edition supplies lazy blob URLs. Only tag network resources.
  if(!offline)for(const s of scenes){
   s.src+='?v='+s.rev;
@@ -156,13 +182,23 @@
  async function api(data=null,query=''){
    let response,d;
    try{
-    response=await fetch('/api/game'+query,{cache:'no-store',credentials:'same-origin',signal:AbortSignal.timeout(12000),
-     ...(data?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{})});
+    const headers=tabToken?{'X-Plan-Session':tabToken}:{};
+    if(data)headers['Content-Type']='application/json';
+    response=await fetch(endpoint+query,{cache:'no-store',credentials:tabToken?'omit':pages?'include':'same-origin',
+     signal:AbortSignal.timeout(12000),headers,redirect:'error',referrerPolicy:'same-origin',
+     ...(data?{method:'POST',body:JSON.stringify(data)}:{})});
     d=await response.json();
    }catch{throw Error('Connexion interrompue. Réessaie dans un instant.')}
    if(!response.ok){
     if(d.profile){activate(d.profile);if(data?.action!=='begin'&&data?.action!=='register')toast(d.error)}
     if(response.status===401)requestAlias(d.error||'Choisis un pseudo pour jouer.');
+    if(pages&&d.blocked&&!tabToken){
+     temporary=true;
+     cookie.checked=false;
+     $('consent').querySelector('span').textContent='J’accepte de jouer dans cet onglet seulement.';
+     $('privacy').textContent='Ton score et ton pseudo resteront publics. Tu perdras l’accès au profil en fermant l’onglet ou après 12 h sans jouer. Pour le garder, utilise le site ChatGPT.';
+     play.firstChild.nodeValue='Jouer dans cet onglet ';
+    }
     throw Error(d.error||'Le jeu ne répond pas.');
    }
    return d;
@@ -178,6 +214,7 @@
   $('entry-edition').textContent=(cat.long||cat.label)+'  ·  '+num(cat.items.indexOf(s)+1)+' / '+cat.items.length;
   $('entry-scene').textContent=s.name;
   document.title='Plan Large — '+cat.label;
+  if(pages)$('originProfile').href=siteUrl+'/'+(link?'#'+link.key+'/'+s.id:'');
  }
  function activate(profile,link=route()||initialLink){
   if(!profile?.nickname)return requestAlias();
@@ -200,6 +237,7 @@
   play.disabled=!valid||(!offline&&!cookie.checked);
  }
  function requestAlias(message=''){
+  forgetTab();
   if(modal.open)modal.close();
   if(player){
    progress=E.restore(null,scenes);
@@ -252,7 +290,8 @@
   try{
    if(offline)activate({...progress,nickname});
    else{
-    await api({action:'begin',nickname,cookieAccepted});
+    if(temporary){if(!tabToken)newTab()}
+    else await api({action:'begin',nickname,cookieAccepted});
     const result=await api({action:'register',nickname,cookieAccepted});
     activate(result.profile,route()||{key:'animation'});
    }
@@ -673,7 +712,6 @@
   line('trophy',(maxAll*100).toLocaleString('fr-FR')+' points en jeu',offline?'Ton score reste dans ce navigateur.':'Le classement général additionne tes points des quatre catégories. Chacune peut rapporter 20 000 points.')+
   act('modal-close','Jouer','arrow','accent wide'));
  }
- const siteUrl='https://plan-large.emmanuel-galland117.chatgpt.site';
  const onlineButton=()=>'<a class="action accent wide" href="'+siteUrl+'#'+category+'/'+scene.id+'" rel="noopener" target="_blank">Jouer en ligne '+icon('arrow')+'</a>';
  function stats(boards,label,key='all',split=false){
   const result=categoryScore(key,boards);
@@ -687,6 +725,7 @@
   if(!player)return;
   if(!rename){
    const note=offline?(store?'Ton pseudo et tes scores restent sur cet appareil. Le classement est disponible en ligne.':'Le stockage est bloqué. Tes résultats seront perdus en fermant cette page.'):
+    tabToken?'Cette partie reste accessible dans cet onglet pendant 12 h après ta dernière action. Ton pseudo et tes scores resteront publics après la fermeture.':
     'Le cookie conserve ton profil pendant 180 jours après ta dernière action. Si tu l’effaces, tu perds l’accès à ce profil.';
    openDialog('profile','Mon profil',stats(player.boards,player.nickname,'all',true)+
     (offline?onlineButton():act('ranking','Classement','trophy','accent wide'))+

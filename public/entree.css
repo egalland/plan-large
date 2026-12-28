@@ -102,3 +102,7 @@
  .ticket{animation:appear .32s ease-out both}
  @keyframes appear{from{transform:translateY(7px);opacity:0}to{transform:none;opacity:1}}
 }
+#pagesLinks:not([hidden]){display:flex;gap:.45rem 1rem;flex-wrap:wrap;justify-content:space-between;margin-top:1rem}
+#pagesLinks a{color:var(--paper);font-weight:620;font-size:.925rem;text-decoration:underline;text-underline-offset:.2rem;padding-block:.48rem}
+#pagesLinks a:first-child,#pagesLinks a:hover{color:var(--yellow)}
+#pagesLinks a:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}

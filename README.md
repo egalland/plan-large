@@ -1,5 +1,7 @@
 # Plan Large
 
+[Jouer sur GitHub Pages](https://egalland.github.io/games/plan-large/) · [Reprendre sa partie sur ChatGPT](https://plan-large.emmanuel-galland117.chatgpt.site/) · [Tous les jeux](https://egalland.github.io/games/)
+
 **[Animation](https://plan-large.emmanuel-galland117.chatgpt.site/#animation) · [Séries](https://plan-large.emmanuel-galland117.chatgpt.site/#series) · [Jeux vidéo](https://plan-large.emmanuel-galland117.chatgpt.site/#jeux-video) · [Cinéma](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema)**
 
 80 fresques  ·  800 titres à retrouver  ·  80 000 points
@@ -41,6 +43,10 @@ Le pseudo est obligatoire dès la première partie, y compris pour un lien direc
 
 Le site demande ton accord pour un cookie de jeu qui expire après 180 jours d’inactivité. Effacer ce cookie fait perdre l’accès au profil. Aucune adresse électronique n’est demandée.
 
+GitHub Pages présente les fresques et les contrôles du jeu. Le serveur de Plan Large sur ChatGPT garde la base des profils, des scores et des classements. Les deux adresses partagent les mêmes classements et les pseudos restent uniques. Les profils sont distincts sur les deux adresses. Pour reprendre une partie commencée sur ChatGPT, utilise « Reprendre mon profil ChatGPT » dans le navigateur où tu as créé ton pseudo.
+
+Sur GitHub Pages, un cookie partitionné distinct garde ton profil. Si le navigateur le bloque, tu peux choisir une partie limitée à l’onglet. Dans ce cas, tu perds l’accès à cette partie en fermant l’onglet ou après 12 heures sans jouer. Le score reste dans le classement et le pseudo reste réservé jusqu’à expiration du profil.
+
 Le serveur valide chaque action et calcule les points. Une réponse déjà validée ne rapporte rien une deuxième fois. Un compteur de révision protège la partie quand plusieurs onglets sont ouverts. Les anciens profils gardent leurs points. Les sauvegardes anonymes locales des éditions précédentes ne sont pas importées au classement.
 
 ## Lancer le jeu en local
@@ -52,6 +58,14 @@ node scripts/local.mjs
 ```
 
 Ouvre [le jeu local](http://127.0.0.1:8787). Aucun paquet tiers à installer. L’adaptateur local crée une base SQLite dans `.local/`. Cette base est indépendante du classement en ligne et exclue de Git. Les migrations sont appliquées automatiquement au démarrage. La migration `0003_animation.sql` met à zéro les deux nouveaux compteurs d’Animation. Elle préserve les anciens profils, leurs découvertes et leurs scores.
+
+### Préparer GitHub Pages
+
+```sh
+npm run pages
+```
+
+Le script assemble les données puis prépare les 178 fichiers publics dans `exports/games/plan-large/`. Copie le contenu du dossier dans [games/plan-large/](https://github.com/egalland/egalland.github.io/tree/master/games/plan-large). Le client interroge le serveur existant depuis la seule origine distante autorisée `https://egalland.github.io`. Les fichiers publiés sur Pages ne contiennent ni données joueur ni corrigés. Un lien direct comme [Le train de minuit](https://egalland.github.io/games/plan-large/#animation/feutrine) conserve la fresque demandée après connexion.
 
 ### Vérifier le jeu et produire le fichier autonome
 
