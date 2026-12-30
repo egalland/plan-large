@@ -60,7 +60,7 @@ const check={URL:mockURL,atob,Blob};
 runInNewContext(read('films.js')+'\n'+loader+'\n'+game,check);
 assert.equal(check.PL_OFFLINE.length,80);
 for(const type of ['cinema','jeux-video','series','animation'])assert.equal(check.PL_OFFLINE.filter(s=>s.category===type).length,20);
-assert.equal(check.PL_OFFLINE.flatMap(s=>s.films).filter(f=>f.title&&f.hint&&f.others.length===3&&f.card?.year).length,800);
+assert.equal(check.PL_OFFLINE.flatMap(s=>s.films).filter(f=>f.title&&f.hint&&f.others.length===3&&f.card?.year&&f.card.poster.image).length,800);
 for(const [i,s] of check.PL_OFFLINE.entries())for(const [j,f] of s.films.entries())assert.equal(f.id,key[i].films[j].id);
 for(const k of ['juste','rate'])assert.equal(check.PL_SOUNDS[k].split(',')[1],b64('sons/'+k+'.mp3'));
 assert.equal(actual.size,0);

@@ -10,7 +10,7 @@
 
 **Chaque fresque réunit dix titres dans une même scène.** Survole un détail, clique sur la silhouette qui s’éclaire et donne le titre de l’œuvre.
 
-**Chaque bonne réponse dévoile une fiche illustrée.** L’année figure sur un détail de la fresque cadré au format affiche. Deux lignes donnent les crédits de l’œuvre ou, pour un jeu, son développeur et son genre. « Le clin d’œil » explique le lien avec le dessin.
+**Chaque bonne réponse dévoile l’affiche de l’œuvre ou la jaquette du jeu.** L’année accompagne le titre. Deux lignes donnent les crédits de l’œuvre ou, pour un jeu, son développeur et son genre. « Le clin d’œil » explique le lien avec le dessin.
 
 La version 7 ajoute 20 fresques de dessins animés et d’animés, dont des scènes en verre soufflé, en laque et en perles de verre. Les 200 titres d’Animation ont leur propre classement et comptent aussi dans le total général.
 
@@ -33,7 +33,19 @@ La molette ou le pincement permettent de zoomer. Glisse pour te déplacer. Au cl
 - **Animation** · Année, réalisation ou auteur d’origine, puis voix originales ou studio.
 - **Jeux vidéo** · Année de sortie, équipe de développement et genre.
 
-Quand le jeu accepte plusieurs adaptations, la fiche présente une version liée au dessin. Pour les sagas de jeux vidéo sans épisode précisé, elle retient le premier jeu. Les crédits sont une sélection. Les illustrations proviennent des fresques de Plan Large. Aucune affiche officielle ni requête vers une base d’images externe n’est nécessaire.
+Quand le jeu accepte plusieurs adaptations, la fiche présente une version liée au dessin. Pour les sagas de jeux vidéo sans épisode précisé, elle retient le premier jeu. Quelques bornes d’arcade ont une affiche promotionnelle et certains jeux anciens sont représentés par la boîte d’un portage. Les crédits sont une sélection.
+
+### Affiches et jaquettes
+
+Depuis la version 10, la fiche et la collection affichent des images hébergées par des catalogues externes. Le lien sous chaque image ouvre sa source. La zone du dessin sert uniquement à repérer la question avant de répondre. Le serveur fournit les liens des œuvres résolues, y compris pour les anciennes sauvegardes.
+
+Le navigateur charge les images au moment de la consultation, sans transmettre le pseudo ni les scores. La source reçoit une requête réseau avec l’adresse IP du visiteur. Une connexion est nécessaire pour voir les affiches, même dans le fichier autonome. En cas d’indisponibilité, le texte et les commandes restent accessibles.
+
+- Les liens de films proviennent des index publics [Movie Poster WebURL](https://huggingface.co/datasets/ROSCOSMOS/Movie-Poster-WebURL-Dataset-1874-2025) et [Full TMDB Movies Dataset](https://huggingface.co/datasets/ada-datadruids/full_tmdb_movies_dataset), issus de [TMDB](https://www.themoviedb.org/). Les correspondances ont été vérifiées par titre, date et crédits. Le jeu ne fait aucune requête à l’API de recherche de TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.
+- Les données de [TVmaze](https://www.tvmaze.com/api#licensing) ont été sélectionnées, réduites aux liens de série et d’image et associées aux identifiants de Plan Large. Cette sélection identifiée par la source TVmaze dans `catalogue/affiches.json` est diffusée sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+- Les affiches historiques renvoient à leur notice [Wikimedia Commons](https://commons.wikimedia.org/). Les liens des jaquettes et des dépliants promotionnels proviennent de [LaunchBox](https://gamesdb.launchbox-app.com/) et d’[IGDB](https://www.igdb.com/).
+
+Le dépôt contient les liens des affiches et des jaquettes. Les images restent la propriété de leurs ayants droit. Les licences des métadonnées ne donnent pas de licence générale sur les images.
 
 ## Score et classement
 
@@ -207,7 +219,7 @@ La version publiée s’appuie sur un Worker et une base D1. Cette édition du d
 - `site/index.html` et `public/` contiennent l’interface, les 80 illustrations WebP en format panoramique, les vignettes et les sons.
 - `lib/engine.js` gère les variantes de titres, les coordonnées, le zoom et les points. Le script d’assemblage en produit une copie dans `public/`.
 - `lib/game-server.mjs` traite les réponses, les pseudos et le classement. Les migrations SQL se trouvent dans `drizzle/`.
-- `catalogue/` contient les textes et sommets des contours. `catalogue/fiches.json` associe les crédits à chaque identifiant de réponse. Le script `scripts/assembler.mjs` réserve les fiches et les solutions à `lib/titres.json`. Le serveur ne renvoie la fiche qu’une fois le titre validé. Le fichier autonome embarque toutes les données nécessaires pour jouer sans connexion. **Ces fichiers et les tests dévoilent les réponses.**
+- `catalogue/` contient les textes et sommets des contours. `catalogue/fiches.json` associe les crédits à chaque identifiant de réponse et `catalogue/affiches.json` référence le visuel correspondant. Le script `scripts/assembler.mjs` réserve les fiches et les solutions à `lib/titres.json`. Le serveur ne renvoie la fiche qu’une fois le titre validé. Le fichier autonome embarque toutes les données nécessaires pour jouer sans connexion. **Ces fichiers et les tests dévoilent les réponses.**
 - L’assemblage calcule une empreinte `rev` à partir de chaque dessin et de sa vignette. Le navigateur recharge les images modifiées avec leurs nouveaux contours. Le fichier autonome embarque les images directement.
 
 Les illustrations originales ont été créées avec ImageGen. Chaque zone a été délimitée sur le dessin final. Le décor et les actions des personnages donnent des indices sur les films, les séries, les jeux vidéo et les œuvres d’animation. Les deux bruitages sont des créations Sound. Les licences SIL Open Font License des polices Bricolage Grotesque et Archivo Black figurent dans `public/type/`.

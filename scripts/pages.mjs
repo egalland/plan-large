@@ -27,7 +27,7 @@ for(const file of files){
  await copyFile(join(root,'public',file),path);
 }
 const shell=await readFile(join(root,'site/index.html'),'utf8');
-const policy="default-src 'self'; base-uri 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' https://plan-large.emmanuel-galland117.chatgpt.site; object-src 'none'; form-action 'self'";
+const policy="default-src 'self'; base-uri 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://static.tvmaze.com https://image.tmdb.org https://www.themoviedb.org https://thumb.wikimedia.org https://images.launchbox-app.com https://gamesdb-images.launchbox-app.com https://images.igdb.com; media-src 'self' blob:; connect-src 'self' https://plan-large.emmanuel-galland117.chatgpt.site; object-src 'none'; form-action 'self'";
 const html=shell.replace('<meta charset="utf-8">','<meta charset="utf-8">\n  <meta http-equiv="Content-Security-Policy" content="'+policy+'">\n  <meta name="referrer" content="same-origin">');
 assert.ok(html.includes('Content-Security-Policy'));
 assert.ok(!/(href|src)="\//.test(html));

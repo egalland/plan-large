@@ -1,6 +1,6 @@
 {
   "name": "plan-large",
-  "version": "9.0.0",
+  "version": "10.0.0",
   "description": "80 fresques et 800 titres de cinéma, de jeux vidéo, de séries et d’animation à retrouver en français.",
   "type": "module",
   "private": true,

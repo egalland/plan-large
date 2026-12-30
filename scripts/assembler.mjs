@@ -14,6 +14,19 @@ const ids=[...cinema,...games,...series,...animation];
 const {locate,hit,identify,tokens}=globalThis.PL;
 // Ces fiches restent dans le corrigé, jamais dans les tracés envoyés au navigateur.
 const cards=JSON.parse(read('catalogue/fiches.json','utf8'));
+const posters=JSON.parse(read('catalogue/affiches.json','utf8'));
+const hosts={
+ 'TMDB':['www.themoviedb.org','image.tmdb.org'],
+ 'TVmaze':['www.tvmaze.com','static.tvmaze.com'],
+ 'Commons':['commons.wikimedia.org','thumb.wikimedia.org'],
+ 'LaunchBox':['gamesdb.launchbox-app.com','images.launchbox-app.com','gamesdb-images.launchbox-app.com'],
+ 'IGDB':['www.igdb.com','images.igdb.com']
+};
+for(const [id,poster] of Object.entries(posters)){
+ const [site,...cdns]=hosts[poster.source]||[];
+ assert(cards[id]&&cdns.some(host=>poster.image.startsWith('https://'+host+'/'))&&poster.url.startsWith('https://'+site+'/'),id+' source d’affiche inconnue');
+ cards[id].poster=poster;
+}
 // A shortcut may be shared only when the two titles belong to separate scenes.
 const shared={
  ac:['recolte-papillon','port-saut'],
@@ -115,7 +128,7 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
   const val=paths.flat(),x=val.filter((_,i)=>!(i%2)),y=val.filter((_,i)=>i%2);
   const box=[Math.floor(Math.min(...x)),Math.floor(Math.min(...y)),Math.ceil(Math.max(...x)),Math.ceil(Math.max(...y))];
   const card=cards[key];
-  assert(Number.isInteger(card?.year)&&card.year>=1890&&card.by&&card.credit,key+' fiche incomplète');
+  assert(Number.isInteger(card?.year)&&card.year>=1890&&card.by&&card.credit&&card.poster,key+' fiche incomplète');
   const f={id:key,title:answer,aliases:[...new Set(aliases.split(';'))],subject:alt,hint,why,others:a,card,anchor:[+px,+py],box,paths};
   if(exclusions[key])f.reject=exclusions[key];
   assert(hit(f,...f.anchor),key+' ancre en dehors de la silhouette');

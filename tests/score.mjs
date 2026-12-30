@@ -76,6 +76,8 @@ test('une seule facturation des aides, erreurs écrites et QCM, pas de double sc
  assert.equal(done.d.result.delta,20);
  assert.deepEqual(done.d.answers[film.id].card,film.card);
  assert.equal(done.d.answers[film.id].card.year,2017);
+ assert.equal(done.d.answers[film.id].card.poster.source,'TMDB');
+ assert(!JSON.stringify(await a.ranking()).includes('image.tmdb.org'));
  assert.equal(done.d.answers[first.films[1].id],undefined);
  assert.deepEqual((await a.call()).d.profile.answers[film.id].card,film.card);
  assert.equal((await a.play()).d.result.delta,0);

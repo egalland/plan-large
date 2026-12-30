@@ -5,6 +5,10 @@ const {PL:E}=globalThis,all=scenes.flatMap(s=>s.films);
 const ts=Date.now();
 let explicit=0,aliasCount=0,shortCount=0;
 assert.equal(new Set(all.map(f=>f.id)).size,800);
+assert.equal(new Set(all.map(f=>f.card.poster.image)).size,800,'Chaque œuvre a son propre visuel');
+for(const [id,path] of [['souper-porte','/movie/694'],['signal-automate','/movie/644'],['musee-fouet','/movie/85'],['bal-piano','/movie/713'],['bal-moulin','/movie/824'],['lucioles-faille','/shows/2993/stranger-things'],['course-banane','/games/dbid/41']]){
+ assert(all.find(f=>f.id===id).card.poster.url.endsWith(path),id);
+}
 const groups=Object.fromEntries(['cinema','jeux-video','series','animation'].map(type=>[type,scenes.filter(s=>s.category===type).flatMap(s=>s.films)]));
 for(const items of Object.values(groups)){
  assert.equal(items.length,200);
