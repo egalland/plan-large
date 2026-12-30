@@ -105,6 +105,7 @@ for(const withChoices of [false,true]){
    g.click(x,y);
    assert.equal(g.doc.activeElement.id,'title');
    assert(g.html().includes('id="guess"'));
+   assert(!g.html().includes('class="discovery"'));
    assert(g.html().includes(j>=60?s.anime?'Titre de l’animé':'Titre du dessin animé':j>=40?'Titre de la série':j>=20?'Titre du jeu':'Titre du film'));
    assert(!g.html().includes(esc(f.hint)));
    assert(!g.html().includes(esc(f.why)));
@@ -126,10 +127,13 @@ for(const withChoices of [false,true]){
      rejects++;
     }
     g.act('choices');assert(g.node('choices').hidden);
-    g.act('choices');g.act('pick',correct);
+    g.act('choices');assert(!g.html().includes('class="credits"'));g.act('pick',correct);
    }else g.type(f.aliases[0]);
    assert(g.html().includes(esc(f.why)),f.id);
    assert(g.html().includes(esc(f.title)),f.id);
+   assert(g.html().includes('<time datetime="'+f.card.year+'">'+f.card.year+'</time>'),f.id);
+   assert(g.html().includes(esc(f.card.by)),f.id);
+   assert(g.html().includes(esc(f.card.cast?.join(', ')||f.card.genre||f.card.studio)),f.id);
    assert.equal(g.save().boards[s.id].done.length,i+1);
    g.click(...f.anchor);
    assert.equal(g.save().boards[s.id].done.length,i+1);
@@ -156,6 +160,7 @@ for(const withChoices of [false,true]){
  again.act('filter-series','cinema');assert(again.node('modalBody').innerHTML.includes('200 / 200'));
  again.act('scene','signal');assert.equal(again.save().scene,'signal');
  again.act('review','signal-automate');assert(again.html().includes('Intelligence artificielle'));
+ assert(again.html().includes('Steven Spielberg')&&again.html().includes('Haley Joel Osment'));
  again.press('Escape');assert(again.node('answer').hidden);
 }
 const g=game(null,true),stage=g.viewport;

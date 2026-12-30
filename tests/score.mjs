@@ -61,16 +61,23 @@ test('une seule facturation des aides, erreurs écrites et QCM, pas de double sc
  const one=await a.play('hint');
  assert.equal(one.d.result.delta,-20);assert.equal(one.d.answers[film.id].hint,film.hint);
  assert.equal(one.d.answers[film.id].title,undefined);
+ assert.equal(one.d.answers[film.id].card,undefined);
  assert.equal((await a.play('hint')).d.result.delta,0);
  assert.equal((await a.play('answer','Paris Texas')).d.result.delta,-10);
  const four=await a.play('choices');
  assert.equal(four.d.result.delta,-40);
  assert.equal(four.d.answers[film.id].options.length,4);
+ assert.equal(four.d.answers[film.id].card,undefined);
+ assert.equal((await a.call()).d.profile.answers[film.id].card,undefined);
  assert.equal((await a.play('choices')).d.result.delta,0);
  assert.equal((await a.play('choice',film.others[2])).d.result.delta,-10);
  assert.equal((await a.play('choice',film.others[2])).d.result.delta,0);
  const done=await a.play('choice',film.title,film,first,{points:20000,boards:{},board:E.fresh()});
  assert.equal(done.d.result.delta,20);
+ assert.deepEqual(done.d.answers[film.id].card,film.card);
+ assert.equal(done.d.answers[film.id].card.year,2017);
+ assert.equal(done.d.answers[first.films[1].id],undefined);
+ assert.deepEqual((await a.call()).d.profile.answers[film.id].card,film.card);
  assert.equal((await a.play()).d.result.delta,0);
  assert.equal((await a.play('hint')).d.result.delta,0);
  assert.equal(E.total((await a.call()).d.profile.boards),20);
@@ -120,6 +127,7 @@ test('les 800 titres peuvent être résolus avec 80 000 points et les 2 400 mauv
   const p=await a.play('answer',f.title,f,scene);
   assert.equal(p.d.result.delta,100);
   assert.equal(p.d.answers[f.id].title,f.title);
+  assert.deepEqual(p.d.answers[f.id].card,f.card);
   n++;
  }
  const data=(await a.ranking()).d;
@@ -261,6 +269,7 @@ test('les 600 titres d’une sauvegarde v6 restent acquis quand le joueur entre 
  for(const s of previous)assert.deepEqual(restored.boards[s.id],old.boards[s.id]);
  assert.equal(Object.keys(restored.boards).length,80);
  assert.equal(Object.keys(restored.answers).length,600);
+ assert.ok(Object.values(restored.answers).every(answer=>answer.card?.year));
  assert.deepEqual(await mine(a,'all'),{nickname:'Ancien cadre',place:1,found:600,points:60000});
  assert.equal(await mine(a,'animation'),null);
  const board=films.find(s=>s.id==='bronze'),target=board.films.find(f=>f.id==='bronze-perles');

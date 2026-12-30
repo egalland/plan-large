@@ -13,6 +13,12 @@ for(const items of Object.values(groups)){
 for(const s of scenes){
  assert.equal(s.films.length,10);
  for(const f of s.films){
+  const {year,by,credit,cast,voices,genre,studio}=f.card;
+  assert(Number.isInteger(year)&&year>=1895&&year<=new Date().getFullYear(),f.id);
+  assert(by.trim()&&credit.trim(),f.id);
+  if(s.category==='jeux-video')assert(genre.trim(),f.id);
+  else if(s.category==='animation'&&!voices)assert(studio.trim(),f.id);
+  else assert(Array.isArray(cast)&&cast.length>=2&&cast.length<=3&&cast.every(name=>name.trim()),f.id);
   for(const a of [f.title,...f.aliases]){
    const matched=E.identify(groups[s.category],a);
    const common=s.category==='jeux-video'&&E.variants(a).find(token=>Object.hasOwn(shortcuts,token)&&shortcuts[token].includes(f.id));

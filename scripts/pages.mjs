@@ -17,7 +17,7 @@ for(const {id,src,films} of globalThis.PL_SCENES){
  assert.match(id,/^[a-z0-9-]+$/);
  assert.equal(src,'art/'+id+'.webp');
  assert.equal(films.length,10);
- assert.ok(films.every(f=>!f.title&&!f.aliases&&!f.hint&&!f.others));
+ assert.ok(films.every(f=>!f.title&&!f.aliases&&!f.hint&&!f.others&&!f.card));
  files.push(src,'vignettes/'+id+'.webp');
 }
 assert.equal(new Set(files).size,files.length);

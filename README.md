@@ -10,6 +10,8 @@
 
 **Chaque fresque réunit dix titres dans une même scène.** Survole un détail, clique sur la silhouette qui s’éclaire et donne le titre de l’œuvre.
 
+**Chaque bonne réponse dévoile une fiche illustrée.** L’année figure sur un détail de la fresque cadré au format affiche. Deux lignes donnent les crédits de l’œuvre ou, pour un jeu, son développeur et son genre. « Le clin d’œil » explique le lien avec le dessin.
+
 La version 7 ajoute 20 fresques de dessins animés et d’animés, dont des scènes en verre soufflé, en laque et en perles de verre. Les 200 titres d’Animation ont leur propre classement et comptent aussi dans le total général.
 
 [Le souper des ombres](https://plan-large.emmanuel-galland117.chatgpt.site/#cinema/souper) retrouve le noir et le vermillon de sa première gravure. La chute du photographe et les plis de la nappe gardent la composition de la peinture. Les dix réponses, leurs raccourcis et les points obtenus restent acquis.
@@ -20,9 +22,18 @@ La version 7 ajoute 20 fresques de dessins animés et d’animés, dont des scè
 2. Choisis « Cinéma », « Jeux vidéo », « Séries » ou « Animation ». Le nom du tableau ouvre la galerie des vingt fresques de chaque catégorie.
 3. Survole le dessin ou touche une silhouette. Clique sur la zone qui s’éclaire et saisis le titre. Le jeu accepte les petites fautes, beaucoup de sigles et les titres originaux.
 4. Si tu bloques, demande un indice ou quatre propositions. Le coût de chaque aide s’affiche avant son utilisation.
-5. Les silhouettes trouvées gardent un fin contour vert. Clique dessus pour retrouver le titre et lire « Le clin d’œil ». Le compteur affiche tes découvertes sur la fresque.
+5. Pour relire une fiche, clique sur la silhouette au contour vert ou choisis un titre dans le compteur des découvertes. Les titres trouvés avant la version 9 ont aussi leur fiche.
 
 La molette ou le pincement permettent de zoomer. Glisse pour te déplacer. Au clavier, utilise `Tab`, `Entrée`, `Échap`, `+`, `−`, `0` et les flèches. L’icône du haut-parleur coupe les bruitages.
+
+## Les 800 fiches
+
+- **Cinéma** · Année de sortie, réalisation et deux ou trois interprètes.
+- **Séries** · Année de première diffusion, création ou adaptation et interprètes.
+- **Animation** · Année, réalisation ou auteur d’origine, puis voix originales ou studio.
+- **Jeux vidéo** · Année de sortie, équipe de développement et genre.
+
+Quand le jeu accepte plusieurs adaptations, la fiche présente une version liée au dessin. Pour les sagas de jeux vidéo sans épisode précisé, elle retient le premier jeu. Les crédits sont une sélection. Les illustrations proviennent des fresques de Plan Large. Aucune affiche officielle ni requête vers une base d’images externe n’est nécessaire.
 
 ## Score et classement
 
@@ -196,7 +207,7 @@ La version publiée s’appuie sur un Worker et une base D1. Cette édition du d
 - `site/index.html` et `public/` contiennent l’interface, les 80 illustrations WebP en format panoramique, les vignettes et les sons.
 - `lib/engine.js` gère les variantes de titres, les coordonnées, le zoom et les points. Le script d’assemblage en produit une copie dans `public/`.
 - `lib/game-server.mjs` traite les réponses, les pseudos et le classement. Les migrations SQL se trouvent dans `drizzle/`.
-- `catalogue/` contient les textes et sommets des contours. Le script `scripts/assembler.mjs` sépare les silhouettes du jeu des solutions côté serveur. **Ces fichiers et les tests dévoilent les réponses.**
+- `catalogue/` contient les textes et sommets des contours. `catalogue/fiches.json` associe les crédits à chaque identifiant de réponse. Le script `scripts/assembler.mjs` réserve les fiches et les solutions à `lib/titres.json`. Le serveur ne renvoie la fiche qu’une fois le titre validé. Le fichier autonome embarque toutes les données nécessaires pour jouer sans connexion. **Ces fichiers et les tests dévoilent les réponses.**
 - L’assemblage calcule une empreinte `rev` à partir de chaque dessin et de sa vignette. Le navigateur recharge les images modifiées avec leurs nouveaux contours. Le fichier autonome embarque les images directement.
 
 Les illustrations originales ont été créées avec ImageGen. Chaque zone a été délimitée sur le dessin final. Le décor et les actions des personnages donnent des indices sur les films, les séries, les jeux vidéo et les œuvres d’animation. Les deux bruitages sont des créations Sound. Les licences SIL Open Font License des polices Bricolage Grotesque et Archivo Black figurent dans `public/type/`.

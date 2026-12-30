@@ -12,6 +12,8 @@ const animation=["feutrine","bronze","arabesques","sables","riso","neons","batik
 const japanese=new Set(['bronze','riso','batik','cyan','pastels','volutes','laque','argile']);
 const ids=[...cinema,...games,...series,...animation];
 const {locate,hit,identify,tokens}=globalThis.PL;
+// Ces fiches restent dans le corrigé, jamais dans les tracés envoyés au navigateur.
+const cards=JSON.parse(read('catalogue/fiches.json','utf8'));
 // A shortcut may be shared only when the two titles belong to separate scenes.
 const shared={
  ac:['recolte-papillon','port-saut'],
@@ -112,7 +114,9 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
   });
   const val=paths.flat(),x=val.filter((_,i)=>!(i%2)),y=val.filter((_,i)=>i%2);
   const box=[Math.floor(Math.min(...x)),Math.floor(Math.min(...y)),Math.ceil(Math.max(...x)),Math.ceil(Math.max(...y))];
-  const f={id:key,title:answer,aliases:[...new Set(aliases.split(';'))],subject:alt,hint,why,others:a,anchor:[+px,+py],box,paths};
+  const card=cards[key];
+  assert(Number.isInteger(card?.year)&&card.year>=1890&&card.by&&card.credit,key+' fiche incomplète');
+  const f={id:key,title:answer,aliases:[...new Set(aliases.split(';'))],subject:alt,hint,why,others:a,card,anchor:[+px,+py],box,paths};
   if(exclusions[key])f.reject=exclusions[key];
   assert(hit(f,...f.anchor),key+' ancre en dehors de la silhouette');
   for(const token of tokens(f)){
@@ -137,9 +141,10 @@ const all=ids.filter(id=>!process.argv.includes('--partiel')||exists('catalogue/
 if(!process.argv.includes('--partiel')){
  for(const category of ['cinema','jeux-video','series','animation'])assert.equal(all.filter(s=>s.category===category).length,20);
  assert.equal(titles.size,800);
+ assert.equal(Object.keys(cards).length,titles.size,'Une fiche par titre');
  if(!process.argv.includes('--raw')){
   const visuals=all.map(s=>({...s,films:s.films.map(({id,subject,anchor,box,paths})=>({id,subject,anchor,box,paths}))}));
-  const keys=all.map(({id,category,films})=>({id,category,films:films.map(({id,title,aliases,hint,why,others,reject})=>({id,title,aliases,hint,why,others,reject}))}));
+  const keys=all.map(({id,category,films})=>({id,category,films:films.map(({id,title,aliases,hint,why,others,reject,card})=>({id,title,aliases,hint,why,others,reject,card}))}));
   write(dist+'engine.js',read('lib/engine.js'));
   write(dist+'films.js','globalThis.PL_SCENES='+JSON.stringify(visuals)+';\n');
   write('lib/titres.json',JSON.stringify(keys)+'\n');
